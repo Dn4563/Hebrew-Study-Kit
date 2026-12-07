@@ -830,7 +830,8 @@ function midData() {
     }
     return a;
   };
-  const N = (MIDCFG && (MIDCFG.mc || MIDCFG.mockQs)) || 40,
+  /* "mc": 0 means no multiple choice at all (AP Lang's essay-only midterm). */
+  const N = MIDCFG && MIDCFG.mc !== undefined ? MIDCFG.mc : (MIDCFG && MIDCFG.mockQs) || 40,
     groups = [],
     sources = {};
   /* Each picked unit's multiple-choice questions, in groups (questions that share a source stay together). */
@@ -884,7 +885,7 @@ function midData() {
       );
     });
   });
-  const none = pools.filter((p) => !p.n).map((p) => p.u.label);
+  const none = N ? pools.filter((p) => !p.n).map((p) => p.u.label) : [];
   const qs = [].concat(...mix(groups));
   /* Written part of the mock: AAQs from the course's free-response unit (Psych), or FRQs from the named units
      (Business). They come after the multiple choice, as on the real exam. */
@@ -922,18 +923,20 @@ function midData() {
      An LAQ is an "saq" with "laq": true. */
   [["saq", false], ["laq", true]].forEach(([k, laq]) => {
     if (!MIDCFG || !MIDCFG[k]) return;
-    const pool = [];
-    pick.forEach((u) => ((UNITDATA[u.id].practice || {}).sections || []).forEach((s) => s.questions.forEach((q) => q.type === "saq" && !!q.laq === laq && pool.push({ q: q, s: s, u: u }))));
-    mix(pool)
-      .slice(0, MIDCFG[k])
-      .forEach((x) => {
-        const c = Object.assign({}, x.q, { id: x.u.id + ":" + x.q.id, topic: x.u.label + ": " + (laq ? "LAQ" : "SAQ"), unit: x.u.id });
-        if (x.q.src) {
-          c.src = x.u.id + ":" + x.q.src;
-          sources[c.src] = (x.s.sources || {})[x.q.src];
-        }
-        written.push(c);
-      });
+    /* "laqKinds": one essay of each kind (AP Lang: a rhetorical analysis and an argument prompt; the student picks one).
+       The essays are the whole midterm there, so they come from every midterm unit, even ones left out of the review. */
+    const kinds = laq && MIDCFG.laqKinds,
+      pool = [];
+    (kinds ? us : pick).forEach((u) => ((UNITDATA[u.id].practice || {}).sections || []).forEach((s) => s.questions.forEach((q) => q.type === "saq" && !!q.laq === laq && pool.push({ q: q, s: s, u: u }))));
+    const drawn = kinds ? [].concat(...kinds.map((kd) => mix(pool.filter((x) => x.q.kind === kd)).slice(0, 1))) : mix(pool).slice(0, MIDCFG[k]);
+    drawn.forEach((x) => {
+      const c = Object.assign({}, x.q, { id: x.u.id + ":" + x.q.id, topic: x.u.label + ": " + (laq ? x.q.label || "LAQ" : "SAQ"), unit: x.u.id });
+      if (x.q.src) {
+        c.src = x.u.id + ":" + x.q.src;
+        sources[c.src] = (x.s.sources || {})[x.q.src];
+      }
+      written.push(c);
+    });
   });
   const all = qs.concat(written);
   const fmt = MIDCFG && MIDCFG.format;
@@ -2619,6 +2622,7 @@ function unitCards(u) {
 /* Weighted random pick from earlier units. Terms still in trouble there (count above 0 and not marked
    "Got it") are 3 times as likely; everything else can come up too. A term recalled in the last 10 recall
    questions or the last 2 days is skipped, so the same one doesn't keep coming back. */
+let RECALL_LAST = 0;
 const RECALL_COOLDOWN_N = 10,
   RECALL_COOLDOWN_MS = 2 * 24 * 3600 * 1000;
 function pickRecall() {
@@ -2651,7 +2655,9 @@ function pickRecall() {
   const u = COURSE.units.find((x) => x.id === pick.u),
     k = keyOf(u, "kit"),
     saved = readJSON(k) || {};
-  saved.recallSeen = Object.assign(saved.recallSeen || {}, { [pick.id]: now });
+  /* Stamps always increase, so two picks in the same millisecond still have an order for the last-10 cooldown. */
+  RECALL_LAST = Math.max(now, RECALL_LAST + 1);
+  saved.recallSeen = Object.assign(saved.recallSeen || {}, { [pick.id]: RECALL_LAST });
   writeJSON(k, saved);
   return pick;
 }
@@ -6300,7 +6306,7 @@ function ptSectionHTML() {
       )
       .join("") +
     "</div>";
-  h += '<p class="qtitle">Question ' + (hd.cur + 1) + " of " + ids.length + ", " + (q.laq ? "Long essay" : TYPE_NAME[q.type]) + "</p>";
+  h += '<p class="qtitle">Question ' + (hd.cur + 1) + " of " + ids.length + ", " + (q.laq ? q.label || "Long essay" : TYPE_NAME[q.type]) + "</p>";
   h += srcHTML(q.src ? sec.sources[q.src] : null);
   const nav =
     '<button class="btn sec" data-act="ptprev"' +
@@ -7479,7 +7485,7 @@ async function gemGradeWritten(q, s) {
   const extra = q.type === "saq" ? "" : "\n\nSTUDENT'S WORK AREA AND ANSWER BOX (answers for all parts may be here):\n" + [s.work || "", s.abox || ""].join("\n").trim();
   const prompt =
     "You are grading a high school student's written answer for practice, fairly like a teacher would. Each part is worth 1 point. Give the point when the answer is correct and specific, even if it's worded differently from the model answer. Ignore spelling. Don't give the point for vague, wrong or missing answers." +
-    (q.laq ? "\n\nThis is an AP World History long essay question (LAQ), split into its six rubric points: thesis, context, two evidence points, reasoning and complexity. Grade each part against its own rubric point." : "") +
+    (q.gem ? "\n\n" + q.gem : q.laq ? "\n\nThis is an AP World History long essay question (LAQ), split into its six rubric points: thesis, context, two evidence points, reasoning and complexity. Grade each part against its own rubric point." : "") +
     (q.stem ? "\n\nQUESTION: " + q.stem : "") +
     (q.lead ? "\n" + q.lead : "") +
     (q.data && q.data.length ? "\nDATA: " + q.data.join(" | ") : "") +
@@ -8253,7 +8259,7 @@ function resHTML(group) {
       qn++;
       ok += f;
       if (f0 !== null) done++;
-      const T = (byType[(q.laq ? "Long essay" : TYPE_NAME[q.type])] = byType[(q.laq ? "Long essay" : TYPE_NAME[q.type])] || { ok: 0, tot: 0, n: 0, q: 0 });
+      const T = (byType[(q.laq ? q.label || "Long essay" : TYPE_NAME[q.type])] = byType[(q.laq ? q.label || "Long essay" : TYPE_NAME[q.type])] || { ok: 0, tot: 0, n: 0, q: 0 });
       T.tot += w;
       T.q++;
       T.ok += f;
@@ -8347,7 +8353,7 @@ function resHTML(group) {
       "</b> " +
       esc(r.x.sec.name) +
       ", " +
-      esc((r.q.laq ? "Long essay" : TYPE_NAME[r.q.type])) +
+      esc((r.q.laq ? r.q.label || "Long essay" : TYPE_NAME[r.q.type])) +
       ' <span class="skill">' +
       esc(topicOf(r.q)) +
       "</span><br>" +

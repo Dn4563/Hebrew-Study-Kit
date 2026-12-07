@@ -3,7 +3,58 @@ scenarios.json, practice.json) from the word lists below.
 Sources: David's Unit 7 study guide (מדריך למידה), the Unit 7 practice test (תרגול למבחן), the Unit 7 review
 (חזרה על בשביל 1), "Hebrew Midterm Vocab - All Quizlet Lists" and David's own rules (Dec 7).
 Run: python3 scripts/content-src/make.py && npm test"""
-import json, os
+import json, os, re
+
+# Mixed Hebrew/English text: each Hebrew phrase is wrapped in invisible isolate marks (RLI ... PDI) so it reads right
+# to left inside an English sentence, and the line takes its direction from the English (kit.css uses
+# unicode-bidi: plaintext). Text that is only Hebrew, or only English, is left alone.
+RLI, PDI = "\u2067", "\u2069"
+HEB = "\u05D0-\u05EA"
+RUN = re.compile("[" + HEB + "][" + HEB + "\u0591-\u05C7\\s\\d_\u05BE,·/'\\-]*[" + HEB + "\u0591-\u05C7_]|[" + HEB + "]")
+QUOTED = re.compile('"([^"A-Za-z]*[' + HEB + '][^"A-Za-z]*)"')
+LAT = re.compile("[A-Za-z]")
+
+
+def iso(t):
+    """A Hebrew phrase in quotes (a sentence with a blank, numbers in parentheses) is one isolate; elsewhere each run
+    of Hebrew words is one. Parentheses outside quotes stay in the English text, so they never get mirrored."""
+    if not isinstance(t, str) or RLI in t or not re.search("[" + HEB + "]", t) or not LAT.search(t):
+        return t
+    parts = re.split('("[^"]*")', t)
+    out = []
+    for part in parts:
+        m = QUOTED.fullmatch(part)
+        if m:
+            out.append('"' + RLI + m.group(1) + PDI + '"')
+        else:
+            out.append(RUN.sub(lambda mm: RLI + mm.group(0) + PDI, part))
+    return "".join(out)
+
+
+def first_strong_hebrew(t):
+    """True if the first letter outside isolates is Hebrew (the line would lay out right to left)."""
+    depth = 0
+    for ch in t:
+        if ch == RLI: depth += 1
+        elif ch == PDI: depth -= 1
+        elif depth == 0 and re.match("[A-Za-z]", ch): return False
+        elif depth == 0 and re.match("[" + HEB + "]", ch): return True
+    return False
+
+
+SKIP_KEYS = {"accept", "check", "model", "options"}
+
+
+def bidi(x, key=None):
+    if isinstance(x, str):
+        y = iso(x)
+        assert not (LAT.search(y) and first_strong_hebrew(y)), "mixed text starts in Hebrew: " + y
+        return y
+    if isinstance(x, list):
+        return x if key in ("accept", "check") else [bidi(i, key) for i in x]
+    if isinstance(x, dict):
+        return {iso(k): (v if k in ("accept", "check") else bidi(v, k)) for k, v in x.items()}
+    return x
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "content")
 
@@ -68,7 +119,9 @@ def adj_q(stem_subj, subj_g, subj_pl, forms, eng, english_subj):
     wrong = sorted(wrong, key=lambda w: -len(w[0]))[:3]
     return {"q": "Fill in the right form: \"" + stem_subj + " ___\" (" + forms[0] + ", " + eng + ")",
             "right": right, "wrong": wrong,
-            "exp": "The describing word matches the noun: " + english_subj + " is " + sd.split(" (")[0] + ", so " + stem_subj + " " + right + "."}
+            "exp": "The describing word matches the noun. " + english_subj[0].upper() + english_subj[1:] + " (" + stem_subj + ") " + ("are " if subj_pl else "is ")
+                   + desc(subj_g, subj_pl) + (", even though the word ends in ות" if subj_g == "m" and subj_pl and stem_subj.endswith("ות") else "")
+                   + ", so: " + stem_subj + " " + right + "."}
 
 
 # ---------- verbs ----------
@@ -342,8 +395,8 @@ def grammar_rows():
          ["ספה הלבנה", "The noun needs ה too."],
          ["הספה הלבנות", "לבנות is plural; there is one sofa: הלבנה."]],
         "Both the noun and the describing word take ה: הספה הלבנה.")]
-    cards.append(("רוצה, צריך, אוהב, יכול + infinitive", "After want, need, like or can, the next verb is the infinitive (the ל־ form): אני רוצה לסדר את החדר.", "want/need/like/can → ל…"))
-    asks["רוצה, צריך, אוהב, יכול + infinitive"] = [q_of("Which completes \"היא צריכה ___ כסף.\" (to pay)?", "לשלם",
+    cards.append(("Infinitive after רוצה, צריך, אוהב, יכול", "After want, need, like or can, the next verb is the infinitive (the ל־ form): אני רוצה לסדר את החדר.", "want/need/like/can → ל…"))
+    asks["Infinitive after רוצה, צריך, אוהב, יכול"] = [q_of("Which completes \"היא צריכה ___ כסף.\" (to pay)?", "לשלם",
         [["משלמת", "That's present tense. After צריכה the next verb is the infinitive."],
          ["משלמים", "Present tense and plural; after צריכה use the infinitive."],
          ["משלם", "Present tense, masculine; after צריכה use the infinitive."]],
@@ -484,7 +537,21 @@ def write(unit, name, data):
     p = os.path.join(ROOT, unit, name)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w") as f:
-        f.write(data if isinstance(data, str) else json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+        f.write(bidi_md(data) if isinstance(data, str) else json.dumps(bidi(data), ensure_ascii=False, indent=1) + "\n")
+
+
+def bidi_md(text):
+    """cards.md and watch.md: isolate Hebrew in each table cell and each line."""
+    out = []
+    for line in text.split("\n"):
+        if line.startswith("|") and not line.startswith("|---"):
+            out.append("|" + "|".join(" " + bidi(c.strip()) + " " if c.strip() else c for c in line.split("|")[1:-1]) + "|")
+        elif line.startswith("- (deck") or line.startswith("> "):
+            head, rest = (line[:line.index(")") + 1], line[line.index(")") + 1:]) if line.startswith("- (deck") else ("> ", line[2:])
+            out.append(head + bidi(rest))
+        else:
+            out.append(line)
+    return "\n".join(out)
 
 
 def mcq(id, topic, stem, right, wrong, exp, skill="Grammar"):
@@ -566,26 +633,61 @@ def build_u7():
         "- (deck 4) ישן: יָשָׁן (yashan) = old, a describing word; יָשֵׁן (yashen) = sleeps, a verb (Unit 8). Both are on your lists.",
         "- (deck 4) קשה is the same for masculine and feminine singular (המבחן קשה, השאלה קשה); only the plurals differ (קשים, קשות).",
         "- (deck 7) After רוצה, צריך, אוהב or יכול, the next verb is the infinitive: אני רוצה לסדר, not אני רוצה מסדרת.",
+        "- (deck 5) Your teacher's study guide notes the original test also used מסתכל / מסתכלת · להסתכל (look at), even though it isn't on the review sheets.",
+        "- (deck 8) כמה עולה? is written the same for both genders but said עוֹלֶה (oleh) for a masculine thing and עוֹלָה (olah) for a feminine one.",
     ]) + "\n")
     # guide
     num_table = [["Number", "With masculine nouns", "With feminine nouns"]] + [[str(n), num(n, "m"), num(n, "f")] for n in range(1, 11)]
     verb_table = [["Infinitive", "Meaning", "m", "f", "m pl", "f pl"]] + [[v[0], v[5].split(" (")[0], v[1], v[2], v[3], v[4]] for v in U7_VERBS]
     adj_table = [["m", "f", "m pl", "f pl", "Meaning"]] + [[r[0], r[1], r[2], r[3], r[4]] for r in U7_COLORS + U7_ADJ]
+    pres_inf = [["Present tense (matches the subject)", "Infinitive (after רוצה, צריך, אוהב, יכול)"],
+                ["אני מסדרת את החדר.", "אני רוצה לסדר את החדר."], ["הוא מצייר ציור.", "הוא אוהב לצייר."],
+                ["היא משלמת כסף.", "היא צריכה לשלם כסף."], ["אנחנו שומרים על הסדר.", "אנחנו רוצים לשמור על הסדר."]]
+    endings = [["Who", "Ending", "Example"], ["he (m)", "no ending", "מסדר"], ["she (f)", "ת or ה", "מסדרת · מזמינה"],
+               ["they (m)", "ים", "מסדרים"], ["they (f)", "ות", "מסדרות"]]
+    agree = [["With a masculine noun", "With a feminine noun"], ["כיסא נוח", "ספה נוחה"], ["חדר מודרני", "דירה מודרנית"],
+             ["חלונות גדולים", "מיטות גדולות"], ["ארון לבן", "אמבטיה לבנה"]]
+    four = [["m", "f", "m pl", "f pl"], ["אדום", "אדומה", "אדומים", "אדומות"], ["מודרני", "מודרנית", "מודרניים", "מודרניות"],
+            ["קשה", "קשה", "קשים", "קשות"], list(OLD)]
+    clock = [["Hebrew", "Time"], ["שלוש ורבע", "3:15"], ["שלוש וחצי", "3:30"], ["רבע לארבע", "3:45"], ["שלוש ועשרים דקות", "3:20"], ["שעתיים", "two hours"]]
     shel_table = [["Form", "Meaning"], ["שלי", "my"], ["שלך", "your (one person)"], ["שלו", "his"], ["שלה", "her"], ["שלנו", "our"], ["שלכם / שלכן", "your (more than one)"], ["שלהם / שלהן", "their"]]
     guide = {"flows": [
         {"id": "F1", "title": "Picking the number", "deck": 6, "steps": ["Find the noun and its gender (check the card: ות doesn't always mean feminine)", "Masculine noun: the number with ה (שלושה)", "Feminine noun: the number without ה (שלוש)", "Eight: " + EIGHT_M + " (m) / " + EIGHT_F + " (f)", "One goes after the noun; 2 to 10 go before it"]},
         {"id": "F2", "title": "Picking the verb form", "deck": 5, "steps": ["Is there רוצה, צריך, אוהב or יכול before the blank?", "Yes: write the infinitive (ל…): רוצה לסדר", "No: present tense", "Match the subject: מסדר (he), מסדרת (she), מסדרים (they m), מסדרות (they f)"]},
         {"id": "F3", "title": "Picking the describing word", "deck": 3, "steps": ["Find the noun it describes", "Gender: check the card (חלונות, ארונות, כיסאות, קירות are masculine)", "Singular or plural?", "Pick the form: ­— / ה / ים / ות", "If the noun has ה (the) and it's a phrase, add ה: הספה הלבנה"]}],
-        "tables": [{"title": "Numbers 1 to 10", "rows": num_table}, {"title": "Unit 7 verbs", "rows": verb_table},
+        "tables": [{"title": "Numbers 1 to 10", "rows": num_table}, {"title": "Present tense vs. infinitive", "rows": pres_inf},
+                   {"title": "Present tense endings", "rows": endings}, {"title": "Describing word agrees with the noun", "rows": agree},
+                   {"title": "The four forms of a describing word", "rows": four}, {"title": "Unit 7 verbs", "rows": verb_table},
                    {"title": "Unit 7 describing words", "rows": adj_table}, {"title": "Whose? (של)", "rows": shel_table}],
         "cheat": [
+            {"title": "What the test asks (your teacher's guide)", "kind": "list", "items": [
+                "Numbers 1–10 in masculine and feminine, matched to the noun.",
+                "The English meaning of every noun, describing word, verb and useful word.",
+                "Present tense vs. infinitive (שם הפועל), matched to person and gender.",
+                "Completing sentences: the right word, singular/plural, masculine/feminine.",
+                "Writing full Hebrew sentences with the new words."]},
             {"title": "Numbers", "kind": "table", "rows": num_table},
+            {"title": "Examples", "kind": "list", "items": ["שלושה חלונות · שלוש מיטות · שני כיסאות · שתי דירות · שולחן אחד · מרפסת אחת"]},
             {"title": "Number rules", "kind": "list", "items": [
                 "The number with ה goes with MASCULINE nouns: שלושה חלונות, שלוש מיטות.",
                 "Eight: " + EIGHT_M + " (shmona) masculine, " + EIGHT_F + " (shmone) feminine.",
                 "One goes after the noun: חדר אחד, מיטה אחת. 2–10 go before it.",
                 "Two: שני (m) / שתי (f) before a noun; שתיים alone (השעה שתיים).",
                 "Masculine with ות plural: חלונות, ארונות, כיסאות, קירות, אורות."]},
+            {"title": "Watch out", "kind": "list", "items": [
+                "3–10 look backwards: the form with ה (שלושה, ארבעה) goes with MASCULINE nouns; the short form (שלוש, ארבע) with FEMININE nouns.",
+                "8 is spelled the same both ways; only the vowels differ: " + EIGHT_M + " (shmona) masculine, " + EIGHT_F + " (shmone) feminine.",
+                "Old vs. sleeps: יָשָׁן (yashan) = old, a describing word; יָשֵׁן (yashen) = sleeps, a verb.",
+                "Masculine nouns with an ות plural stay masculine: שלושה חלונות גדולים (not שלוש, not גדולות).",
+                "One (אחד/אחת) comes after the noun; 2–10 before. With a noun, 2 is שני/שתי; alone or for the hour, שתיים.",
+                "The original test also used מסתכל / מסתכלת · להסתכל (look at), even though it isn't on the review sheets.",
+                "How much: כמה עולה? is written the same for both genders but said עוֹלֶה (m) / עוֹלָה (f)."]},
+            {"title": "Present tense vs. infinitive", "kind": "table", "rows": pres_inf},
+            {"title": "Present tense endings", "kind": "list", "items": ["he: no ending (מסדר) · she: ת or ה (מסדרת, מזמינה) · they m: ים (מסדרים) · they f: ות (מסדרות)"]},
+            {"title": "Describing word agrees with the noun", "kind": "table", "rows": agree},
+            {"title": "The four forms (m · f · m pl · f pl)", "kind": "table", "rows": four},
+            {"title": "Telling time", "kind": "table", "rows": clock},
+            {"title": "Time rule", "kind": "list", "items": ["Hours use the FEMININE numbers: השעה שלוש, השעה שתיים.", "Noon = צהריים · afternoon = אחר הצהריים · Saturday night = מוצאי שבת"]},
             {"title": "Describing words", "kind": "list", "items": [
                 "After the noun, matching it: כיסא נוח, ספה נוחה, חלונות גדולים, מיטות גדולות.",
                 "ה on both: הספה הלבנה, הכיסאות הכחולים. Without the second ה: הספה לבנה = the sofa is white.",
@@ -738,7 +840,7 @@ def build_u8():
     ]) + "\n")
     verb_table = [["Infinitive", "Meaning", "m", "f", "m pl", "f pl"]] + [[v[0], v[5].split(" (")[0], v[1], v[2], v[3], v[4]] for v in U8_VERBS]
     adj_table = [["m", "f", "m pl", "f pl", "Meaning"]] + [[r[0], r[1], r[2], r[3], r[4]] for r in U8_ADJ]
-    time_table = [["Time", "Hebrew"], ["3:00", "שלוש"], ["3:15", "שלוש ורבע"], ["3:30", "שלוש וחצי"], ["3:45", "רבע לארבע"], ["2:00", "שתיים"], ["8:00", EIGHT_F + " (feminine, shmone)"], ["two hours", "שעתיים"]]
+    time_table = [["Time", "Hebrew"], ["3:00", "שלוש"], ["3:15", "שלוש ורבע"], ["3:30", "שלוש וחצי"], ["3:45", "רבע לארבע"], ["3:20", "שלוש ועשרים דקות"], ["2:00", "שתיים"], ["8:00", EIGHT_F + " (feminine, shmone)"], ["two hours", "שעתיים"]]
     guide = {"flows": [{"id": "F1", "title": "Telling time", "deck": 4, "steps": ["Say the hour with the feminine number (שלוש, not שלושה)", "Past the hour: ו + רבע / חצי (שלוש ורבע, שלוש וחצי)", "Quarter to: רבע ל + the next hour (רבע לארבע)", "Two o'clock = שתיים; two hours = שעתיים"]}],
              "tables": [{"title": "The clock", "rows": time_table}, {"title": "Unit 8 verbs", "rows": verb_table}, {"title": "Unit 8 describing words", "rows": adj_table}],
              "cheat": [

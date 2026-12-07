@@ -4,9 +4,9 @@
    "name": "Numbers (Exercise 1)",
    "mode": "practice",
    "tips": [
-    "Find the noun first and check its gender on the card. ות at the end doesn't always mean feminine.",
-    "The number with ה goes with masculine nouns: שלושה חלונות, שלוש מיטות.",
-    "After רוצה, צריך, אוהב or יכול: infinitive. Otherwise: present tense that matches the subject."
+    "Find the noun first and check its gender on the card. ⁧ות⁩ at the end doesn't always mean feminine.",
+    "The number with ⁧ה⁩ goes with masculine nouns: ⁧שלושה חלונות, שלוש מיטות⁩.",
+    "After ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩: infinitive. Otherwise: present tense that matches the subject."
    ],
    "questions": [
     {
@@ -14,7 +14,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בסלון שלנו יש (3) ___ ו־(2) שטיחים.\"",
+     "stem": "Fill in: \"⁧בסלון שלנו יש (3) ___ ו־(2) שטיחים.⁩\"",
      "options": [
       "שלושה ספות",
       "שלוש ספה",
@@ -22,11 +22,11 @@
       "שלוש ספות"
      ],
      "ans": 3,
-     "exp": "The feminine noun ספה takes the feminine number: שלוש ספות.",
+     "exp": "The feminine noun ⁧ספה⁩ takes the feminine number: ⁧שלוש ספות⁩.",
      "why": [
-      "שלושה is the masculine form; ספה is feminine.",
-      "After a number from 2 up, the noun is plural: ספות.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it.",
+      "⁧שלושה⁩ is the masculine form; ⁧ספה⁩ is feminine.",
+      "After a number from 2 up, the noun is plural: ⁧ספות⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it.",
       ""
      ]
     },
@@ -35,7 +35,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בסלון שלנו יש (3) ספות ו־(2) ___.\"",
+     "stem": "Fill in: \"⁧בסלון שלנו יש (3) ספות ו־(2) ___.⁩\"",
      "options": [
       "שני שטיחים",
       "שתי שטיחים",
@@ -43,12 +43,12 @@
       "שטיחים שני"
      ],
      "ans": 0,
-     "exp": "The masculine noun שטיח takes the masculine number: שני שטיחים.",
+     "exp": "The masculine noun ⁧שטיח⁩ takes the masculine number: ⁧שני שטיחים⁩.",
      "why": [
       "",
-      "שתי is the feminine form; שטיח is masculine.",
-      "After a number from 2 up, the noun is plural: שטיחים.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "⁧שתי⁩ is the feminine form; ⁧שטיח⁩ is masculine.",
+      "After a number from 2 up, the noun is plural: ⁧שטיחים⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -56,7 +56,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בדירה החדשה יש (4) ___ גדולים ומרפסת (1).\"",
+     "stem": "Fill in: \"⁧בדירה החדשה יש (4) ___ גדולים ומרפסת (1).⁩\"",
      "options": [
       "ארבע חלונות",
       "ארבעה חלונות",
@@ -64,12 +64,12 @@
       "חלונות ארבעה"
      ],
      "ans": 1,
-     "exp": "The masculine noun חלון takes the masculine number: ארבעה חלונות.",
+     "exp": "The masculine noun ⁧חלון⁩ takes the masculine number: ⁧ארבעה חלונות⁩.",
      "why": [
-      "ארבע is the feminine form; חלון is masculine (its plural ends in ות, but it stays masculine).",
+      "⁧ארבע⁩ is the feminine form; ⁧חלון⁩ is masculine (its plural ends in ⁧ות⁩, but it stays masculine).",
       "",
-      "After a number from 2 up, the noun is plural: חלונות.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "After a number from 2 up, the noun is plural: ⁧חלונות⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -77,7 +77,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"במטבח יש (5) ___ ושולחן (1).\"",
+     "stem": "Fill in: \"⁧במטבח יש (5) ___ ושולחן (1).⁩\"",
      "options": [
       "חמש כיסאות",
       "חמישה כיסא",
@@ -85,12 +85,12 @@
       "כיסאות חמישה"
      ],
      "ans": 2,
-     "exp": "The masculine noun כיסא takes the masculine number: חמישה כיסאות.",
+     "exp": "The masculine noun ⁧כיסא⁩ takes the masculine number: ⁧חמישה כיסאות⁩.",
      "why": [
-      "חמש is the feminine form; כיסא is masculine (its plural ends in ות, but it stays masculine).",
-      "After a number from 2 up, the noun is plural: כיסאות.",
+      "⁧חמש⁩ is the feminine form; ⁧כיסא⁩ is masculine (its plural ends in ⁧ות⁩, but it stays masculine).",
+      "After a number from 2 up, the noun is plural: ⁧כיסאות⁩.",
       "",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -98,7 +98,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בחדר שלי יש (2) ___ ו־(3) ארונות.\"",
+     "stem": "Fill in: \"⁧בחדר שלי יש (2) ___ ו־(3) ארונות.⁩\"",
      "options": [
       "שני מיטות",
       "שתי מיטה",
@@ -106,11 +106,11 @@
       "שתי מיטות"
      ],
      "ans": 3,
-     "exp": "The feminine noun מיטה takes the feminine number: שתי מיטות.",
+     "exp": "The feminine noun ⁧מיטה⁩ takes the feminine number: ⁧שתי מיטות⁩.",
      "why": [
-      "שני is the masculine form; מיטה is feminine.",
-      "After a number from 2 up, the noun is plural: מיטות.",
-      "שתיים is two on its own (counting, the hour). Before a noun use שתי.",
+      "⁧שני⁩ is the masculine form; ⁧מיטה⁩ is feminine.",
+      "After a number from 2 up, the noun is plural: ⁧מיטות⁩.",
+      "⁧שתיים⁩ is two on its own (counting, the hour). Before a noun use ⁧שתי⁩.",
       ""
      ]
     },
@@ -119,7 +119,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בחדר שלי יש (2) מיטות ו־(3) ___.\"",
+     "stem": "Fill in: \"⁧בחדר שלי יש (2) מיטות ו־(3) ___.⁩\"",
      "options": [
       "שלושה ארונות",
       "שלוש ארונות",
@@ -127,12 +127,12 @@
       "ארונות שלושה"
      ],
      "ans": 0,
-     "exp": "The masculine noun ארון takes the masculine number: שלושה ארונות.",
+     "exp": "The masculine noun ⁧ארון⁩ takes the masculine number: ⁧שלושה ארונות⁩.",
      "why": [
       "",
-      "שלוש is the feminine form; ארון is masculine (its plural ends in ות, but it stays masculine).",
-      "After a number from 2 up, the noun is plural: ארונות.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "⁧שלוש⁩ is the feminine form; ⁧ארון⁩ is masculine (its plural ends in ⁧ות⁩, but it stays masculine).",
+      "After a number from 2 up, the noun is plural: ⁧ארונות⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -140,7 +140,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"על המדף יש (7) ___ ו־(8) פרחים.\"",
+     "stem": "Fill in: \"⁧על המדף יש (7) ___ ו־(8) פרחים.⁩\"",
      "options": [
       "שבע ציורים",
       "שבעה ציורים",
@@ -148,12 +148,12 @@
       "ציורים שבעה"
      ],
      "ans": 1,
-     "exp": "The masculine noun ציור takes the masculine number: שבעה ציורים.",
+     "exp": "The masculine noun ⁧ציור⁩ takes the masculine number: ⁧שבעה ציורים⁩.",
      "why": [
-      "שבע is the feminine form; ציור is masculine.",
+      "⁧שבע⁩ is the feminine form; ⁧ציור⁩ is masculine.",
       "",
-      "After a number from 2 up, the noun is plural: ציורים.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "After a number from 2 up, the noun is plural: ⁧ציורים⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -161,7 +161,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"על המדף יש (7) ציורים ו־(8) ___.\"",
+     "stem": "Fill in: \"⁧על המדף יש (7) ציורים ו־(8) ___.⁩\"",
      "options": [
       "שְׁמוֹנֶה פרחים",
       "שְׁמוֹנָה פרח",
@@ -169,12 +169,12 @@
       "פרחים שְׁמוֹנָה"
      ],
      "ans": 2,
-     "exp": "The masculine noun פרח takes the masculine number: שְׁמוֹנָה פרחים.",
+     "exp": "The masculine noun ⁧פרח⁩ takes the masculine number: ⁧שְׁמוֹנָה פרחים⁩.",
      "why": [
-      "Same letters, different vowels: שְׁמוֹנָה (shmona) goes with masculine nouns, שְׁמוֹנֶה (shmone) with feminine. פרח is masculine.",
-      "After a number from 2 up, the noun is plural: פרחים.",
+      "Same letters, different vowels: ⁧שְׁמוֹנָה⁩ (shmona) goes with masculine nouns, ⁧שְׁמוֹנֶה⁩ (shmone) with feminine. ⁧פרח⁩ is masculine.",
+      "After a number from 2 up, the noun is plural: ⁧פרחים⁩.",
       "",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -182,7 +182,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בבית שלנו יש (6) ___ ו־(2) מקלחות.\"",
+     "stem": "Fill in: \"⁧בבית שלנו יש (6) ___ ו־(2) מקלחות.⁩\"",
      "options": [
       "שש חדרים",
       "שישה חדר",
@@ -190,11 +190,11 @@
       "שישה חדרים"
      ],
      "ans": 3,
-     "exp": "The masculine noun חדר takes the masculine number: שישה חדרים.",
+     "exp": "The masculine noun ⁧חדר⁩ takes the masculine number: ⁧שישה חדרים⁩.",
      "why": [
-      "שש is the feminine form; חדר is masculine.",
-      "After a number from 2 up, the noun is plural: חדרים.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it.",
+      "⁧שש⁩ is the feminine form; ⁧חדר⁩ is masculine.",
+      "After a number from 2 up, the noun is plural: ⁧חדרים⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it.",
       ""
      ]
     },
@@ -203,7 +203,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בבית שלנו יש (6) חדרים ו־(2) ___.\"",
+     "stem": "Fill in: \"⁧בבית שלנו יש (6) חדרים ו־(2) ___.⁩\"",
      "options": [
       "שני מקלחות",
       "שתי מקלחת",
@@ -211,11 +211,11 @@
       "שתי מקלחות"
      ],
      "ans": 3,
-     "exp": "The feminine noun מקלחת takes the feminine number: שתי מקלחות.",
+     "exp": "The feminine noun ⁧מקלחת⁩ takes the feminine number: ⁧שתי מקלחות⁩.",
      "why": [
-      "שני is the masculine form; מקלחת is feminine.",
-      "After a number from 2 up, the noun is plural: מקלחות.",
-      "שתיים is two on its own (counting, the hour). Before a noun use שתי.",
+      "⁧שני⁩ is the masculine form; ⁧מקלחת⁩ is feminine.",
+      "After a number from 2 up, the noun is plural: ⁧מקלחות⁩.",
+      "⁧שתיים⁩ is two on its own (counting, the hour). Before a noun use ⁧שתי⁩.",
       ""
      ]
     },
@@ -224,7 +224,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"במשפחה שלי יש (3) ___ ו־(4) בנות.\"",
+     "stem": "Fill in: \"⁧במשפחה שלי יש (3) ___ ו־(4) בנות.⁩\"",
      "options": [
       "שלושה בנים",
       "שלוש בנים",
@@ -232,12 +232,12 @@
       "בנים שלושה"
      ],
      "ans": 0,
-     "exp": "The masculine noun בן takes the masculine number: שלושה בנים.",
+     "exp": "The masculine noun ⁧בן⁩ takes the masculine number: ⁧שלושה בנים⁩.",
      "why": [
       "",
-      "שלוש is the feminine form; בן is masculine.",
-      "After a number from 2 up, the noun is plural: בנים.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "⁧שלוש⁩ is the feminine form; ⁧בן⁩ is masculine.",
+      "After a number from 2 up, the noun is plural: ⁧בנים⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -245,7 +245,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"במשפחה שלי יש (3) בנים ו־(4) ___.\"",
+     "stem": "Fill in: \"⁧במשפחה שלי יש (3) בנים ו־(4) ___.⁩\"",
      "options": [
       "ארבעה בנות",
       "ארבע בנות",
@@ -253,12 +253,12 @@
       "בנות ארבע"
      ],
      "ans": 1,
-     "exp": "The feminine noun בת takes the feminine number: ארבע בנות.",
+     "exp": "The feminine noun ⁧בת⁩ takes the feminine number: ⁧ארבע בנות⁩.",
      "why": [
-      "ארבעה is the masculine form; בת is feminine.",
+      "⁧ארבעה⁩ is the masculine form; ⁧בת⁩ is feminine.",
       "",
-      "After a number from 2 up, the noun is plural: בנות.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "After a number from 2 up, the noun is plural: ⁧בנות⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -266,7 +266,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בכיתה יש (9) ___ ו־(10) תלמידות.\"",
+     "stem": "Fill in: \"⁧בכיתה יש (9) ___ ו־(10) תלמידות.⁩\"",
      "options": [
       "תשע תלמידים",
       "תשעה תלמיד",
@@ -274,12 +274,12 @@
       "תלמידים תשעה"
      ],
      "ans": 2,
-     "exp": "The masculine noun תלמיד takes the masculine number: תשעה תלמידים.",
+     "exp": "The masculine noun ⁧תלמיד⁩ takes the masculine number: ⁧תשעה תלמידים⁩.",
      "why": [
-      "תשע is the feminine form; תלמיד is masculine.",
-      "After a number from 2 up, the noun is plural: תלמידים.",
+      "⁧תשע⁩ is the feminine form; ⁧תלמיד⁩ is masculine.",
+      "After a number from 2 up, the noun is plural: ⁧תלמידים⁩.",
       "",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -287,7 +287,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בכיתה יש (9) תלמידים ו־(10) ___.\"",
+     "stem": "Fill in: \"⁧בכיתה יש (9) תלמידים ו־(10) ___.⁩\"",
      "options": [
       "עשרה תלמידות",
       "עשר תלמידה",
@@ -295,11 +295,11 @@
       "עשר תלמידות"
      ],
      "ans": 3,
-     "exp": "The feminine noun תלמידה takes the feminine number: עשר תלמידות.",
+     "exp": "The feminine noun ⁧תלמידה⁩ takes the feminine number: ⁧עשר תלמידות⁩.",
      "why": [
-      "עשרה is the masculine form; תלמידה is feminine.",
-      "After a number from 2 up, the noun is plural: תלמידות.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it.",
+      "⁧עשרה⁩ is the masculine form; ⁧תלמידה⁩ is feminine.",
+      "After a number from 2 up, the noun is plural: ⁧תלמידות⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it.",
       ""
      ]
     }
@@ -311,8 +311,8 @@
    "mode": "practice",
    "tips": [
     "Type the Hebrew and press Check Answer. Vowels (nikkud) and extra spaces don't matter: type it the way you normally would.",
-    "Find the noun first and check its gender on the card. ות at the end doesn't always mean feminine.",
-    "The number with ה goes with masculine nouns: שלושה חלונות, שלוש מיטות."
+    "Find the noun first and check its gender on the card. ⁧ות⁩ at the end doesn't always mean feminine.",
+    "The number with ⁧ה⁩ goes with masculine nouns: ⁧שלושה חלונות, שלוש מיטות⁩."
    ],
    "questions": [
     {
@@ -470,7 +470,7 @@
    "name": "Verbs (Exercise 4)",
    "mode": "practice",
    "tips": [
-    "After רוצה, צריך, אוהב or יכול: infinitive. Otherwise: present tense that matches the subject."
+    "After ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩: infinitive. Otherwise: present tense that matches the subject."
    ],
    "questions": [
     {
@@ -478,7 +478,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לשלם): \"דנה ___ עבור הספרים.\"",
+     "stem": "Fill in the verb (⁧לשלם⁩): \"⁧דנה ___ עבור הספרים.⁩\"",
      "options": [
       "משלמים",
       "משלמות",
@@ -486,11 +486,11 @@
       "משלמת"
      ],
      "ans": 3,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: משלמת.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧משלמת⁩.",
      "why": [
-      "משלמים is masculine plural; the subject is one girl or woman.",
-      "משלמות is feminine plural; the subject is one girl or woman.",
-      "That's the infinitive (to pay). Use it only after a word like רוצה, צריך, אוהב or יכול.",
+      "⁧משלמים⁩ is masculine plural; the subject is one girl or woman.",
+      "⁧משלמות⁩ is feminine plural; the subject is one girl or woman.",
+      "That's the infinitive (to pay). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
       ""
      ]
     },
@@ -499,7 +499,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לעבור): \"אנחנו רוצים ___ לדירה חדשה.\"",
+     "stem": "Fill in the verb (⁧לעבור⁩): \"⁧אנחנו רוצים ___ לדירה חדשה.⁩\"",
      "options": [
       "לעבור",
       "עוברים",
@@ -507,12 +507,12 @@
       "עוברת"
      ],
      "ans": 0,
-     "exp": "After רוצים comes the infinitive: לעבור.",
+     "exp": "After ⁧רוצים⁩ comes the infinitive: ⁧לעבור⁩.",
      "why": [
       "",
-      "עוברים is the present tense. After רוצים the next verb is the infinitive.",
-      "עוברות is the present tense. After רוצים the next verb is the infinitive.",
-      "עוברת is the present tense. After רוצים the next verb is the infinitive."
+      "⁧עוברים⁩ is the present tense. After ⁧רוצים⁩ the next verb is the infinitive.",
+      "⁧עוברות⁩ is the present tense. After ⁧רוצים⁩ the next verb is the infinitive.",
+      "⁧עוברת⁩ is the present tense. After ⁧רוצים⁩ the next verb is the infinitive."
      ]
     },
     {
@@ -520,7 +520,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לספר): \"הוא ___ לחברים שלו על המשפחה.\"",
+     "stem": "Fill in the verb (⁧לספר⁩): \"⁧הוא ___ לחברים שלו על המשפחה.⁩\"",
      "options": [
       "מספרים",
       "מספר",
@@ -528,12 +528,12 @@
       "מספרת"
      ],
      "ans": 1,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מספר.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧מספר⁩.",
      "why": [
-      "מספרים is masculine plural; the subject is one boy.",
+      "⁧מספרים⁩ is masculine plural; the subject is one boy.",
       "",
-      "מספרות is feminine plural; the subject is one boy.",
-      "מספרת is feminine singular; the subject is one boy."
+      "⁧מספרות⁩ is feminine plural; the subject is one boy.",
+      "⁧מספרת⁩ is feminine singular; the subject is one boy."
      ]
     },
     {
@@ -541,7 +541,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לצייר): \"את אוהבת ___ פרחים?\"",
+     "stem": "Fill in the verb (⁧לצייר⁩): \"⁧את אוהבת ___ פרחים?⁩\"",
      "options": [
       "מציירים",
       "מציירות",
@@ -549,12 +549,12 @@
       "מציירת"
      ],
      "ans": 2,
-     "exp": "After אוהבת comes the infinitive: לצייר.",
+     "exp": "After ⁧אוהבת⁩ comes the infinitive: ⁧לצייר⁩.",
      "why": [
-      "מציירים is the present tense. After אוהבת the next verb is the infinitive.",
-      "מציירות is the present tense. After אוהבת the next verb is the infinitive.",
+      "⁧מציירים⁩ is the present tense. After ⁧אוהבת⁩ the next verb is the infinitive.",
+      "⁧מציירות⁩ is the present tense. After ⁧אוהבת⁩ the next verb is the infinitive.",
       "",
-      "מציירת is the present tense. After אוהבת the next verb is the infinitive."
+      "⁧מציירת⁩ is the present tense. After ⁧אוהבת⁩ the next verb is the infinitive."
      ]
     },
     {
@@ -562,7 +562,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לשנוא): \"אני (boy) ___ בלגן בחדר שלי.\"",
+     "stem": "Fill in the verb (⁧לשנוא⁩): \"⁧אני⁩ (boy) ___ ⁧בלגן בחדר שלי⁩.\"",
      "options": [
       "שונאים",
       "שונאות",
@@ -570,11 +570,11 @@
       "שונא"
      ],
      "ans": 3,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: שונא.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧שונא⁩.",
      "why": [
-      "שונאים is masculine plural; the subject is one boy.",
-      "שונאות is feminine plural; the subject is one boy.",
-      "That's the infinitive (to hate). Use it only after a word like רוצה, צריך, אוהב or יכול.",
+      "⁧שונאים⁩ is masculine plural; the subject is one boy.",
+      "⁧שונאות⁩ is feminine plural; the subject is one boy.",
+      "That's the infinitive (to hate). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
       ""
      ]
     },
@@ -583,7 +583,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (למצוא): \"היא רוצה ___ דירה מודרנית.\"",
+     "stem": "Fill in the verb (⁧למצוא⁩): \"⁧היא רוצה ___ דירה מודרנית.⁩\"",
      "options": [
       "למצוא",
       "מוצאים",
@@ -591,12 +591,12 @@
       "מוצאת"
      ],
      "ans": 0,
-     "exp": "After רוצה comes the infinitive: למצוא.",
+     "exp": "After ⁧רוצה⁩ comes the infinitive: ⁧למצוא⁩.",
      "why": [
       "",
-      "מוצאים is the present tense. After רוצה the next verb is the infinitive.",
-      "מוצאות is the present tense. After רוצה the next verb is the infinitive.",
-      "מוצאת is the present tense. After רוצה the next verb is the infinitive."
+      "⁧מוצאים⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive.",
+      "⁧מוצאות⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive.",
+      "⁧מוצאת⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive."
      ]
     },
     {
@@ -604,7 +604,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לזרוק): \"הם ___ דברים ישנים.\"",
+     "stem": "Fill in the verb (⁧לזרוק⁩): \"⁧הם ___ דברים ישנים.⁩\"",
      "options": [
       "זורקות",
       "זורקים",
@@ -612,12 +612,12 @@
       "זורקת"
      ],
      "ans": 1,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: זורקים.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧זורקים⁩.",
      "why": [
-      "זורקות is feminine plural; הם is masculine plural.",
+      "⁧זורקות⁩ is feminine plural; ⁧הם⁩ is masculine plural.",
       "",
-      "That's the infinitive (to throw). Use it only after a word like רוצה, צריך, אוהב or יכול.",
-      "זורקת is feminine singular; הם is masculine plural."
+      "That's the infinitive (to throw). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
+      "⁧זורקת⁩ is feminine singular; ⁧הם⁩ is masculine plural."
      ]
     },
     {
@@ -625,7 +625,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לשמור): \"את ___ על הסדר בחדר?\"",
+     "stem": "Fill in the verb (⁧לשמור⁩): \"⁧את ___ על הסדר בחדר?⁩\"",
      "options": [
       "שומרים",
       "שומרות",
@@ -633,12 +633,12 @@
       "לשמור"
      ],
      "ans": 2,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: שומרת.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧שומרת⁩.",
      "why": [
-      "שומרים is masculine plural; the subject is one girl or woman.",
-      "שומרות is feminine plural; the subject is one girl or woman.",
+      "⁧שומרים⁩ is masculine plural; the subject is one girl or woman.",
+      "⁧שומרות⁩ is feminine plural; the subject is one girl or woman.",
       "",
-      "That's the infinitive (to keep). Use it only after a word like רוצה, צריך, אוהב or יכול."
+      "That's the infinitive (to keep). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩."
      ]
     },
     {
@@ -646,7 +646,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (להזמין): \"אמא ___ ספה חדשה.\"",
+     "stem": "Fill in the verb (⁧להזמין⁩): \"⁧אמא ___ ספה חדשה.⁩\"",
      "options": [
       "מזמינים",
       "מזמינות",
@@ -654,11 +654,11 @@
       "מזמינה"
      ],
      "ans": 3,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מזמינה.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧מזמינה⁩.",
      "why": [
-      "מזמינים is masculine plural; the subject is one girl or woman.",
-      "מזמינות is feminine plural; the subject is one girl or woman.",
-      "That's the infinitive (to invite). Use it only after a word like רוצה, צריך, אוהב or יכול.",
+      "⁧מזמינים⁩ is masculine plural; the subject is one girl or woman.",
+      "⁧מזמינות⁩ is feminine plural; the subject is one girl or woman.",
+      "That's the infinitive (to invite). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
       ""
      ]
     },
@@ -667,7 +667,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לסדר): \"הוא צריך ___ את הארון.\"",
+     "stem": "Fill in the verb (⁧לסדר⁩): \"⁧הוא צריך ___ את הארון.⁩\"",
      "options": [
       "מסדרים",
       "מסדרות",
@@ -675,11 +675,11 @@
       "לסדר"
      ],
      "ans": 3,
-     "exp": "After צריך comes the infinitive: לסדר.",
+     "exp": "After ⁧צריך⁩ comes the infinitive: ⁧לסדר⁩.",
      "why": [
-      "מסדרים is the present tense. After צריך the next verb is the infinitive.",
-      "מסדרות is the present tense. After צריך the next verb is the infinitive.",
-      "מסדרת is the present tense. After צריך the next verb is the infinitive.",
+      "⁧מסדרים⁩ is the present tense. After ⁧צריך⁩ the next verb is the infinitive.",
+      "⁧מסדרות⁩ is the present tense. After ⁧צריך⁩ the next verb is the infinitive.",
+      "⁧מסדרת⁩ is the present tense. After ⁧צריך⁩ the next verb is the infinitive.",
       ""
      ]
     }
@@ -691,7 +691,7 @@
    "mode": "practice",
    "tips": [
     "Type the Hebrew and press Check Answer. Vowels (nikkud) and extra spaces don't matter: type it the way you normally would.",
-    "After רוצה, צריך, אוהב or יכול: infinitive. Otherwise: present tense that matches the subject."
+    "After ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩: infinitive. Otherwise: present tense that matches the subject."
    ],
    "questions": [
     {
@@ -736,7 +736,7 @@
       },
       {
        "k": "e",
-       "prompt": "אני (boy) ___ (לשנוא) בלגן בחדר שלי.",
+       "prompt": "⁧אני⁩ (boy) ___ (⁧לשנוא⁩) ⁧בלגן בחדר שלי⁩.",
        "model": "שונא",
        "accept": [
         "שונא"
@@ -791,8 +791,8 @@
    "name": "Describing words (Exercise 5)",
    "mode": "practice",
    "tips": [
-    "The describing word matches the noun: ה for feminine, ים for masculine plural, ות for feminine plural.",
-    "חלונות, ארונות, כיסאות are masculine: גדולים, לבנים, נוחים."
+    "The describing word matches the noun: ⁧ה⁩ for feminine, ⁧ים⁩ for masculine plural, ⁧ות⁩ for feminine plural.",
+    "⁧חלונות, ארונות, כיסאות⁩ are masculine: ⁧גדולים, לבנים, נוחים⁩."
    ],
    "questions": [
     {
@@ -800,7 +800,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"הספה ___\" (אדום, אדום)",
+     "stem": "Fill in the right form: \"⁧הספה ___⁩\" (⁧אדום, אדום⁩)",
      "options": [
       "אדומים",
       "אדומה",
@@ -808,12 +808,12 @@
       "אדום"
      ],
      "ans": 1,
-     "exp": "The describing word matches the noun: the sofa is feminine singular, so הספה אדומה.",
+     "exp": "The describing word matches the noun. The sofa (⁧הספה⁩) is feminine singular, so: ⁧הספה אדומה⁩.",
      "why": [
-      "אדומים is masculine plural; הספה is feminine singular.",
+      "⁧אדומים⁩ is masculine plural; ⁧הספה⁩ is feminine singular.",
       "",
-      "אדומות is feminine plural; הספה is feminine singular.",
-      "אדום is masculine singular; הספה is feminine singular."
+      "⁧אדומות⁩ is feminine plural; ⁧הספה⁩ is feminine singular.",
+      "⁧אדום⁩ is masculine singular; ⁧הספה⁩ is feminine singular."
      ]
     },
     {
@@ -821,7 +821,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"הארונות ___\" (לבן, לבן)",
+     "stem": "Fill in the right form: \"⁧הארונות ___⁩\" (⁧לבן, לבן⁩)",
      "options": [
       "לבנות",
       "לבנה",
@@ -829,12 +829,12 @@
       "לבן"
      ],
      "ans": 2,
-     "exp": "The describing word matches the noun: the closets is masculine plural, so הארונות לבנים.",
+     "exp": "The describing word matches the noun. The closets (⁧הארונות⁩) are masculine plural, even though the word ends in ⁧ות⁩, so: ⁧הארונות לבנים⁩.",
      "why": [
-      "לבנות is feminine plural; הארונות is masculine plural (it ends in ות, but it's masculine).",
-      "לבנה is feminine singular; הארונות is masculine plural (it ends in ות, but it's masculine).",
+      "⁧לבנות⁩ is feminine plural; ⁧הארונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine).",
+      "⁧לבנה⁩ is feminine singular; ⁧הארונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine).",
       "",
-      "לבן is masculine singular; הארונות is masculine plural (it ends in ות, but it's masculine)."
+      "⁧לבן⁩ is masculine singular; ⁧הארונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine)."
      ]
     },
     {
@@ -842,7 +842,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"הדירה ___\" (מודרני, מודרני)",
+     "stem": "Fill in the right form: \"⁧הדירה ___⁩\" (⁧מודרני, מודרני⁩)",
      "options": [
       "מודרניים",
       "מודרניות",
@@ -850,11 +850,11 @@
       "מודרנית"
      ],
      "ans": 3,
-     "exp": "The describing word matches the noun: the apartment is feminine singular, so הדירה מודרנית.",
+     "exp": "The describing word matches the noun. The apartment (⁧הדירה⁩) is feminine singular, so: ⁧הדירה מודרנית⁩.",
      "why": [
-      "מודרניים is masculine plural; הדירה is feminine singular.",
-      "מודרניות is feminine plural; הדירה is feminine singular.",
-      "מודרני is masculine singular; הדירה is feminine singular.",
+      "⁧מודרניים⁩ is masculine plural; ⁧הדירה⁩ is feminine singular.",
+      "⁧מודרניות⁩ is feminine plural; ⁧הדירה⁩ is feminine singular.",
+      "⁧מודרני⁩ is masculine singular; ⁧הדירה⁩ is feminine singular.",
       ""
      ]
     },
@@ -863,7 +863,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"החלונות ___\" (גדול, גדול)",
+     "stem": "Fill in the right form: \"⁧החלונות ___⁩\" (⁧גדול, גדול⁩)",
      "options": [
       "גדולים",
       "גדולות",
@@ -871,12 +871,12 @@
       "גדול"
      ],
      "ans": 0,
-     "exp": "The describing word matches the noun: the windows is masculine plural, so החלונות גדולים.",
+     "exp": "The describing word matches the noun. The windows (⁧החלונות⁩) are masculine plural, even though the word ends in ⁧ות⁩, so: ⁧החלונות גדולים⁩.",
      "why": [
       "",
-      "גדולות is feminine plural; החלונות is masculine plural (it ends in ות, but it's masculine).",
-      "גדולה is feminine singular; החלונות is masculine plural (it ends in ות, but it's masculine).",
-      "גדול is masculine singular; החלונות is masculine plural (it ends in ות, but it's masculine)."
+      "⁧גדולות⁩ is feminine plural; ⁧החלונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine).",
+      "⁧גדולה⁩ is feminine singular; ⁧החלונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine).",
+      "⁧גדול⁩ is masculine singular; ⁧החלונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine)."
      ]
     },
     {
@@ -884,7 +884,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"הכיסאות ___\" (נוח, נוח)",
+     "stem": "Fill in the right form: \"⁧הכיסאות ___⁩\" (⁧נוח, נוח⁩)",
      "options": [
       "נוחות",
       "נוחים",
@@ -892,12 +892,12 @@
       "נוח"
      ],
      "ans": 1,
-     "exp": "The describing word matches the noun: the chairs is masculine plural, so הכיסאות נוחים.",
+     "exp": "The describing word matches the noun. The chairs (⁧הכיסאות⁩) are masculine plural, even though the word ends in ⁧ות⁩, so: ⁧הכיסאות נוחים⁩.",
      "why": [
-      "נוחות is feminine plural; הכיסאות is masculine plural (it ends in ות, but it's masculine).",
+      "⁧נוחות⁩ is feminine plural; ⁧הכיסאות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine).",
       "",
-      "נוחה is feminine singular; הכיסאות is masculine plural (it ends in ות, but it's masculine).",
-      "נוח is masculine singular; הכיסאות is masculine plural (it ends in ות, but it's masculine)."
+      "⁧נוחה⁩ is feminine singular; ⁧הכיסאות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine).",
+      "⁧נוח⁩ is masculine singular; ⁧הכיסאות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine)."
      ]
     },
     {
@@ -905,7 +905,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"האמבטיה ___\" (יָשָׁן, יָשָׁן)",
+     "stem": "Fill in the right form: \"⁧האמבטיה ___⁩\" (⁧יָשָׁן, יָשָׁן⁩)",
      "options": [
       "יְשָׁנִים",
       "יְשָׁנוֹת",
@@ -913,12 +913,12 @@
       "יָשָׁן"
      ],
      "ans": 2,
-     "exp": "The describing word matches the noun: the bathtub is feminine singular, so האמבטיה יְשָׁנָה.",
+     "exp": "The describing word matches the noun. The bathtub (⁧האמבטיה⁩) is feminine singular, so: ⁧האמבטיה יְשָׁנָה⁩.",
      "why": [
-      "יְשָׁנִים is masculine plural; האמבטיה is feminine singular.",
-      "יְשָׁנוֹת is feminine plural; האמבטיה is feminine singular.",
+      "⁧יְשָׁנִים⁩ is masculine plural; ⁧האמבטיה⁩ is feminine singular.",
+      "⁧יְשָׁנוֹת⁩ is feminine plural; ⁧האמבטיה⁩ is feminine singular.",
       "",
-      "יָשָׁן is masculine singular; האמבטיה is feminine singular."
+      "⁧יָשָׁן⁩ is masculine singular; ⁧האמבטיה⁩ is feminine singular."
      ]
     },
     {
@@ -926,7 +926,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"הפרחים ___\" (צהוב, צהוב)",
+     "stem": "Fill in the right form: \"⁧הפרחים ___⁩\" (⁧צהוב, צהוב⁩)",
      "options": [
       "צהובות",
       "צהובה",
@@ -934,11 +934,11 @@
       "צהובים"
      ],
      "ans": 3,
-     "exp": "The describing word matches the noun: the flowers is masculine plural, so הפרחים צהובים.",
+     "exp": "The describing word matches the noun. The flowers (⁧הפרחים⁩) are masculine plural, so: ⁧הפרחים צהובים⁩.",
      "why": [
-      "צהובות is feminine plural; הפרחים is masculine plural.",
-      "צהובה is feminine singular; הפרחים is masculine plural.",
-      "צהוב is masculine singular; הפרחים is masculine plural.",
+      "⁧צהובות⁩ is feminine plural; ⁧הפרחים⁩ is masculine plural.",
+      "⁧צהובה⁩ is feminine singular; ⁧הפרחים⁩ is masculine plural.",
+      "⁧צהוב⁩ is masculine singular; ⁧הפרחים⁩ is masculine plural.",
       ""
      ]
     },
@@ -947,7 +947,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"המיטה ___\" (נחמד, נחמד)",
+     "stem": "Fill in the right form: \"⁧המיטה ___⁩\" (⁧נחמד, נחמד⁩)",
      "options": [
       "נחמדה",
       "נחמדים",
@@ -955,12 +955,12 @@
       "נחמד"
      ],
      "ans": 0,
-     "exp": "The describing word matches the noun: the bed is feminine singular, so המיטה נחמדה.",
+     "exp": "The describing word matches the noun. The bed (⁧המיטה⁩) is feminine singular, so: ⁧המיטה נחמדה⁩.",
      "why": [
       "",
-      "נחמדים is masculine plural; המיטה is feminine singular.",
-      "נחמדות is feminine plural; המיטה is feminine singular.",
-      "נחמד is masculine singular; המיטה is feminine singular."
+      "⁧נחמדים⁩ is masculine plural; ⁧המיטה⁩ is feminine singular.",
+      "⁧נחמדות⁩ is feminine plural; ⁧המיטה⁩ is feminine singular.",
+      "⁧נחמד⁩ is masculine singular; ⁧המיטה⁩ is feminine singular."
      ]
     },
     {
@@ -968,17 +968,17 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"הציורים ___\" (יפה, יפה)",
+     "stem": "Fill in the right form: \"⁧הציורים ___⁩\" (⁧יפה, יפה⁩)",
      "options": [
       "יפות",
       "יפה",
       "יפים"
      ],
      "ans": 2,
-     "exp": "The describing word matches the noun: the drawings is masculine plural, so הציורים יפים.",
+     "exp": "The describing word matches the noun. The drawings (⁧הציורים⁩) are masculine plural, so: ⁧הציורים יפים⁩.",
      "why": [
-      "יפות is feminine plural; הציורים is masculine plural.",
-      "יפה is masculine singular; הציורים is masculine plural.",
+      "⁧יפות⁩ is feminine plural; ⁧הציורים⁩ is masculine plural.",
+      "⁧יפה⁩ is masculine singular; ⁧הציורים⁩ is masculine plural.",
       ""
      ]
     },
@@ -987,18 +987,18 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"המבחן ___\" (קשה, קשה)",
+     "stem": "Fill in the right form: \"⁧המבחן ___⁩\" (⁧קשה, קשה⁩)",
      "options": [
       "קשה",
       "קשים",
       "קשות"
      ],
      "ans": 0,
-     "exp": "The describing word matches the noun: the test is masculine singular, so המבחן קשה.",
+     "exp": "The describing word matches the noun. The test (⁧המבחן⁩) is masculine singular, so: ⁧המבחן קשה⁩.",
      "why": [
       "",
-      "קשים is masculine plural; המבחן is masculine singular.",
-      "קשות is feminine plural; המבחן is masculine singular."
+      "⁧קשים⁩ is masculine plural; ⁧המבחן⁩ is masculine singular.",
+      "⁧קשות⁩ is feminine plural; ⁧המבחן⁩ is masculine singular."
      ]
     }
    ],
@@ -1116,7 +1116,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"ארונות\" mean?",
+     "stem": "What does \"⁧ארונות⁩\" mean?",
      "options": [
       "to keep",
       "shelves",
@@ -1124,12 +1124,12 @@
       "exactly"
      ],
      "ans": 2,
-     "exp": "ארונות = closets.",
+     "exp": "⁧ארונות⁩ = closets.",
      "why": [
-      "That's לשמור.",
-      "That's מדפים.",
+      "That's ⁧לשמור⁩.",
+      "That's ⁧מדפים⁩.",
       "",
-      "That's בדיוק."
+      "That's ⁧בדיוק⁩."
      ]
     },
     {
@@ -1137,7 +1137,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"אמבטיות\" mean?",
+     "stem": "What does \"⁧אמבטיות⁩\" mean?",
      "options": [
       "to throw",
       "to paint",
@@ -1145,11 +1145,11 @@
       "bathtubs"
      ],
      "ans": 3,
-     "exp": "אמבטיות = bathtubs.",
+     "exp": "⁧אמבטיות⁩ = bathtubs.",
      "why": [
-      "That's לזרוק.",
-      "That's לצבוע.",
-      "That's ארונות.",
+      "That's ⁧לזרוק⁩.",
+      "That's ⁧לצבוע⁩.",
+      "That's ⁧ארונות⁩.",
       ""
      ]
     },
@@ -1158,7 +1158,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"זורקת\" mean?",
+     "stem": "What does \"⁧זורקת⁩\" mean?",
      "options": [
       "throws (she)",
       "upside down (f)",
@@ -1166,12 +1166,12 @@
       "for example"
      ],
      "ans": 0,
-     "exp": "זורקת = throws (she).",
+     "exp": "⁧זורקת⁩ = throws (she).",
      "why": [
       "",
-      "That's הפוכה.",
-      "That's מוצאת.",
-      "That's למשל."
+      "That's ⁧הפוכה⁩.",
+      "That's ⁧מוצאת⁩.",
+      "That's ⁧למשל⁩."
      ]
     },
     {
@@ -1179,7 +1179,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לזרוק\" mean?",
+     "stem": "What does \"⁧לזרוק⁩\" mean?",
      "options": [
       "bathtubs",
       "to throw",
@@ -1187,12 +1187,12 @@
       "closets"
      ],
      "ans": 1,
-     "exp": "לזרוק = to throw.",
+     "exp": "⁧לזרוק⁩ = to throw.",
      "why": [
-      "That's אמבטיות.",
+      "That's ⁧אמבטיות⁩.",
       "",
-      "That's לצבוע.",
-      "That's ארונות."
+      "That's ⁧לצבוע⁩.",
+      "That's ⁧ארונות⁩."
      ]
     },
     {
@@ -1200,7 +1200,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"חשוב\" mean?",
+     "stem": "What does \"⁧חשוב⁩\" mean?",
      "options": [
       "to request",
       "bathtubs",
@@ -1208,12 +1208,12 @@
       "to throw"
      ],
      "ans": 2,
-     "exp": "חשוב = important.",
+     "exp": "⁧חשוב⁩ = important.",
      "why": [
-      "That's לבקש.",
-      "That's אמבטיות.",
+      "That's ⁧לבקש⁩.",
+      "That's ⁧אמבטיות⁩.",
       "",
-      "That's לזרוק."
+      "That's ⁧לזרוק⁩."
      ]
     },
     {
@@ -1221,7 +1221,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להזמין\" mean?",
+     "stem": "What does \"⁧להזמין⁩\" mean?",
      "options": [
       "anew, over again",
       "upside down (f)",
@@ -1229,11 +1229,11 @@
       "to invite, order"
      ],
      "ans": 3,
-     "exp": "להזמין = to invite, order.",
+     "exp": "⁧להזמין⁩ = to invite, order.",
      "why": [
-      "That's מחדש.",
-      "That's הפוכה.",
-      "That's כמה עולה?.",
+      "That's ⁧מחדש⁩.",
+      "That's ⁧הפוכה⁩.",
+      "That's ⁧כמה עולה⁩?.",
       ""
      ]
     },
@@ -1242,7 +1242,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מוצאת\" mean?",
+     "stem": "What does \"⁧מוצאת⁩\" mean?",
      "options": [
       "finds (she)",
       "for example",
@@ -1250,12 +1250,12 @@
       "to request"
      ],
      "ans": 0,
-     "exp": "מוצאת = finds (she).",
+     "exp": "⁧מוצאת⁩ = finds (she).",
      "why": [
       "",
-      "That's למשל.",
-      "That's זורקת.",
-      "That's לבקש."
+      "That's ⁧למשל⁩.",
+      "That's ⁧זורקת⁩.",
+      "That's ⁧לבקש⁩."
      ]
     },
     {
@@ -1263,7 +1263,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לשמור\" mean?",
+     "stem": "What does \"⁧לשמור⁩\" mean?",
      "options": [
       "closets",
       "to keep",
@@ -1271,12 +1271,12 @@
       "exactly"
      ],
      "ans": 1,
-     "exp": "לשמור = to keep.",
+     "exp": "⁧לשמור⁩ = to keep.",
      "why": [
-      "That's ארונות.",
+      "That's ⁧ארונות⁩.",
       "",
-      "That's מדפים.",
-      "That's בדיוק."
+      "That's ⁧מדפים⁩.",
+      "That's ⁧בדיוק⁩."
      ]
     },
     {
@@ -1284,7 +1284,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"הפוכה\" mean?",
+     "stem": "What does \"⁧הפוכה⁩\" mean?",
      "options": [
       "how much is it?",
       "to invite, order",
@@ -1292,12 +1292,12 @@
       "anew, over again"
      ],
      "ans": 2,
-     "exp": "הפוכה = upside down (f).",
+     "exp": "⁧הפוכה⁩ = upside down (f).",
      "why": [
-      "That's כמה עולה?.",
-      "That's להזמין.",
+      "That's ⁧כמה עולה⁩?.",
+      "That's ⁧להזמין⁩.",
       "",
-      "That's מחדש."
+      "That's ⁧מחדש⁩."
      ]
     },
     {
@@ -1305,7 +1305,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מדפים\" mean?",
+     "stem": "What does \"⁧מדפים⁩\" mean?",
      "options": [
       "closets",
       "to keep",
@@ -1313,12 +1313,12 @@
       "exactly"
      ],
      "ans": 2,
-     "exp": "מדפים = shelves.",
+     "exp": "⁧מדפים⁩ = shelves.",
      "why": [
-      "That's ארונות.",
-      "That's לשמור.",
+      "That's ⁧ארונות⁩.",
+      "That's ⁧לשמור⁩.",
       "",
-      "That's בדיוק."
+      "That's ⁧בדיוק⁩."
      ]
     },
     {
@@ -1326,7 +1326,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לצבוע\" mean?",
+     "stem": "What does \"⁧לצבוע⁩\" mean?",
      "options": [
       "bathtubs",
       "to throw",
@@ -1334,11 +1334,11 @@
       "to paint"
      ],
      "ans": 3,
-     "exp": "לצבוע = to paint.",
+     "exp": "⁧לצבוע⁩ = to paint.",
      "why": [
-      "That's אמבטיות.",
-      "That's לזרוק.",
-      "That's ארונות.",
+      "That's ⁧אמבטיות⁩.",
+      "That's ⁧לזרוק⁩.",
+      "That's ⁧ארונות⁩.",
       ""
      ]
     },
@@ -1347,7 +1347,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"אף פעם (לא)\" mean?",
+     "stem": "What does \"⁧אף פעם (לא)⁩\" mean?",
      "options": [
       "never",
       "alone",
@@ -1355,12 +1355,12 @@
       "mess"
      ],
      "ans": 0,
-     "exp": "אף פעם (לא) = never.",
+     "exp": "⁧אף פעם⁩ (⁧לא⁩) = never.",
      "why": [
       "",
-      "That's לבד.",
-      "That's משוגע.",
-      "That's בלגן."
+      "That's ⁧לבד⁩.",
+      "That's ⁧משוגע⁩.",
+      "That's ⁧בלגן⁩."
      ]
     },
     {
@@ -1368,7 +1368,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"בדיוק\" mean?",
+     "stem": "What does \"⁧בדיוק⁩\" mean?",
      "options": [
       "closets",
       "exactly",
@@ -1376,12 +1376,12 @@
       "shelves"
      ],
      "ans": 1,
-     "exp": "בדיוק = exactly.",
+     "exp": "⁧בדיוק⁩ = exactly.",
      "why": [
-      "That's ארונות.",
+      "That's ⁧ארונות⁩.",
       "",
-      "That's לשמור.",
-      "That's מדפים."
+      "That's ⁧לשמור⁩.",
+      "That's ⁧מדפים⁩."
      ]
     },
     {
@@ -1389,7 +1389,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"בלגן\" mean?",
+     "stem": "What does \"⁧בלגן⁩\" mean?",
      "options": [
       "never",
       "alone",
@@ -1397,12 +1397,12 @@
       "crazy"
      ],
      "ans": 2,
-     "exp": "בלגן = mess.",
+     "exp": "⁧בלגן⁩ = mess.",
      "why": [
-      "That's אף פעם (לא).",
-      "That's לבד.",
+      "That's ⁧אף פעם⁩ (⁧לא⁩).",
+      "That's ⁧לבד⁩.",
       "",
-      "That's משוגע."
+      "That's ⁧משוגע⁩."
      ]
     },
     {
@@ -1410,7 +1410,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"פרסומת\" mean?",
+     "stem": "What does \"⁧פרסומת⁩\" mean?",
      "options": [
       "mess",
       "never",
@@ -1418,11 +1418,11 @@
       "ad"
      ],
      "ans": 3,
-     "exp": "פרסומת = ad.",
+     "exp": "⁧פרסומת⁩ = ad.",
      "why": [
-      "That's בלגן.",
-      "That's אף פעם (לא).",
-      "That's לבד.",
+      "That's ⁧בלגן⁩.",
+      "That's ⁧אף פעם⁩ (⁧לא⁩).",
+      "That's ⁧לבד⁩.",
       ""
      ]
     },
@@ -1431,7 +1431,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מחדש\" mean?",
+     "stem": "What does \"⁧מחדש⁩\" mean?",
      "options": [
       "anew, over again",
       "to invite, order",
@@ -1439,12 +1439,12 @@
       "how much is it?"
      ],
      "ans": 0,
-     "exp": "מחדש = anew, over again.",
+     "exp": "⁧מחדש⁩ = anew, over again.",
      "why": [
       "",
-      "That's להזמין.",
-      "That's הפוכה.",
-      "That's כמה עולה?."
+      "That's ⁧להזמין⁩.",
+      "That's ⁧הפוכה⁩.",
+      "That's ⁧כמה עולה⁩?."
      ]
     },
     {
@@ -1452,7 +1452,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לבד\" mean?",
+     "stem": "What does \"⁧לבד⁩\" mean?",
      "options": [
       "never",
       "alone",
@@ -1460,12 +1460,12 @@
       "mess"
      ],
      "ans": 1,
-     "exp": "לבד = alone.",
+     "exp": "⁧לבד⁩ = alone.",
      "why": [
-      "That's אף פעם (לא).",
+      "That's ⁧אף פעם⁩ (⁧לא⁩).",
       "",
-      "That's משוגע.",
-      "That's בלגן."
+      "That's ⁧משוגע⁩.",
+      "That's ⁧בלגן⁩."
      ]
     },
     {
@@ -1473,7 +1473,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"למשל\" mean?",
+     "stem": "What does \"⁧למשל⁩\" mean?",
      "options": [
       "finds (she)",
       "throws (she)",
@@ -1481,12 +1481,12 @@
       "to request"
      ],
      "ans": 2,
-     "exp": "למשל = for example.",
+     "exp": "⁧למשל⁩ = for example.",
      "why": [
-      "That's מוצאת.",
-      "That's זורקת.",
+      "That's ⁧מוצאת⁩.",
+      "That's ⁧זורקת⁩.",
       "",
-      "That's לבקש."
+      "That's ⁧לבקש⁩."
      ]
     },
     {
@@ -1494,7 +1494,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"משוגע\" mean?",
+     "stem": "What does \"⁧משוגע⁩\" mean?",
      "options": [
       "never",
       "alone",
@@ -1502,11 +1502,11 @@
       "crazy"
      ],
      "ans": 3,
-     "exp": "משוגע = crazy.",
+     "exp": "⁧משוגע⁩ = crazy.",
      "why": [
-      "That's אף פעם (לא).",
-      "That's לבד.",
-      "That's בלגן.",
+      "That's ⁧אף פעם⁩ (⁧לא⁩).",
+      "That's ⁧לבד⁩.",
+      "That's ⁧בלגן⁩.",
       ""
      ]
     },
@@ -1515,7 +1515,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לבקש\" mean?",
+     "stem": "What does \"⁧לבקש⁩\" mean?",
      "options": [
       "finds (she)",
       "important",
@@ -1523,11 +1523,11 @@
       "to request"
      ],
      "ans": 3,
-     "exp": "לבקש = to request.",
+     "exp": "⁧לבקש⁩ = to request.",
      "why": [
-      "That's מוצאת.",
-      "That's חשוב.",
-      "That's למשל.",
+      "That's ⁧מוצאת⁩.",
+      "That's ⁧חשוב⁩.",
+      "That's ⁧למשל⁩.",
       ""
      ]
     },
@@ -1536,7 +1536,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"כמה עולה?\" mean?",
+     "stem": "What does \"⁧כמה עולה?⁩\" mean?",
      "options": [
       "how much is it?",
       "upside down (f)",
@@ -1544,12 +1544,12 @@
       "anew, over again"
      ],
      "ans": 0,
-     "exp": "כמה עולה? = how much is it?.",
+     "exp": "⁧כמה עולה⁩? = how much is it?.",
      "why": [
       "",
-      "That's הפוכה.",
-      "That's להזמין.",
-      "That's מחדש."
+      "That's ⁧הפוכה⁩.",
+      "That's ⁧להזמין⁩.",
+      "That's ⁧מחדש⁩."
      ]
     }
    ],
@@ -1567,7 +1567,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"אני רוצה לקנות ספה, אבל ___ היא?\"",
+     "stem": "Which word completes the sentence? \"⁧אני רוצה לקנות ספה, אבל ___ היא?⁩\"",
      "options": [
       "כמה עולה",
       "למשל",
@@ -1575,12 +1575,12 @@
       "אף פעם לא"
      ],
      "ans": 0,
-     "exp": "כמה עולה fits the sentence.",
+     "exp": "⁧כמה עולה⁩ fits the sentence.",
      "why": [
       "",
-      "למשל means for example.",
-      "מחדש means anew.",
-      "אף פעם לא means never."
+      "⁧למשל⁩ means for example.",
+      "⁧מחדש⁩ means anew.",
+      "⁧אף פעם לא⁩ means never."
      ]
     },
     {
@@ -1588,7 +1588,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"הוא גר ___; אין לו שותפים.\"",
+     "stem": "Which word completes the sentence? \"⁧הוא גר ___; אין לו שותפים.⁩\"",
      "options": [
       "בדיוק",
       "לבד",
@@ -1596,12 +1596,12 @@
       "מחדש"
      ],
      "ans": 1,
-     "exp": "לבד fits the sentence.",
+     "exp": "⁧לבד⁩ fits the sentence.",
      "why": [
-      "בדיוק means exactly.",
+      "⁧בדיוק⁩ means exactly.",
       "",
-      "למשל means for example.",
-      "מחדש means anew."
+      "⁧למשל⁩ means for example.",
+      "⁧מחדש⁩ means anew."
      ]
     },
     {
@@ -1609,7 +1609,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"אנחנו צובעים את הקירות ___.\"",
+     "stem": "Which word completes the sentence? \"⁧אנחנו צובעים את הקירות ___.⁩\"",
      "options": [
       "לבד",
       "כמה עולה",
@@ -1617,12 +1617,12 @@
       "למשל"
      ],
      "ans": 2,
-     "exp": "מחדש fits the sentence.",
+     "exp": "⁧מחדש⁩ fits the sentence.",
      "why": [
-      "לבד means alone.",
+      "⁧לבד⁩ means alone.",
       "That asks a price.",
       "",
-      "למשל means for example."
+      "⁧למשל⁩ means for example."
      ]
     },
     {
@@ -1630,7 +1630,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"אני אוהבת צבעים, ___ כחול וירוק.\"",
+     "stem": "Which word completes the sentence? \"⁧אני אוהבת צבעים, ___ כחול וירוק.⁩\"",
      "options": [
       "בדיוק",
       "לבד",
@@ -1638,11 +1638,11 @@
       "למשל"
      ],
      "ans": 3,
-     "exp": "למשל fits the sentence.",
+     "exp": "⁧למשל⁩ fits the sentence.",
      "why": [
-      "בדיוק means exactly.",
-      "לבד means alone.",
-      "אף פעם means never.",
+      "⁧בדיוק⁩ means exactly.",
+      "⁧לבד⁩ means alone.",
+      "⁧אף פעם⁩ means never.",
       ""
      ]
     },
@@ -1651,7 +1651,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"הוא ___ לא זורק דברים.\"",
+     "stem": "Which word completes the sentence? \"⁧הוא ___ לא זורק דברים.⁩\"",
      "options": [
       "אף פעם",
       "למשל",
@@ -1659,12 +1659,12 @@
       "בדיוק"
      ],
      "ans": 0,
-     "exp": "אף פעם fits the sentence.",
+     "exp": "⁧אף פעם⁩ fits the sentence.",
      "why": [
       "",
-      "למשל means for example.",
+      "⁧למשל⁩ means for example.",
       "That asks a price.",
-      "בדיוק means exactly."
+      "⁧בדיוק⁩ means exactly."
      ]
     },
     {
@@ -1672,7 +1672,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"השעה ___ שלוש, לא שלוש ורבע.\"",
+     "stem": "Which word completes the sentence? \"⁧השעה ___ שלוש, לא שלוש ורבע.⁩\"",
      "options": [
       "מחדש",
       "בדיוק",
@@ -1680,12 +1680,12 @@
       "לבד"
      ],
      "ans": 1,
-     "exp": "בדיוק fits the sentence.",
+     "exp": "⁧בדיוק⁩ fits the sentence.",
      "why": [
-      "מחדש means anew.",
+      "⁧מחדש⁩ means anew.",
       "",
-      "אף פעם means never.",
-      "לבד means alone."
+      "⁧אף פעם⁩ means never.",
+      "⁧לבד⁩ means alone."
      ]
     },
     {
@@ -1693,7 +1693,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"יש הרבה ___ בחדר שלו; הוא לא מסדר אותו.\"",
+     "stem": "Which word completes the sentence? \"⁧יש הרבה ___ בחדר שלו; הוא לא מסדר אותו.⁩\"",
      "options": [
       "סדר",
       "אמת",
@@ -1701,12 +1701,12 @@
       "ציונים"
      ],
      "ans": 2,
-     "exp": "בלגן fits the sentence.",
+     "exp": "⁧בלגן⁩ fits the sentence.",
      "why": [
-      "סדר is order, the opposite.",
-      "אמת means truth.",
+      "⁧סדר⁩ is order, the opposite.",
+      "⁧אמת⁩ means truth.",
       "",
-      "ציונים are grades."
+      "⁧ציונים⁩ are grades."
      ]
     },
     {
@@ -1714,7 +1714,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"בטלוויזיה יש ___ לספה חדשה.\"",
+     "stem": "Which word completes the sentence? \"⁧בטלוויזיה יש ___ לספה חדשה.⁩\"",
      "options": [
       "אמבטיה",
       "מקלחת",
@@ -1722,11 +1722,11 @@
       "פרסומת"
      ],
      "ans": 3,
-     "exp": "פרסומת fits the sentence.",
+     "exp": "⁧פרסומת⁩ fits the sentence.",
      "why": [
-      "An אמבטיה is a bathtub.",
-      "A מקלחת is a shower.",
-      "A ציון is a grade.",
+      "An ⁧אמבטיה⁩ is a bathtub.",
+      "A ⁧מקלחת⁩ is a shower.",
+      "A ⁧ציון⁩ is a grade.",
       ""
      ]
     },
@@ -1735,7 +1735,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"קיבלתי ___ טוב במבחן!\"",
+     "stem": "Which word completes the sentence? \"⁧קיבלתי ___ טוב במבחן!⁩\"",
      "options": [
       "ציון",
       "צבע",
@@ -1743,12 +1743,12 @@
       "שטיח"
      ],
      "ans": 0,
-     "exp": "ציון fits the sentence.",
+     "exp": "⁧ציון⁩ fits the sentence.",
      "why": [
       "",
-      "צבע is a color.",
-      "ציור is a drawing.",
-      "שטיח is a rug."
+      "⁧צבע⁩ is a color.",
+      "⁧ציור⁩ is a drawing.",
+      "⁧שטיח⁩ is a rug."
      ]
     },
     {
@@ -1756,7 +1756,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Word bank",
-     "stem": "Which word completes the sentence? \"אני שם את הספרים על ה___.\"",
+     "stem": "Which word completes the sentence? \"⁧אני שם את הספרים על ה___.⁩\"",
      "options": [
       "מדף",
       "קיר",
@@ -1764,12 +1764,12 @@
       "מטבח"
      ],
      "ans": 0,
-     "exp": "מדף fits the sentence.",
+     "exp": "⁧מדף⁩ fits the sentence.",
      "why": [
       "",
-      "You hang things on a קיר (wall).",
-      "אור is light.",
-      "מטבח is a kitchen."
+      "You hang things on a ⁧קיר⁩ (wall).",
+      "⁧אור⁩ is light.",
+      "⁧מטבח⁩ is a kitchen."
      ]
     }
    ],
@@ -1794,7 +1794,7 @@
        "prompt": "I (a girl) tidy my room.",
        "skill": "Writing in Hebrew",
        "model": "אני מסדרת את החדר שלי.",
-       "earns": "Present tense, feminine (מסדרת), and שלי after the noun.",
+       "earns": "Present tense, feminine (⁧מסדרת⁩), and ⁧שלי⁩ after the noun.",
        "check": [
         [
          "מסדרת"
@@ -1804,8 +1804,8 @@
         ]
        ],
        "checkLabels": [
-        "Present tense, feminine: מסדרת",
-        "My room: החדר שלי"
+        "Present tense, feminine: ⁧מסדרת⁩",
+        "My room: ⁧החדר שלי⁩"
        ]
       },
       {
@@ -1813,7 +1813,7 @@
        "prompt": "Dana wants to paint her room.",
        "skill": "Writing in Hebrew",
        "model": "דנה רוצה לצבוע את החדר שלה.",
-       "earns": "רוצה + the infinitive לצבוע, and שלה.",
+       "earns": "⁧רוצה⁩ + the infinitive ⁧לצבוע⁩, and ⁧שלה⁩.",
        "check": [
         [
          "רוצה"
@@ -1827,8 +1827,8 @@
        ],
        "checkLabels": [
         "רוצה",
-        "Infinitive: לצבוע",
-        "Her: שלה"
+        "Infinitive: ⁧לצבוע⁩",
+        "Her: ⁧שלה⁩"
        ]
       },
       {
@@ -1836,7 +1836,7 @@
        "prompt": "In our living room there are three sofas and two rugs.",
        "skill": "Writing in Hebrew",
        "model": "בסלון שלנו יש שלוש ספות ושני שטיחים.",
-       "earns": "Feminine three with ספות, masculine two with שטיחים.",
+       "earns": "Feminine three with ⁧ספות⁩, masculine two with ⁧שטיחים⁩.",
        "check": [
         [
          "שלוש"
@@ -1853,10 +1853,10 @@
         ]
        ],
        "checkLabels": [
-        "Three (f): שלוש",
-        "Sofas: ספות",
-        "Two (m): שני",
-        "Rugs: שטיחים"
+        "Three (f): ⁧שלוש⁩",
+        "Sofas: ⁧ספות⁩",
+        "Two (m): ⁧שני⁩",
+        "Rugs: ⁧שטיחים⁩"
        ]
       },
       {
@@ -1864,14 +1864,14 @@
        "prompt": "The windows are big.",
        "skill": "Writing in Hebrew",
        "model": "החלונות גדולים.",
-       "earns": "חלונות is masculine, so גדולים.",
+       "earns": "⁧חלונות⁩ is masculine, so ⁧גדולים⁩.",
        "check": [
         [
          "גדולים"
         ]
        ],
        "checkLabels": [
-        "Masculine plural: גדולים"
+        "Masculine plural: ⁧גדולים⁩"
        ]
       },
       {
@@ -1879,7 +1879,7 @@
        "prompt": "He likes to draw flowers.",
        "skill": "Writing in Hebrew",
        "model": "הוא אוהב לצייר פרחים.",
-       "earns": "אוהב + the infinitive לצייר.",
+       "earns": "⁧אוהב⁩ + the infinitive ⁧לצייר⁩.",
        "check": [
         [
          "אוהב"
@@ -1893,8 +1893,8 @@
        ],
        "checkLabels": [
         "אוהב",
-        "Infinitive: לצייר",
-        "Flowers: פרחים"
+        "Infinitive: ⁧לצייר⁩",
+        "Flowers: ⁧פרחים⁩"
        ]
       }
      ]
@@ -1903,14 +1903,14 @@
      "id": "S2",
      "type": "saq",
      "title": "My dream room",
-     "lead": "Describe your dream room in 4 or 5 sentences (from your review sheet). Use numbers, colors and describing words, and of course שלי.",
+     "lead": "Describe your dream room in 4 or 5 sentences (from your review sheet). Use numbers, colors and describing words, and of course ⁧שלי⁩.",
      "parts": [
       {
        "k": "A",
        "prompt": "Describe your dream room.",
        "skill": "Writing in Hebrew",
        "model": "החדר שלי גדול ומודרני. בחדר יש מיטה אחת גדולה ושני ארונות לבנים. על הקיר יש שלושה ציורים. השטיח שלי כחול והספה נוחה. אני אוהב לסדר את החדר שלי.",
-       "earns": "You use יש, שלי, a number that matches its noun and a describing word that matches its noun.",
+       "earns": "You use ⁧יש, שלי⁩, a number that matches its noun and a describing word that matches its noun.",
        "check": [
         [
          "יש"
@@ -1964,8 +1964,8 @@
         ]
        ],
        "checkLabels": [
-        "There is: יש",
-        "My: שלי",
+        "There is: ⁧יש⁩",
+        "My: ⁧שלי⁩",
         "A number",
         "A describing word"
        ]

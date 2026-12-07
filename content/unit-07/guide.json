@@ -5,10 +5,10 @@
    "title": "Picking the number",
    "deck": 6,
    "steps": [
-    "Find the noun and its gender (check the card: ות doesn't always mean feminine)",
-    "Masculine noun: the number with ה (שלושה)",
-    "Feminine noun: the number without ה (שלוש)",
-    "Eight: שְׁמוֹנָה (m) / שְׁמוֹנֶה (f)",
+    "Find the noun and its gender (check the card: ⁧ות⁩ doesn't always mean feminine)",
+    "Masculine noun: the number with ⁧ה⁩ (⁧שלושה⁩)",
+    "Feminine noun: the number without ⁧ה⁩ (⁧שלוש⁩)",
+    "Eight: ⁧שְׁמוֹנָה⁩ (m) / ⁧שְׁמוֹנֶה⁩ (f)",
     "One goes after the noun; 2 to 10 go before it"
    ]
   },
@@ -17,10 +17,10 @@
    "title": "Picking the verb form",
    "deck": 5,
    "steps": [
-    "Is there רוצה, צריך, אוהב or יכול before the blank?",
-    "Yes: write the infinitive (ל…): רוצה לסדר",
+    "Is there ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩ before the blank?",
+    "Yes: write the infinitive (⁧ל⁩…): ⁧רוצה לסדר⁩",
     "No: present tense",
-    "Match the subject: מסדר (he), מסדרת (she), מסדרים (they m), מסדרות (they f)"
+    "Match the subject: ⁧מסדר⁩ (he), ⁧מסדרת⁩ (she), ⁧מסדרים⁩ (they m), ⁧מסדרות⁩ (they f)"
    ]
   },
   {
@@ -29,10 +29,10 @@
    "deck": 3,
    "steps": [
     "Find the noun it describes",
-    "Gender: check the card (חלונות, ארונות, כיסאות, קירות are masculine)",
+    "Gender: check the card (⁧חלונות, ארונות, כיסאות, קירות⁩ are masculine)",
     "Singular or plural?",
-    "Pick the form: ­— / ה / ים / ות",
-    "If the noun has ה (the) and it's a phrase, add ה: הספה הלבנה"
+    "Pick the form: ­— / ⁧ה / ים / ות⁩",
+    "If the noun has ⁧ה⁩ (the) and it's a phrase, add ⁧ה⁩: ⁧הספה הלבנה⁩"
    ]
   }
  ],
@@ -94,6 +94,121 @@
      "10",
      "עשרה",
      "עשר"
+    ]
+   ]
+  },
+  {
+   "title": "Present tense vs. infinitive",
+   "rows": [
+    [
+     "Present tense (matches the subject)",
+     "Infinitive (after ⁧רוצה, צריך, אוהב, יכול⁩)"
+    ],
+    [
+     "אני מסדרת את החדר.",
+     "אני רוצה לסדר את החדר."
+    ],
+    [
+     "הוא מצייר ציור.",
+     "הוא אוהב לצייר."
+    ],
+    [
+     "היא משלמת כסף.",
+     "היא צריכה לשלם כסף."
+    ],
+    [
+     "אנחנו שומרים על הסדר.",
+     "אנחנו רוצים לשמור על הסדר."
+    ]
+   ]
+  },
+  {
+   "title": "Present tense endings",
+   "rows": [
+    [
+     "Who",
+     "Ending",
+     "Example"
+    ],
+    [
+     "he (m)",
+     "no ending",
+     "מסדר"
+    ],
+    [
+     "she (f)",
+     "⁧ת⁩ or ⁧ה⁩",
+     "מסדרת · מזמינה"
+    ],
+    [
+     "they (m)",
+     "ים",
+     "מסדרים"
+    ],
+    [
+     "they (f)",
+     "ות",
+     "מסדרות"
+    ]
+   ]
+  },
+  {
+   "title": "Describing word agrees with the noun",
+   "rows": [
+    [
+     "With a masculine noun",
+     "With a feminine noun"
+    ],
+    [
+     "כיסא נוח",
+     "ספה נוחה"
+    ],
+    [
+     "חדר מודרני",
+     "דירה מודרנית"
+    ],
+    [
+     "חלונות גדולים",
+     "מיטות גדולות"
+    ],
+    [
+     "ארון לבן",
+     "אמבטיה לבנה"
+    ]
+   ]
+  },
+  {
+   "title": "The four forms of a describing word",
+   "rows": [
+    [
+     "m",
+     "f",
+     "m pl",
+     "f pl"
+    ],
+    [
+     "אדום",
+     "אדומה",
+     "אדומים",
+     "אדומות"
+    ],
+    [
+     "מודרני",
+     "מודרנית",
+     "מודרניים",
+     "מודרניות"
+    ],
+    [
+     "קשה",
+     "קשה",
+     "קשים",
+     "קשות"
+    ],
+    [
+     "יָשָׁן",
+     "יְשָׁנָה",
+     "יְשָׁנִים",
+     "יְשָׁנוֹת"
     ]
    ]
   },
@@ -369,7 +484,7 @@
    ]
   },
   {
-   "title": "Whose? (של)",
+   "title": "Whose? (⁧של⁩)",
    "rows": [
     [
      "Form",
@@ -407,6 +522,17 @@
   }
  ],
  "cheat": [
+  {
+   "title": "What the test asks (your teacher's guide)",
+   "kind": "list",
+   "items": [
+    "Numbers 1–10 in masculine and feminine, matched to the noun.",
+    "The English meaning of every noun, describing word, verb and useful word.",
+    "Present tense vs. infinitive (⁧שם הפועל⁩), matched to person and gender.",
+    "Completing sentences: the right word, singular/plural, masculine/feminine.",
+    "Writing full Hebrew sentences with the new words."
+   ]
+  },
   {
    "title": "Numbers",
    "kind": "table",
@@ -469,51 +595,204 @@
    ]
   },
   {
+   "title": "Examples",
+   "kind": "list",
+   "items": [
+    "שלושה חלונות · שלוש מיטות · שני כיסאות · שתי דירות · שולחן אחד · מרפסת אחת"
+   ]
+  },
+  {
    "title": "Number rules",
    "kind": "list",
    "items": [
-    "The number with ה goes with MASCULINE nouns: שלושה חלונות, שלוש מיטות.",
-    "Eight: שְׁמוֹנָה (shmona) masculine, שְׁמוֹנֶה (shmone) feminine.",
-    "One goes after the noun: חדר אחד, מיטה אחת. 2–10 go before it.",
-    "Two: שני (m) / שתי (f) before a noun; שתיים alone (השעה שתיים).",
-    "Masculine with ות plural: חלונות, ארונות, כיסאות, קירות, אורות."
+    "The number with ⁧ה⁩ goes with MASCULINE nouns: ⁧שלושה חלונות, שלוש מיטות⁩.",
+    "Eight: ⁧שְׁמוֹנָה⁩ (shmona) masculine, ⁧שְׁמוֹנֶה⁩ (shmone) feminine.",
+    "One goes after the noun: ⁧חדר אחד, מיטה אחת⁩. 2–10 go before it.",
+    "Two: ⁧שני⁩ (m) / ⁧שתי⁩ (f) before a noun; ⁧שתיים⁩ alone (⁧השעה שתיים⁩).",
+    "Masculine with ⁧ות⁩ plural: ⁧חלונות, ארונות, כיסאות, קירות, אורות⁩."
+   ]
+  },
+  {
+   "title": "Watch out",
+   "kind": "list",
+   "items": [
+    "3–10 look backwards: the form with ⁧ה⁩ (⁧שלושה, ארבעה⁩) goes with MASCULINE nouns; the short form (⁧שלוש, ארבע⁩) with FEMININE nouns.",
+    "8 is spelled the same both ways; only the vowels differ: ⁧שְׁמוֹנָה⁩ (shmona) masculine, ⁧שְׁמוֹנֶה⁩ (shmone) feminine.",
+    "Old vs. sleeps: ⁧יָשָׁן⁩ (yashan) = old, a describing word; ⁧יָשֵׁן⁩ (yashen) = sleeps, a verb.",
+    "Masculine nouns with an ⁧ות⁩ plural stay masculine: ⁧שלושה חלונות גדולים⁩ (not ⁧שלוש⁩, not ⁧גדולות⁩).",
+    "One (⁧אחד/אחת⁩) comes after the noun; 2–10 before. With a noun, 2 is ⁧שני/שתי⁩; alone or for the hour, ⁧שתיים⁩.",
+    "The original test also used ⁧מסתכל / מסתכלת · להסתכל⁩ (look at), even though it isn't on the review sheets.",
+    "How much: ⁧כמה עולה⁩? is written the same for both genders but said ⁧עוֹלֶה⁩ (m) / ⁧עוֹלָה⁩ (f)."
+   ]
+  },
+  {
+   "title": "Present tense vs. infinitive",
+   "kind": "table",
+   "rows": [
+    [
+     "Present tense (matches the subject)",
+     "Infinitive (after ⁧רוצה, צריך, אוהב, יכול⁩)"
+    ],
+    [
+     "אני מסדרת את החדר.",
+     "אני רוצה לסדר את החדר."
+    ],
+    [
+     "הוא מצייר ציור.",
+     "הוא אוהב לצייר."
+    ],
+    [
+     "היא משלמת כסף.",
+     "היא צריכה לשלם כסף."
+    ],
+    [
+     "אנחנו שומרים על הסדר.",
+     "אנחנו רוצים לשמור על הסדר."
+    ]
+   ]
+  },
+  {
+   "title": "Present tense endings",
+   "kind": "list",
+   "items": [
+    "he: no ending (⁧מסדר⁩) · she: ⁧ת⁩ or ⁧ה⁩ (⁧מסדרת, מזמינה⁩) · they m: ⁧ים⁩ (⁧מסדרים⁩) · they f: ⁧ות⁩ (⁧מסדרות⁩)"
+   ]
+  },
+  {
+   "title": "Describing word agrees with the noun",
+   "kind": "table",
+   "rows": [
+    [
+     "With a masculine noun",
+     "With a feminine noun"
+    ],
+    [
+     "כיסא נוח",
+     "ספה נוחה"
+    ],
+    [
+     "חדר מודרני",
+     "דירה מודרנית"
+    ],
+    [
+     "חלונות גדולים",
+     "מיטות גדולות"
+    ],
+    [
+     "ארון לבן",
+     "אמבטיה לבנה"
+    ]
+   ]
+  },
+  {
+   "title": "The four forms (m · f · m pl · f pl)",
+   "kind": "table",
+   "rows": [
+    [
+     "m",
+     "f",
+     "m pl",
+     "f pl"
+    ],
+    [
+     "אדום",
+     "אדומה",
+     "אדומים",
+     "אדומות"
+    ],
+    [
+     "מודרני",
+     "מודרנית",
+     "מודרניים",
+     "מודרניות"
+    ],
+    [
+     "קשה",
+     "קשה",
+     "קשים",
+     "קשות"
+    ],
+    [
+     "יָשָׁן",
+     "יְשָׁנָה",
+     "יְשָׁנִים",
+     "יְשָׁנוֹת"
+    ]
+   ]
+  },
+  {
+   "title": "Telling time",
+   "kind": "table",
+   "rows": [
+    [
+     "Hebrew",
+     "Time"
+    ],
+    [
+     "שלוש ורבע",
+     "3:15"
+    ],
+    [
+     "שלוש וחצי",
+     "3:30"
+    ],
+    [
+     "רבע לארבע",
+     "3:45"
+    ],
+    [
+     "שלוש ועשרים דקות",
+     "3:20"
+    ],
+    [
+     "שעתיים",
+     "two hours"
+    ]
+   ]
+  },
+  {
+   "title": "Time rule",
+   "kind": "list",
+   "items": [
+    "Hours use the FEMININE numbers: ⁧השעה שלוש, השעה שתיים⁩.",
+    "Noon = ⁧צהריים⁩ · afternoon = ⁧אחר הצהריים⁩ · Saturday night = ⁧מוצאי שבת⁩"
    ]
   },
   {
    "title": "Describing words",
    "kind": "list",
    "items": [
-    "After the noun, matching it: כיסא נוח, ספה נוחה, חלונות גדולים, מיטות גדולות.",
-    "ה on both: הספה הלבנה, הכיסאות הכחולים. Without the second ה: הספה לבנה = the sofa is white.",
-    "יָשָׁן = old · יָשֵׁן = sleeps. קשה = m and f singular.",
-    "Colors: אדום ורוד ירוק כחול לבן סגול צהוב שחור חום כתום."
+    "After the noun, matching it: ⁧כיסא נוח, ספה נוחה, חלונות גדולים, מיטות גדולות⁩.",
+    "⁧ה⁩ on both: ⁧הספה הלבנה, הכיסאות הכחולים⁩. Without the second ⁧ה⁩: ⁧הספה לבנה⁩ = the sofa is white.",
+    "⁧יָשָׁן⁩ = old · ⁧יָשֵׁן⁩ = sleeps. ⁧קשה⁩ = m and f singular.",
+    "Colors: ⁧אדום ורוד ירוק כחול לבן סגול צהוב שחור חום כתום⁩."
    ]
   },
   {
    "title": "Verbs",
    "kind": "list",
    "items": [
-    "After רוצה / צריך / אוהב / יכול: infinitive (ל…).",
-    "Otherwise present, matching the subject: מסדר · מסדרת · מסדרים · מסדרות.",
+    "After ⁧רוצה / צריך / אוהב / יכול⁩: infinitive (⁧ל⁩…).",
+    "Otherwise present, matching the subject: ⁧מסדר · מסדרת · מסדרים · מסדרות⁩.",
     "זורק לזרוק · מבקש לבקש · מוכר למכור · מוצא למצוא · מזמין להזמין",
     "מסדר לסדר · מספר לספר · מצייר לצייר · משלם לשלם · עובר לעבור",
     "צובע לצבוע · שומר לשמור · שונא לשנוא · שם לשים · מסתכל להסתכל"
    ]
   },
   {
-   "title": "Whose? (של)",
+   "title": "Whose? (⁧של⁩)",
    "kind": "list",
    "items": [
-    "שלי my · שלך your · שלו his · שלה her",
-    "שלנו our · שלכם/שלכן your (pl) · שלהם/שלהן their"
+    "⁧שלי⁩ my · ⁧שלך⁩ your · ⁧שלו⁩ his · ⁧שלה⁩ her",
+    "⁧שלנו⁩ our · ⁧שלכם/שלכן⁩ your (pl) · ⁧שלהם/שלהן⁩ their"
    ]
   },
   {
    "title": "Useful words",
    "kind": "list",
    "items": [
-    "אף פעם לא = never · בדיוק = exactly · כזה/כזאת = like this",
-    "כמה עולה? = how much? · לבד = alone · מחדש = anew · למשל = for example"
+    "⁧אף פעם לא⁩ = never · ⁧בדיוק⁩ = exactly · ⁧כזה/כזאת⁩ = like this",
+    "⁧כמה עולה⁩? = how much? · ⁧לבד⁩ = alone · ⁧מחדש⁩ = anew · ⁧למשל⁩ = for example"
    ]
   }
  ]

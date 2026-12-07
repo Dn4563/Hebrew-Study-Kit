@@ -5,7 +5,7 @@
    "mode": "practice",
    "tips": [
     "Time uses the feminine numbers.",
-    "ו = past (שלוש ורבע); ל = to (רבע לארבע)."
+    "⁧ו⁩ = past (⁧שלוש ורבע⁩); ⁧ל⁩ = to (⁧רבע לארבע⁩)."
    ],
    "questions": [
     {
@@ -23,7 +23,7 @@
      "ans": 1,
      "exp": "3:15 = שלוש ורבע.",
      "why": [
-      "Time uses the feminine number: שלוש.",
+      "Time uses the feminine number: ⁧שלוש⁩.",
       "",
       "That's 2:45.",
       "That's 3:30."
@@ -44,7 +44,7 @@
      "ans": 2,
      "exp": "8:30 = שְׁמוֹנֶה וחצי.",
      "why": [
-      "Time uses the feminine number: שְׁמוֹנֶה (shmone).",
+      "Time uses the feminine number: ⁧שְׁמוֹנֶה⁩ (shmone).",
       "Hebrew doesn't say half to.",
       "",
       "That's 8:15."
@@ -67,7 +67,7 @@
      "why": [
       "That's 3:45.",
       "That's 4:15.",
-      "Time uses the feminine number: חמש.",
+      "Time uses the feminine number: ⁧חמש⁩.",
       ""
      ]
     },
@@ -87,9 +87,9 @@
      "exp": "2:00 = שתיים.",
      "why": [
       "",
-      "שתי goes before a feminine noun.",
-      "שעתיים means two hours.",
-      "שני goes before a masculine noun."
+      "⁧שתי⁩ goes before a feminine noun.",
+      "⁧שעתיים⁩ means two hours.",
+      "⁧שני⁩ goes before a masculine noun."
      ]
     },
     {
@@ -107,7 +107,7 @@
      "ans": 1,
      "exp": "6:30 = שש וחצי.",
      "why": [
-      "Time uses the feminine number: שש.",
+      "Time uses the feminine number: ⁧שש⁩.",
       "",
       "Hebrew doesn't say half to.",
       "That's 6:15."
@@ -188,8 +188,8 @@
    "name": "Numbers with Unit 8 nouns",
    "mode": "practice",
    "tips": [
-    "The number with ה goes with masculine nouns.",
-    "Eight: שְׁמוֹנָה (m), שְׁמוֹנֶה (f)."
+    "The number with ⁧ה⁩ goes with masculine nouns.",
+    "Eight: ⁧שְׁמוֹנָה⁩ (m), ⁧שְׁמוֹנֶה⁩ (f)."
    ],
    "questions": [
     {
@@ -197,7 +197,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"יש לי (2) ___ להופעה.\"",
+     "stem": "Fill in: \"⁧יש לי (2) ___ להופעה.⁩\"",
      "options": [
       "שני כרטיסים",
       "שתי כרטיסים",
@@ -205,12 +205,12 @@
       "כרטיסים שני"
      ],
      "ans": 0,
-     "exp": "The masculine noun כרטיס takes the masculine number: שני כרטיסים.",
+     "exp": "The masculine noun ⁧כרטיס⁩ takes the masculine number: ⁧שני כרטיסים⁩.",
      "why": [
       "",
-      "שתי is the feminine form; כרטיס is masculine.",
-      "After a number from 2 up, the noun is plural: כרטיסים.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "⁧שתי⁩ is the feminine form; ⁧כרטיס⁩ is masculine.",
+      "After a number from 2 up, the noun is plural: ⁧כרטיסים⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -218,7 +218,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בעיר יש (3) ___ חדשות.\"",
+     "stem": "Fill in: \"⁧בעיר יש (3) ___ חדשות.⁩\"",
      "options": [
       "שלושה להקות",
       "שלוש להקות",
@@ -226,12 +226,12 @@
       "להקות שלוש"
      ],
      "ans": 1,
-     "exp": "The feminine noun להקה takes the feminine number: שלוש להקות.",
+     "exp": "The feminine noun ⁧להקה⁩ takes the feminine number: ⁧שלוש להקות⁩.",
      "why": [
-      "שלושה is the masculine form; להקה is feminine.",
+      "⁧שלושה⁩ is the masculine form; ⁧להקה⁩ is feminine.",
       "",
-      "After a number from 2 up, the noun is plural: להקות.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "After a number from 2 up, the noun is plural: ⁧להקות⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -239,7 +239,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"ההופעה נגמרת בעוד (10) ___.\"",
+     "stem": "Fill in: \"⁧ההופעה נגמרת בעוד (10) ___.⁩\"",
      "options": [
       "עשרה דקות",
       "עשר דקה",
@@ -247,12 +247,12 @@
       "דקות עשר"
      ],
      "ans": 2,
-     "exp": "The feminine noun דקה takes the feminine number: עשר דקות.",
+     "exp": "The feminine noun ⁧דקה⁩ takes the feminine number: ⁧עשר דקות⁩.",
      "why": [
-      "עשרה is the masculine form; דקה is feminine.",
-      "After a number from 2 up, the noun is plural: דקות.",
+      "⁧עשרה⁩ is the masculine form; ⁧דקה⁩ is feminine.",
+      "After a number from 2 up, the noun is plural: ⁧דקות⁩.",
       "",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -260,7 +260,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"על העץ יש (8) ___.\"",
+     "stem": "Fill in: \"⁧על העץ יש (8) ___.⁩\"",
      "options": [
       "שְׁמוֹנֶה עלים",
       "שְׁמוֹנָה עלה",
@@ -268,11 +268,11 @@
       "שְׁמוֹנָה עלים"
      ],
      "ans": 3,
-     "exp": "The masculine noun עלה takes the masculine number: שְׁמוֹנָה עלים.",
+     "exp": "The masculine noun ⁧עלה⁩ takes the masculine number: ⁧שְׁמוֹנָה עלים⁩.",
      "why": [
-      "Same letters, different vowels: שְׁמוֹנָה (shmona) goes with masculine nouns, שְׁמוֹנֶה (shmone) with feminine. עלה is masculine.",
-      "After a number from 2 up, the noun is plural: עלים.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it.",
+      "Same letters, different vowels: ⁧שְׁמוֹנָה⁩ (shmona) goes with masculine nouns, ⁧שְׁמוֹנֶה⁩ (shmone) with feminine. ⁧עלה⁩ is masculine.",
+      "After a number from 2 up, the noun is plural: ⁧עלים⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it.",
       ""
      ]
     },
@@ -281,7 +281,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בכיתה יש (2) ___.\"",
+     "stem": "Fill in: \"⁧בכיתה יש (2) ___.⁩\"",
      "options": [
       "שני לוחות",
       "שתי לוחות",
@@ -289,12 +289,12 @@
       "לוחות שני"
      ],
      "ans": 0,
-     "exp": "The masculine noun לוח takes the masculine number: שני לוחות.",
+     "exp": "The masculine noun ⁧לוח⁩ takes the masculine number: ⁧שני לוחות⁩.",
      "why": [
       "",
-      "שתי is the feminine form; לוח is masculine (its plural ends in ות, but it stays masculine).",
-      "After a number from 2 up, the noun is plural: לוחות.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "⁧שתי⁩ is the feminine form; ⁧לוח⁩ is masculine (its plural ends in ⁧ות⁩, but it stays masculine).",
+      "After a number from 2 up, the noun is plural: ⁧לוחות⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -302,7 +302,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"אנחנו אוכלים (3) ___ ביום.\"",
+     "stem": "Fill in: \"⁧אנחנו אוכלים (3) ___ ביום.⁩\"",
      "options": [
       "שלושה ארוחות",
       "שלוש ארוחות",
@@ -310,12 +310,12 @@
       "ארוחות שלוש"
      ],
      "ans": 1,
-     "exp": "The feminine noun ארוחה takes the feminine number: שלוש ארוחות.",
+     "exp": "The feminine noun ⁧ארוחה⁩ takes the feminine number: ⁧שלוש ארוחות⁩.",
      "why": [
-      "שלושה is the masculine form; ארוחה is feminine.",
+      "⁧שלושה⁩ is the masculine form; ⁧ארוחה⁩ is feminine.",
       "",
-      "After a number from 2 up, the noun is plural: ארוחות.",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "After a number from 2 up, the noun is plural: ⁧ארוחות⁩.",
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -323,7 +323,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"בגינה יש (6) ___.\"",
+     "stem": "Fill in: \"⁧בגינה יש (6) ___.⁩\"",
      "options": [
       "שש עצים",
       "שישה עץ",
@@ -331,12 +331,12 @@
       "עצים שישה"
      ],
      "ans": 2,
-     "exp": "The masculine noun עץ takes the masculine number: שישה עצים.",
+     "exp": "The masculine noun ⁧עץ⁩ takes the masculine number: ⁧שישה עצים⁩.",
      "why": [
-      "שש is the feminine form; עץ is masculine.",
-      "After a number from 2 up, the noun is plural: עצים.",
+      "⁧שש⁩ is the feminine form; ⁧עץ⁩ is masculine.",
+      "After a number from 2 up, the noun is plural: ⁧עצים⁩.",
       "",
-      "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+      "Only one (⁧אחד/אחת⁩) comes after the noun. Every other number comes before it."
      ]
     },
     {
@@ -344,7 +344,7 @@
      "type": "mcq",
      "skill": "Numbers",
      "topic": "Numbers",
-     "stem": "Fill in: \"השבוע יש (2) ___.\"",
+     "stem": "Fill in: \"⁧השבוע יש (2) ___.⁩\"",
      "options": [
       "שני הופעות",
       "שתי הופעה",
@@ -352,11 +352,11 @@
       "שתי הופעות"
      ],
      "ans": 3,
-     "exp": "The feminine noun הופעה takes the feminine number: שתי הופעות.",
+     "exp": "The feminine noun ⁧הופעה⁩ takes the feminine number: ⁧שתי הופעות⁩.",
      "why": [
-      "שני is the masculine form; הופעה is feminine.",
-      "After a number from 2 up, the noun is plural: הופעות.",
-      "שתיים is two on its own (counting, the hour). Before a noun use שתי.",
+      "⁧שני⁩ is the masculine form; ⁧הופעה⁩ is feminine.",
+      "After a number from 2 up, the noun is plural: ⁧הופעות⁩.",
+      "⁧שתיים⁩ is two on its own (counting, the hour). Before a noun use ⁧שתי⁩.",
       ""
      ]
     }
@@ -367,7 +367,7 @@
    "name": "Verbs",
    "mode": "practice",
    "tips": [
-    "After רוצה, צריך, אוהב or יכול: infinitive. Otherwise: present tense matching the subject."
+    "After ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩: infinitive. Otherwise: present tense matching the subject."
    ],
    "questions": [
     {
@@ -375,7 +375,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לבנות): \"הם ___ בית חדש.\"",
+     "stem": "Fill in the verb (⁧לבנות⁩): \"⁧הם ___ בית חדש.⁩\"",
      "options": [
       "בונים",
       "לבנות",
@@ -383,12 +383,12 @@
       "בונה"
      ],
      "ans": 0,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: בונים.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧בונים⁩.",
      "why": [
       "",
-      "That's the infinitive (to build). Use it only after a word like רוצה, צריך, אוהב or יכול.",
-      "בונות is feminine plural; הם is masculine plural.",
-      "בונה is masculine singular; הם is masculine plural."
+      "That's the infinitive (to build). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
+      "⁧בונות⁩ is feminine plural; ⁧הם⁩ is masculine plural.",
+      "⁧בונה⁩ is masculine singular; ⁧הם⁩ is masculine plural."
      ]
     },
     {
@@ -396,7 +396,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לצאת): \"במוצאי שבת אנחנו ___ להופעה.\"",
+     "stem": "Fill in the verb (⁧לצאת⁩): \"⁧במוצאי שבת אנחנו ___ להופעה.⁩\"",
      "options": [
       "יוצאות",
       "יוצאים",
@@ -404,12 +404,12 @@
       "לצאת"
      ],
      "ans": 1,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: יוצאים.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧יוצאים⁩.",
      "why": [
-      "יוצאות is feminine plural; אנחנו here is a mixed group (masculine plural).",
+      "⁧יוצאות⁩ is feminine plural; ⁧אנחנו⁩ here is a mixed group (masculine plural).",
       "",
-      "יוצאת is feminine singular; אנחנו here is a mixed group (masculine plural).",
-      "That's the infinitive (to go out). Use it only after a word like רוצה, צריך, אוהב or יכול."
+      "⁧יוצאת⁩ is feminine singular; ⁧אנחנו⁩ here is a mixed group (masculine plural).",
+      "That's the infinitive (to go out). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩."
      ]
     },
     {
@@ -417,7 +417,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לִישׁוֹן): \"סבא ___ בסלון.\"",
+     "stem": "Fill in the verb (⁧לִישׁוֹן⁩): \"⁧סבא ___ בסלון.⁩\"",
      "options": [
       "יְשֵׁנִים",
       "יְשֵׁנוֹת",
@@ -425,12 +425,12 @@
       "לִישׁוֹן"
      ],
      "ans": 2,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: יָשֵׁן.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧יָשֵׁן⁩.",
      "why": [
-      "יְשֵׁנִים is masculine plural; סבא is one man.",
-      "יְשֵׁנוֹת is feminine plural; סבא is one man.",
+      "⁧יְשֵׁנִים⁩ is masculine plural; ⁧סבא⁩ is one man.",
+      "⁧יְשֵׁנוֹת⁩ is feminine plural; ⁧סבא⁩ is one man.",
       "",
-      "That's the infinitive (to sleep). Use it only after a word like רוצה, צריך, אוהב or יכול."
+      "That's the infinitive (to sleep). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩."
      ]
     },
     {
@@ -438,7 +438,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (להגיע): \"דנה ___ לתחנה המרכזית.\"",
+     "stem": "Fill in the verb (⁧להגיע⁩): \"⁧דנה ___ לתחנה המרכזית.⁩\"",
      "options": [
       "מגיעים",
       "מגיעות",
@@ -446,11 +446,11 @@
       "מגיעה"
      ],
      "ans": 3,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מגיעה.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧מגיעה⁩.",
      "why": [
-      "מגיעים is masculine plural; דנה is one girl.",
-      "מגיעות is feminine plural; דנה is one girl.",
-      "That's the infinitive (to arrive). Use it only after a word like רוצה, צריך, אוהב or יכול.",
+      "⁧מגיעים⁩ is masculine plural; ⁧דנה⁩ is one girl.",
+      "⁧מגיעות⁩ is feminine plural; ⁧דנה⁩ is one girl.",
+      "That's the infinitive (to arrive). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
       ""
      ]
     },
@@ -459,7 +459,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (להכין): \"אמא ___ ארוחת ערב.\"",
+     "stem": "Fill in the verb (⁧להכין⁩): \"⁧אמא ___ ארוחת ערב.⁩\"",
      "options": [
       "מכינה",
       "מכינים",
@@ -467,12 +467,12 @@
       "להכין"
      ],
      "ans": 0,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מכינה.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧מכינה⁩.",
      "why": [
       "",
-      "מכינים is masculine plural; אמא is one woman.",
-      "מכינות is feminine plural; אמא is one woman.",
-      "That's the infinitive (to prepare). Use it only after a word like רוצה, צריך, אוהב or יכול."
+      "⁧מכינים⁩ is masculine plural; ⁧אמא⁩ is one woman.",
+      "⁧מכינות⁩ is feminine plural; ⁧אמא⁩ is one woman.",
+      "That's the infinitive (to prepare). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩."
      ]
     },
     {
@@ -480,7 +480,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (להסביר): \"המורה רוצה ___ את השיעור.\"",
+     "stem": "Fill in the verb (⁧להסביר⁩): \"⁧המורה רוצה ___ את השיעור.⁩\"",
      "options": [
       "מסבירים",
       "להסביר",
@@ -488,12 +488,12 @@
       "מסבירה"
      ],
      "ans": 1,
-     "exp": "After רוצה comes the infinitive: להסביר.",
+     "exp": "After ⁧רוצה⁩ comes the infinitive: ⁧להסביר⁩.",
      "why": [
-      "מסבירים is the present tense. After רוצה the next verb is the infinitive.",
+      "⁧מסבירים⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive.",
       "",
-      "מסבירות is the present tense. After רוצה the next verb is the infinitive.",
-      "מסבירה is the present tense. After רוצה the next verb is the infinitive."
+      "⁧מסבירות⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive.",
+      "⁧מסבירה⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive."
      ]
     },
     {
@@ -501,7 +501,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (להצטער): \"דני ___, הוא לא יכול לבוא.\"",
+     "stem": "Fill in the verb (⁧להצטער⁩): \"⁧דני ___, הוא לא יכול לבוא.⁩\"",
      "options": [
       "מצטערים",
       "מצטערות",
@@ -509,12 +509,12 @@
       "להצטער"
      ],
      "ans": 2,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מצטער.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧מצטער⁩.",
      "why": [
-      "מצטערים is masculine plural; דני is one boy.",
-      "מצטערות is feminine plural; דני is one boy.",
+      "⁧מצטערים⁩ is masculine plural; ⁧דני⁩ is one boy.",
+      "⁧מצטערות⁩ is feminine plural; ⁧דני⁩ is one boy.",
       "",
-      "That's the infinitive (to be sorry). Use it only after a word like רוצה, צריך, אוהב or יכול."
+      "That's the infinitive (to be sorry). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩."
      ]
     },
     {
@@ -522,7 +522,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (להצליח): \"הן רוצות ___ במבחן.\"",
+     "stem": "Fill in the verb (⁧להצליח⁩): \"⁧הן רוצות ___ במבחן.⁩\"",
      "options": [
       "מצליחים",
       "מצליחות",
@@ -530,11 +530,11 @@
       "להצליח"
      ],
      "ans": 3,
-     "exp": "After רוצות comes the infinitive: להצליח.",
+     "exp": "After ⁧רוצות⁩ comes the infinitive: ⁧להצליח⁩.",
      "why": [
-      "מצליחים is the present tense. After רוצות the next verb is the infinitive.",
-      "מצליחות is the present tense. After רוצות the next verb is the infinitive.",
-      "מצליחה is the present tense. After רוצות the next verb is the infinitive.",
+      "⁧מצליחים⁩ is the present tense. After ⁧רוצות⁩ the next verb is the infinitive.",
+      "⁧מצליחות⁩ is the present tense. After ⁧רוצות⁩ the next verb is the infinitive.",
+      "⁧מצליחה⁩ is the present tense. After ⁧רוצות⁩ the next verb is the infinitive.",
       ""
      ]
     },
@@ -543,7 +543,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (להתעמל): \"אחר הצהריים הוא ___.\"",
+     "stem": "Fill in the verb (⁧להתעמל⁩): \"⁧אחר הצהריים הוא ___.⁩\"",
      "options": [
       "מתעמל",
       "מתעמלים",
@@ -551,12 +551,12 @@
       "להתעמל"
      ],
      "ans": 0,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מתעמל.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧מתעמל⁩.",
      "why": [
       "",
-      "מתעמלים is masculine plural; הוא is one boy.",
-      "מתעמלות is feminine plural; הוא is one boy.",
-      "That's the infinitive (to work out). Use it only after a word like רוצה, צריך, אוהב or יכול."
+      "⁧מתעמלים⁩ is masculine plural; ⁧הוא⁩ is one boy.",
+      "⁧מתעמלות⁩ is feminine plural; ⁧הוא⁩ is one boy.",
+      "That's the infinitive (to work out). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩."
      ]
     },
     {
@@ -564,7 +564,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (להיגמר): \"ההופעה ___ בעשר.\"",
+     "stem": "Fill in the verb (⁧להיגמר⁩): \"⁧ההופעה ___ בעשר.⁩\"",
      "options": [
       "נגמרת",
       "להיגמר",
@@ -572,12 +572,12 @@
       "נגמרות"
      ],
      "ans": 0,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: נגמרת.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧נגמרת⁩.",
      "why": [
       "",
-      "That's the infinitive (to end). Use it only after a word like רוצה, צריך, אוהב or יכול.",
-      "נגמרים is masculine plural; הופעה is feminine singular.",
-      "נגמרות is feminine plural; הופעה is feminine singular."
+      "That's the infinitive (to end). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
+      "⁧נגמרים⁩ is masculine plural; ⁧הופעה⁩ is feminine singular.",
+      "⁧נגמרות⁩ is feminine plural; ⁧הופעה⁩ is feminine singular."
      ]
     },
     {
@@ -585,7 +585,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לקום): \"בדרך כלל היא ___ בשבע.\"",
+     "stem": "Fill in the verb (⁧לקום⁩): \"⁧בדרך כלל היא ___ בשבע.⁩\"",
      "options": [
       "לקום",
       "קמה",
@@ -593,12 +593,12 @@
       "קמות"
      ],
      "ans": 1,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: קמה.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧קמה⁩.",
      "why": [
-      "That's the infinitive (to get up). Use it only after a word like רוצה, צריך, אוהב or יכול.",
+      "That's the infinitive (to get up). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
       "",
-      "קמים is masculine plural; היא is one girl.",
-      "קמות is feminine plural; היא is one girl."
+      "⁧קמים⁩ is masculine plural; ⁧היא⁩ is one girl.",
+      "⁧קמות⁩ is feminine plural; ⁧היא⁩ is one girl."
      ]
     },
     {
@@ -606,7 +606,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לרוץ): \"הם ___ מהר.\"",
+     "stem": "Fill in the verb (⁧לרוץ⁩): \"⁧הם ___ מהר.⁩\"",
      "options": [
       "לרוץ",
       "רצות",
@@ -614,12 +614,12 @@
       "רצה"
      ],
      "ans": 2,
-     "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: רצים.",
+     "exp": "No ⁧רוצה/צריך/אוהב/יכול⁩ before it, so use the present tense that matches the subject: ⁧רצים⁩.",
      "why": [
-      "That's the infinitive (to run). Use it only after a word like רוצה, צריך, אוהב or יכול.",
-      "רצות is feminine plural; הם is masculine plural.",
+      "That's the infinitive (to run). Use it only after a word like ⁧רוצה, צריך, אוהב⁩ or ⁧יכול⁩.",
+      "⁧רצות⁩ is feminine plural; ⁧הם⁩ is masculine plural.",
       "",
-      "רצה is feminine singular; הם is masculine plural."
+      "⁧רצה⁩ is feminine singular; ⁧הם⁩ is masculine plural."
      ]
     },
     {
@@ -627,7 +627,7 @@
      "type": "mcq",
      "skill": "Verbs",
      "topic": "Verbs",
-     "stem": "Fill in the verb (לשתות): \"אני רוצה ___ מיץ.\"",
+     "stem": "Fill in the verb (⁧לשתות⁩): \"⁧אני רוצה ___ מיץ.⁩\"",
      "options": [
       "שותים",
       "שותות",
@@ -635,11 +635,11 @@
       "לשתות"
      ],
      "ans": 3,
-     "exp": "After רוצה comes the infinitive: לשתות.",
+     "exp": "After ⁧רוצה⁩ comes the infinitive: ⁧לשתות⁩.",
      "why": [
-      "שותים is the present tense. After רוצה the next verb is the infinitive.",
-      "שותות is the present tense. After רוצה the next verb is the infinitive.",
-      "שותה is the present tense. After רוצה the next verb is the infinitive.",
+      "⁧שותים⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive.",
+      "⁧שותות⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive.",
+      "⁧שותה⁩ is the present tense. After ⁧רוצה⁩ the next verb is the infinitive.",
       ""
      ]
     }
@@ -663,7 +663,7 @@
      "parts": [
       {
        "k": "a",
-       "prompt": "בדרך כלל אני (boy) ___ (לקום) בשבע.",
+       "prompt": "⁧בדרך כלל אני⁩ (boy) ___ (⁧לקום⁩) ⁧בשבע⁩.",
        "model": "קם",
        "accept": [
         "קם"
@@ -742,7 +742,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"ההופעה ___\" (ארוך, long)",
+     "stem": "Fill in the right form: \"⁧ההופעה ___⁩\" (⁧ארוך⁩, long)",
      "options": [
       "ארוכים",
       "ארוכות",
@@ -750,11 +750,11 @@
       "ארוכה"
      ],
      "ans": 3,
-     "exp": "The describing word matches the noun: the show is feminine singular, so ההופעה ארוכה.",
+     "exp": "The describing word matches the noun. The show (⁧ההופעה⁩) is feminine singular, so: ⁧ההופעה ארוכה⁩.",
      "why": [
-      "ארוכים is masculine plural; ההופעה is feminine singular.",
-      "ארוכות is feminine plural; ההופעה is feminine singular.",
-      "ארוך is masculine singular; ההופעה is feminine singular.",
+      "⁧ארוכים⁩ is masculine plural; ⁧ההופעה⁩ is feminine singular.",
+      "⁧ארוכות⁩ is feminine plural; ⁧ההופעה⁩ is feminine singular.",
+      "⁧ארוך⁩ is masculine singular; ⁧ההופעה⁩ is feminine singular.",
       ""
      ]
     },
@@ -763,7 +763,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"הארוחה ___\" (מאוחר, late)",
+     "stem": "Fill in the right form: \"⁧הארוחה ___⁩\" (⁧מאוחר⁩, late)",
      "options": [
       "מאוחרת",
       "מאוחרים",
@@ -771,12 +771,12 @@
       "מאוחר"
      ],
      "ans": 0,
-     "exp": "The describing word matches the noun: the meal is feminine singular, so הארוחה מאוחרת.",
+     "exp": "The describing word matches the noun. The meal (⁧הארוחה⁩) is feminine singular, so: ⁧הארוחה מאוחרת⁩.",
      "why": [
       "",
-      "מאוחרים is masculine plural; הארוחה is feminine singular.",
-      "מאוחרות is feminine plural; הארוחה is feminine singular.",
-      "מאוחר is masculine singular; הארוחה is feminine singular."
+      "⁧מאוחרים⁩ is masculine plural; ⁧הארוחה⁩ is feminine singular.",
+      "⁧מאוחרות⁩ is feminine plural; ⁧הארוחה⁩ is feminine singular.",
+      "⁧מאוחר⁩ is masculine singular; ⁧הארוחה⁩ is feminine singular."
      ]
     },
     {
@@ -784,7 +784,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"המודיעין ___\" (סגור, closed)",
+     "stem": "Fill in the right form: \"⁧המודיעין ___⁩\" (⁧סגור⁩, closed)",
      "options": [
       "סגורים",
       "סגור",
@@ -792,12 +792,12 @@
       "סגורה"
      ],
      "ans": 1,
-     "exp": "The describing word matches the noun: the information desk is masculine singular, so המודיעין סגור.",
+     "exp": "The describing word matches the noun. The information desk (⁧המודיעין⁩) is masculine singular, so: ⁧המודיעין סגור⁩.",
      "why": [
-      "סגורים is masculine plural; המודיעין is masculine singular.",
+      "⁧סגורים⁩ is masculine plural; ⁧המודיעין⁩ is masculine singular.",
       "",
-      "סגורות is feminine plural; המודיעין is masculine singular.",
-      "סגורה is feminine singular; המודיעין is masculine singular."
+      "⁧סגורות⁩ is feminine plural; ⁧המודיעין⁩ is masculine singular.",
+      "⁧סגורה⁩ is feminine singular; ⁧המודיעין⁩ is masculine singular."
      ]
     },
     {
@@ -805,7 +805,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"החלונות ___\" (פתוח, open)",
+     "stem": "Fill in the right form: \"⁧החלונות ___⁩\" (⁧פתוח⁩, open)",
      "options": [
       "פתוחות",
       "פתוחה",
@@ -813,12 +813,12 @@
       "פתוח"
      ],
      "ans": 2,
-     "exp": "The describing word matches the noun: the windows is masculine plural, so החלונות פתוחים.",
+     "exp": "The describing word matches the noun. The windows (⁧החלונות⁩) are masculine plural, even though the word ends in ⁧ות⁩, so: ⁧החלונות פתוחים⁩.",
      "why": [
-      "פתוחות is feminine plural; החלונות is masculine plural (it ends in ות, but it's masculine).",
-      "פתוחה is feminine singular; החלונות is masculine plural (it ends in ות, but it's masculine).",
+      "⁧פתוחות⁩ is feminine plural; ⁧החלונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine).",
+      "⁧פתוחה⁩ is feminine singular; ⁧החלונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine).",
       "",
-      "פתוח is masculine singular; החלונות is masculine plural (it ends in ות, but it's masculine)."
+      "⁧פתוח⁩ is masculine singular; ⁧החלונות⁩ is masculine plural (it ends in ⁧ות⁩, but it's masculine)."
      ]
     },
     {
@@ -826,7 +826,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"ההורים ___\" (עייף, tired)",
+     "stem": "Fill in the right form: \"⁧ההורים ___⁩\" (⁧עייף⁩, tired)",
      "options": [
       "עייפות",
       "עייפה",
@@ -834,11 +834,11 @@
       "עייפים"
      ],
      "ans": 3,
-     "exp": "The describing word matches the noun: the parents is masculine plural, so ההורים עייפים.",
+     "exp": "The describing word matches the noun. The parents (⁧ההורים⁩) are masculine plural, so: ⁧ההורים עייפים⁩.",
      "why": [
-      "עייפות is feminine plural; ההורים is masculine plural.",
-      "עייפה is feminine singular; ההורים is masculine plural.",
-      "עייף is masculine singular; ההורים is masculine plural.",
+      "⁧עייפות⁩ is feminine plural; ⁧ההורים⁩ is masculine plural.",
+      "⁧עייפה⁩ is feminine singular; ⁧ההורים⁩ is masculine plural.",
+      "⁧עייף⁩ is masculine singular; ⁧ההורים⁩ is masculine plural.",
       ""
      ]
     },
@@ -847,7 +847,7 @@
      "type": "mcq",
      "skill": "Agreement",
      "topic": "Describing words",
-     "stem": "Fill in the right form: \"ההופעות ___\" (מוקדם, early)",
+     "stem": "Fill in the right form: \"⁧ההופעות ___⁩\" (⁧מוקדם⁩, early)",
      "options": [
       "מוקדמות",
       "מוקדמים",
@@ -855,12 +855,12 @@
       "מוקדם"
      ],
      "ans": 0,
-     "exp": "The describing word matches the noun: the shows is feminine plural, so ההופעות מוקדמות.",
+     "exp": "The describing word matches the noun. The shows (⁧ההופעות⁩) are feminine plural, so: ⁧ההופעות מוקדמות⁩.",
      "why": [
       "",
-      "מוקדמים is masculine plural; ההופעות is feminine plural.",
-      "מוקדמת is feminine singular; ההופעות is feminine plural.",
-      "מוקדם is masculine singular; ההופעות is feminine plural."
+      "⁧מוקדמים⁩ is masculine plural; ⁧ההופעות⁩ is feminine plural.",
+      "⁧מוקדמת⁩ is feminine singular; ⁧ההופעות⁩ is feminine plural.",
+      "⁧מוקדם⁩ is masculine singular; ⁧ההופעות⁩ is feminine plural."
      ]
     }
    ],
@@ -878,7 +878,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"ארוחה\" mean?",
+     "stem": "What does \"⁧ארוחה⁩\" mean?",
      "options": [
       "band",
       "leaf",
@@ -886,11 +886,11 @@
       "meal"
      ],
      "ans": 3,
-     "exp": "ארוחה = meal.",
+     "exp": "⁧ארוחה⁩ = meal.",
      "why": [
-      "That's להקה.",
-      "That's עלה.",
-      "That's עץ.",
+      "That's ⁧להקה⁩.",
+      "That's ⁧עלה⁩.",
+      "That's ⁧עץ⁩.",
       ""
      ]
     },
@@ -899,7 +899,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"ארץ\" mean?",
+     "stem": "What does \"⁧ארץ⁩\" mean?",
      "options": [
       "country, land",
       "quickly, fast",
@@ -907,12 +907,12 @@
       "noon, midday"
      ],
      "ans": 0,
-     "exp": "ארץ = country, land.",
+     "exp": "⁧ארץ⁩ = country, land.",
      "why": [
       "",
-      "That's מהר.",
-      "That's מוצאי שבת.",
-      "That's צהריים."
+      "That's ⁧מהר⁩.",
+      "That's ⁧מוצאי שבת⁩.",
+      "That's ⁧צהריים⁩."
      ]
     },
     {
@@ -920,7 +920,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"דקה\" mean?",
+     "stem": "What does \"⁧דקה⁩\" mean?",
      "options": [
       "ticket",
       "minute",
@@ -928,12 +928,12 @@
       "to run"
      ],
      "ans": 1,
-     "exp": "דקה = minute.",
+     "exp": "⁧דקה⁩ = minute.",
      "why": [
-      "That's כרטיס.",
+      "That's ⁧כרטיס⁩.",
       "",
-      "That's ארוחת ערב.",
-      "That's לרוץ."
+      "That's ⁧ארוחת ערב⁩.",
+      "That's ⁧לרוץ⁩."
      ]
     },
     {
@@ -941,7 +941,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"הופעה\" mean?",
+     "stem": "What does \"⁧הופעה⁩\" mean?",
      "options": [
       "Russian (language)",
       "information desk",
@@ -949,12 +949,12 @@
       "regarding, about"
      ],
      "ans": 2,
-     "exp": "הופעה = show, performance.",
+     "exp": "⁧הופעה⁩ = show, performance.",
      "why": [
-      "That's רוסית.",
-      "That's מודיעין.",
+      "That's ⁧רוסית⁩.",
+      "That's ⁧מודיעין⁩.",
       "",
-      "That's בקשר ל־."
+      "That's ⁧בקשר ל־⁩."
      ]
     },
     {
@@ -962,7 +962,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להקה\" mean?",
+     "stem": "What does \"⁧להקה⁩\" mean?",
      "options": [
       "meal",
       "leaf",
@@ -970,11 +970,11 @@
       "band"
      ],
      "ans": 3,
-     "exp": "להקה = band.",
+     "exp": "⁧להקה⁩ = band.",
      "why": [
-      "That's ארוחה.",
-      "That's עלה.",
-      "That's עץ.",
+      "That's ⁧ארוחה⁩.",
+      "That's ⁧עלה⁩.",
+      "That's ⁧עץ⁩.",
       ""
      ]
     },
@@ -983,7 +983,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"כרטיס\" mean?",
+     "stem": "What does \"⁧כרטיס⁩\" mean?",
      "options": [
       "ticket",
       "minute",
@@ -991,12 +991,12 @@
       "to run"
      ],
      "ans": 0,
-     "exp": "כרטיס = ticket.",
+     "exp": "⁧כרטיס⁩ = ticket.",
      "why": [
       "",
-      "That's דקה.",
-      "That's ארוחת ערב.",
-      "That's לרוץ."
+      "That's ⁧דקה⁩.",
+      "That's ⁧ארוחת ערב⁩.",
+      "That's ⁧לרוץ⁩."
      ]
     },
     {
@@ -1004,7 +1004,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לוח\" mean?",
+     "stem": "What does \"⁧לוח⁩\" mean?",
      "options": [
       "adult",
       "board",
@@ -1012,12 +1012,12 @@
       "meal"
      ],
      "ans": 1,
-     "exp": "לוח = board.",
+     "exp": "⁧לוח⁩ = board.",
      "why": [
-      "That's מבוגר.",
+      "That's ⁧מבוגר⁩.",
       "",
-      "That's מיץ.",
-      "That's ארוחה."
+      "That's ⁧מיץ⁩.",
+      "That's ⁧ארוחה⁩."
      ]
     },
     {
@@ -1025,7 +1025,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מבוגר\" mean?",
+     "stem": "What does \"⁧מבוגר⁩\" mean?",
      "options": [
       "board",
       "juice",
@@ -1033,12 +1033,12 @@
       "meal"
      ],
      "ans": 2,
-     "exp": "מבוגר = adult.",
+     "exp": "⁧מבוגר⁩ = adult.",
      "why": [
-      "That's לוח.",
-      "That's מיץ.",
+      "That's ⁧לוח⁩.",
+      "That's ⁧מיץ⁩.",
       "",
-      "That's ארוחה."
+      "That's ⁧ארוחה⁩."
      ]
     },
     {
@@ -1046,7 +1046,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מיץ\" mean?",
+     "stem": "What does \"⁧מיץ⁩\" mean?",
      "options": [
       "board",
       "adult",
@@ -1054,11 +1054,11 @@
       "juice"
      ],
      "ans": 3,
-     "exp": "מיץ = juice.",
+     "exp": "⁧מיץ⁩ = juice.",
      "why": [
-      "That's לוח.",
-      "That's מבוגר.",
-      "That's ארוחה.",
+      "That's ⁧לוח⁩.",
+      "That's ⁧מבוגר⁩.",
+      "That's ⁧ארוחה⁩.",
       ""
      ]
     },
@@ -1067,7 +1067,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"עלה\" mean?",
+     "stem": "What does \"⁧עלה⁩\" mean?",
      "options": [
       "meal",
       "band",
@@ -1075,11 +1075,11 @@
       "leaf"
      ],
      "ans": 3,
-     "exp": "עלה = leaf.",
+     "exp": "⁧עלה⁩ = leaf.",
      "why": [
-      "That's ארוחה.",
-      "That's להקה.",
-      "That's עץ.",
+      "That's ⁧ארוחה⁩.",
+      "That's ⁧להקה⁩.",
+      "That's ⁧עץ⁩.",
       ""
      ]
     },
@@ -1088,7 +1088,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"עץ\" mean?",
+     "stem": "What does \"⁧עץ⁩\" mean?",
      "options": [
       "tree",
       "meal",
@@ -1096,12 +1096,12 @@
       "leaf"
      ],
      "ans": 0,
-     "exp": "עץ = tree.",
+     "exp": "⁧עץ⁩ = tree.",
      "why": [
       "",
-      "That's ארוחה.",
-      "That's להקה.",
-      "That's עלה."
+      "That's ⁧ארוחה⁩.",
+      "That's ⁧להקה⁩.",
+      "That's ⁧עלה⁩."
      ]
     },
     {
@@ -1109,7 +1109,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"ראש\" mean?",
+     "stem": "What does \"⁧ראש⁩\" mean?",
      "options": [
       "meal",
       "head",
@@ -1117,12 +1117,12 @@
       "leaf"
      ],
      "ans": 1,
-     "exp": "ראש = head.",
+     "exp": "⁧ראש⁩ = head.",
      "why": [
-      "That's ארוחה.",
+      "That's ⁧ארוחה⁩.",
       "",
-      "That's להקה.",
-      "That's עלה."
+      "That's ⁧להקה⁩.",
+      "That's ⁧עלה⁩."
      ]
     },
     {
@@ -1130,7 +1130,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"אביב\" mean?",
+     "stem": "What does \"⁧אביב⁩\" mean?",
      "options": [
       "to end, be over",
       "Saturday night",
@@ -1138,12 +1138,12 @@
       "information desk"
      ],
      "ans": 2,
-     "exp": "אביב = spring (season).",
+     "exp": "⁧אביב⁩ = spring (season).",
      "why": [
-      "That's להיגמר.",
-      "That's מוצאי שבת.",
+      "That's ⁧להיגמר⁩.",
+      "That's ⁧מוצאי שבת⁩.",
       "",
-      "That's מודיעין."
+      "That's ⁧מודיעין⁩."
      ]
     },
     {
@@ -1151,7 +1151,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"ארוחת ערב\" mean?",
+     "stem": "What does \"⁧ארוחת ערב⁩\" mean?",
      "options": [
       "minute",
       "ticket",
@@ -1159,11 +1159,11 @@
       "dinner"
      ],
      "ans": 3,
-     "exp": "ארוחת ערב = dinner.",
+     "exp": "⁧ארוחת ערב⁩ = dinner.",
      "why": [
-      "That's דקה.",
-      "That's כרטיס.",
-      "That's לרוץ.",
+      "That's ⁧דקה⁩.",
+      "That's ⁧כרטיס⁩.",
+      "That's ⁧לרוץ⁩.",
       ""
      ]
     },
@@ -1172,7 +1172,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"דרך\" mean?",
+     "stem": "What does \"⁧דרך⁩\" mean?",
      "options": [
       "way, road",
       "afternoon",
@@ -1180,12 +1180,12 @@
       "to go out"
      ],
      "ans": 0,
-     "exp": "דרך = way, road.",
+     "exp": "⁧דרך⁩ = way, road.",
      "why": [
       "",
-      "That's אחר הצהריים.",
-      "That's השבוע.",
-      "That's לצאת."
+      "That's ⁧אחר הצהריים⁩.",
+      "That's ⁧השבוע⁩.",
+      "That's ⁧לצאת⁩."
      ]
     },
     {
@@ -1193,7 +1193,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"התעמלות\" mean?",
+     "stem": "What does \"⁧התעמלות⁩\" mean?",
      "options": [
       "to work out, exercise",
       "exercise, gym (class)",
@@ -1201,12 +1201,12 @@
       "central bus station"
      ],
      "ans": 1,
-     "exp": "התעמלות = exercise, gym (class).",
+     "exp": "⁧התעמלות⁩ = exercise, gym (class).",
      "why": [
-      "That's להתעמל.",
+      "That's ⁧להתעמל⁩.",
       "",
-      "That's כניסת שבת.",
-      "That's תחנה מרכזית."
+      "That's ⁧כניסת שבת⁩.",
+      "That's ⁧תחנה מרכזית⁩."
      ]
     },
     {
@@ -1214,7 +1214,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"כניסת שבת\" mean?",
+     "stem": "What does \"⁧כניסת שבת⁩\" mean?",
      "options": [
       "exercise, gym (class)",
       "central bus station",
@@ -1222,12 +1222,12 @@
       "to work out, exercise"
      ],
      "ans": 2,
-     "exp": "כניסת שבת = the start of Shabbat.",
+     "exp": "⁧כניסת שבת⁩ = the start of Shabbat.",
      "why": [
-      "That's התעמלות.",
-      "That's תחנה מרכזית.",
+      "That's ⁧התעמלות⁩.",
+      "That's ⁧תחנה מרכזית⁩.",
       "",
-      "That's להתעמל."
+      "That's ⁧להתעמל⁩."
      ]
     },
     {
@@ -1235,7 +1235,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מוצאי שבת\" mean?",
+     "stem": "What does \"⁧מוצאי שבת⁩\" mean?",
      "options": [
       "spring (season)",
       "country, land",
@@ -1243,11 +1243,11 @@
       "Saturday night"
      ],
      "ans": 3,
-     "exp": "מוצאי שבת = Saturday night.",
+     "exp": "⁧מוצאי שבת⁩ = Saturday night.",
      "why": [
-      "That's אביב.",
-      "That's ארץ.",
-      "That's מהר.",
+      "That's ⁧אביב⁩.",
+      "That's ⁧ארץ⁩.",
+      "That's ⁧מהר⁩.",
       ""
      ]
     },
@@ -1256,7 +1256,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מודיעין\" mean?",
+     "stem": "What does \"⁧מודיעין⁩\" mean?",
      "options": [
       "information desk",
       "regarding, about",
@@ -1264,12 +1264,12 @@
       "show, performance"
      ],
      "ans": 0,
-     "exp": "מודיעין = information desk.",
+     "exp": "⁧מודיעין⁩ = information desk.",
      "why": [
       "",
-      "That's בקשר ל־.",
-      "That's להכין.",
-      "That's הופעה."
+      "That's ⁧בקשר ל־⁩.",
+      "That's ⁧להכין⁩.",
+      "That's ⁧הופעה⁩."
      ]
     },
     {
@@ -1277,7 +1277,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"פתיחה\" mean?",
+     "stem": "What does \"⁧פתיחה⁩\" mean?",
      "options": [
       "opening",
       "usually",
@@ -1285,12 +1285,12 @@
       "ticket"
      ],
      "ans": 0,
-     "exp": "פתיחה = opening.",
+     "exp": "⁧פתיחה⁩ = opening.",
      "why": [
       "",
-      "That's בדרך כלל.",
-      "That's דקה.",
-      "That's כרטיס."
+      "That's ⁧בדרך כלל⁩.",
+      "That's ⁧דקה⁩.",
+      "That's ⁧כרטיס⁩."
      ]
     },
     {
@@ -1298,7 +1298,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"צהריים\" mean?",
+     "stem": "What does \"⁧צהריים⁩\" mean?",
      "options": [
       "country, land",
       "noon, midday",
@@ -1306,12 +1306,12 @@
       "quickly, fast"
      ],
      "ans": 1,
-     "exp": "צהריים = noon, midday.",
+     "exp": "⁧צהריים⁩ = noon, midday.",
      "why": [
-      "That's ארץ.",
+      "That's ⁧ארץ⁩.",
       "",
-      "That's מאין?.",
-      "That's מהר."
+      "That's ⁧מאין⁩?.",
+      "That's ⁧מהר⁩."
      ]
     },
     {
@@ -1319,7 +1319,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"אחר הצהריים\" mean?",
+     "stem": "What does \"⁧אחר הצהריים⁩\" mean?",
      "options": [
       "way, road",
       "this week",
@@ -1327,12 +1327,12 @@
       "to go out"
      ],
      "ans": 2,
-     "exp": "אחר הצהריים = afternoon.",
+     "exp": "⁧אחר הצהריים⁩ = afternoon.",
      "why": [
-      "That's דרך.",
-      "That's השבוע.",
+      "That's ⁧דרך⁩.",
+      "That's ⁧השבוע⁩.",
       "",
-      "That's לצאת."
+      "That's ⁧לצאת⁩."
      ]
     },
     {
@@ -1340,7 +1340,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"רוסית\" mean?",
+     "stem": "What does \"⁧רוסית⁩\" mean?",
      "options": [
       "central bus station",
       "show, performance",
@@ -1348,11 +1348,11 @@
       "Russian (language)"
      ],
      "ans": 3,
-     "exp": "רוסית = Russian (language).",
+     "exp": "⁧רוסית⁩ = Russian (language).",
      "why": [
-      "That's תחנה מרכזית.",
-      "That's הופעה.",
-      "That's כניסת שבת.",
+      "That's ⁧תחנה מרכזית⁩.",
+      "That's ⁧הופעה⁩.",
+      "That's ⁧כניסת שבת⁩.",
       ""
      ]
     },
@@ -1361,7 +1361,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"תחנה מרכזית\" mean?",
+     "stem": "What does \"⁧תחנה מרכזית⁩\" mean?",
      "options": [
       "central bus station",
       "the start of Shabbat",
@@ -1369,12 +1369,12 @@
       "show, performance"
      ],
      "ans": 0,
-     "exp": "תחנה מרכזית = central bus station.",
+     "exp": "⁧תחנה מרכזית⁩ = central bus station.",
      "why": [
       "",
-      "That's כניסת שבת.",
-      "That's רוסית.",
-      "That's הופעה."
+      "That's ⁧כניסת שבת⁩.",
+      "That's ⁧רוסית⁩.",
+      "That's ⁧הופעה⁩."
      ]
     },
     {
@@ -1382,7 +1382,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"בדרך כלל\" mean?",
+     "stem": "What does \"⁧בדרך כלל⁩\" mean?",
      "options": [
       "opening",
       "usually",
@@ -1390,12 +1390,12 @@
       "ticket"
      ],
      "ans": 1,
-     "exp": "בדרך כלל = usually.",
+     "exp": "⁧בדרך כלל⁩ = usually.",
      "why": [
-      "That's פתיחה.",
+      "That's ⁧פתיחה⁩.",
       "",
-      "That's דקה.",
-      "That's כרטיס."
+      "That's ⁧דקה⁩.",
+      "That's ⁧כרטיס⁩."
      ]
     },
     {
@@ -1403,7 +1403,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"בקשר ל־\" mean?",
+     "stem": "What does \"⁧בקשר ל־⁩\" mean?",
      "options": [
       "information desk",
       "to prepare, make",
@@ -1411,12 +1411,12 @@
       "show, performance"
      ],
      "ans": 2,
-     "exp": "בקשר ל־ = regarding, about.",
+     "exp": "⁧בקשר ל־⁩ = regarding, about.",
      "why": [
-      "That's מודיעין.",
-      "That's להכין.",
+      "That's ⁧מודיעין⁩.",
+      "That's ⁧להכין⁩.",
       "",
-      "That's הופעה."
+      "That's ⁧הופעה⁩."
      ]
     },
     {
@@ -1424,7 +1424,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"השבוע\" mean?",
+     "stem": "What does \"⁧השבוע⁩\" mean?",
      "options": [
       "way, road",
       "afternoon",
@@ -1432,11 +1432,11 @@
       "this week"
      ],
      "ans": 3,
-     "exp": "השבוע = this week.",
+     "exp": "⁧השבוע⁩ = this week.",
      "why": [
-      "That's דרך.",
-      "That's אחר הצהריים.",
-      "That's לצאת.",
+      "That's ⁧דרך⁩.",
+      "That's ⁧אחר הצהריים⁩.",
+      "That's ⁧לצאת⁩.",
       ""
      ]
     },
@@ -1445,7 +1445,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"כה\" mean?",
+     "stem": "What does \"⁧כה⁩\" mean?",
      "options": [
       "so, thus",
       "a little",
@@ -1453,12 +1453,12 @@
       "to sleep"
      ],
      "ans": 0,
-     "exp": "כה = so, thus.",
+     "exp": "⁧כה⁩ = so, thus.",
      "why": [
       "",
-      "That's קצת.",
-      "That's לבנות.",
-      "That's לִישׁוֹן."
+      "That's ⁧קצת⁩.",
+      "That's ⁧לבנות⁩.",
+      "That's ⁧לִישׁוֹן⁩."
      ]
     },
     {
@@ -1466,7 +1466,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מאין?\" mean?",
+     "stem": "What does \"⁧מאין?⁩\" mean?",
      "options": [
       "to be sorry",
       "from where?",
@@ -1474,12 +1474,12 @@
       "to explain"
      ],
      "ans": 1,
-     "exp": "מאין? = from where?.",
+     "exp": "⁧מאין⁩? = from where?.",
      "why": [
-      "That's להצטער.",
+      "That's ⁧להצטער⁩.",
       "",
-      "That's צהריים.",
-      "That's להסביר."
+      "That's ⁧צהריים⁩.",
+      "That's ⁧להסביר⁩."
      ]
     },
     {
@@ -1487,7 +1487,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"מהר\" mean?",
+     "stem": "What does \"⁧מהר⁩\" mean?",
      "options": [
       "country, land",
       "quickly, fast",
@@ -1495,12 +1495,12 @@
       "noon, midday"
      ],
      "ans": 1,
-     "exp": "מהר = quickly, fast.",
+     "exp": "⁧מהר⁩ = quickly, fast.",
      "why": [
-      "That's ארץ.",
+      "That's ⁧ארץ⁩.",
       "",
-      "That's מוצאי שבת.",
-      "That's צהריים."
+      "That's ⁧מוצאי שבת⁩.",
+      "That's ⁧צהריים⁩."
      ]
     },
     {
@@ -1508,7 +1508,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"קצת\" mean?",
+     "stem": "What does \"⁧קצת⁩\" mean?",
      "options": [
       "so, thus",
       "to build",
@@ -1516,12 +1516,12 @@
       "to sleep"
      ],
      "ans": 2,
-     "exp": "קצת = a little.",
+     "exp": "⁧קצת⁩ = a little.",
      "why": [
-      "That's כה.",
-      "That's לבנות.",
+      "That's ⁧כה⁩.",
+      "That's ⁧לבנות⁩.",
       "",
-      "That's לִישׁוֹן."
+      "That's ⁧לִישׁוֹן⁩."
      ]
     },
     {
@@ -1529,7 +1529,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לבנות\" mean?",
+     "stem": "What does \"⁧לבנות⁩\" mean?",
      "options": [
       "so, thus",
       "a little",
@@ -1537,11 +1537,11 @@
       "to build"
      ],
      "ans": 3,
-     "exp": "לבנות = to build.",
+     "exp": "⁧לבנות⁩ = to build.",
      "why": [
-      "That's כה.",
-      "That's קצת.",
-      "That's לִישׁוֹן.",
+      "That's ⁧כה⁩.",
+      "That's ⁧קצת⁩.",
+      "That's ⁧לִישׁוֹן⁩.",
       ""
      ]
     },
@@ -1550,7 +1550,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לצאת\" mean?",
+     "stem": "What does \"⁧לצאת⁩\" mean?",
      "options": [
       "to go out",
       "way, road",
@@ -1558,12 +1558,12 @@
       "this week"
      ],
      "ans": 0,
-     "exp": "לצאת = to go out.",
+     "exp": "⁧לצאת⁩ = to go out.",
      "why": [
       "",
-      "That's דרך.",
-      "That's אחר הצהריים.",
-      "That's השבוע."
+      "That's ⁧דרך⁩.",
+      "That's ⁧אחר הצהריים⁩.",
+      "That's ⁧השבוע⁩."
      ]
     },
     {
@@ -1571,7 +1571,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לִישׁוֹן\" mean?",
+     "stem": "What does \"⁧לִישׁוֹן⁩\" mean?",
      "options": [
       "so, thus",
       "to sleep",
@@ -1579,12 +1579,12 @@
       "to build"
      ],
      "ans": 1,
-     "exp": "לִישׁוֹן = to sleep.",
+     "exp": "⁧לִישׁוֹן⁩ = to sleep.",
      "why": [
-      "That's כה.",
+      "That's ⁧כה⁩.",
       "",
-      "That's קצת.",
-      "That's לבנות."
+      "That's ⁧קצת⁩.",
+      "That's ⁧לבנות⁩."
      ]
     },
     {
@@ -1592,7 +1592,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להגיע\" mean?",
+     "stem": "What does \"⁧להגיע⁩\" mean?",
      "options": [
       "way, road",
       "afternoon",
@@ -1600,12 +1600,12 @@
       "this week"
      ],
      "ans": 2,
-     "exp": "להגיע = to arrive.",
+     "exp": "⁧להגיע⁩ = to arrive.",
      "why": [
-      "That's דרך.",
-      "That's אחר הצהריים.",
+      "That's ⁧דרך⁩.",
+      "That's ⁧אחר הצהריים⁩.",
       "",
-      "That's השבוע."
+      "That's ⁧השבוע⁩."
      ]
     },
     {
@@ -1613,7 +1613,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להכין\" mean?",
+     "stem": "What does \"⁧להכין⁩\" mean?",
      "options": [
       "information desk",
       "regarding, about",
@@ -1621,11 +1621,11 @@
       "to prepare, make"
      ],
      "ans": 3,
-     "exp": "להכין = to prepare, make.",
+     "exp": "⁧להכין⁩ = to prepare, make.",
      "why": [
-      "That's מודיעין.",
-      "That's בקשר ל־.",
-      "That's הופעה.",
+      "That's ⁧מודיעין⁩.",
+      "That's ⁧בקשר ל־⁩.",
+      "That's ⁧הופעה⁩.",
       ""
      ]
     },
@@ -1634,7 +1634,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להסביר\" mean?",
+     "stem": "What does \"⁧להסביר⁩\" mean?",
      "options": [
       "to explain",
       "to succeed",
@@ -1642,12 +1642,12 @@
       "afternoon"
      ],
      "ans": 0,
-     "exp": "להסביר = to explain.",
+     "exp": "⁧להסביר⁩ = to explain.",
      "why": [
       "",
-      "That's להצליח.",
-      "That's דרך.",
-      "That's אחר הצהריים."
+      "That's ⁧להצליח⁩.",
+      "That's ⁧דרך⁩.",
+      "That's ⁧אחר הצהריים⁩."
      ]
     },
     {
@@ -1655,7 +1655,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להצטער\" mean?",
+     "stem": "What does \"⁧להצטער⁩\" mean?",
      "options": [
       "from where?",
       "to be sorry",
@@ -1663,12 +1663,12 @@
       "to explain"
      ],
      "ans": 1,
-     "exp": "להצטער = to be sorry.",
+     "exp": "⁧להצטער⁩ = to be sorry.",
      "why": [
-      "That's מאין?.",
+      "That's ⁧מאין⁩?.",
       "",
-      "That's צהריים.",
-      "That's להסביר."
+      "That's ⁧צהריים⁩.",
+      "That's ⁧להסביר⁩."
      ]
     },
     {
@@ -1676,7 +1676,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להצליח\" mean?",
+     "stem": "What does \"⁧להצליח⁩\" mean?",
      "options": [
       "to explain",
       "way, road",
@@ -1684,12 +1684,12 @@
       "afternoon"
      ],
      "ans": 2,
-     "exp": "להצליח = to succeed.",
+     "exp": "⁧להצליח⁩ = to succeed.",
      "why": [
-      "That's להסביר.",
-      "That's דרך.",
+      "That's ⁧להסביר⁩.",
+      "That's ⁧דרך⁩.",
       "",
-      "That's אחר הצהריים."
+      "That's ⁧אחר הצהריים⁩."
      ]
     },
     {
@@ -1697,7 +1697,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להתעמל\" mean?",
+     "stem": "What does \"⁧להתעמל⁩\" mean?",
      "options": [
       "exercise, gym (class)",
       "the start of Shabbat",
@@ -1705,12 +1705,12 @@
       "central bus station"
      ],
      "ans": 2,
-     "exp": "להתעמל = to work out, exercise.",
+     "exp": "⁧להתעמל⁩ = to work out, exercise.",
      "why": [
-      "That's התעמלות.",
-      "That's כניסת שבת.",
+      "That's ⁧התעמלות⁩.",
+      "That's ⁧כניסת שבת⁩.",
       "",
-      "That's תחנה מרכזית."
+      "That's ⁧תחנה מרכזית⁩."
      ]
     },
     {
@@ -1718,7 +1718,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"להיגמר\" mean?",
+     "stem": "What does \"⁧להיגמר⁩\" mean?",
      "options": [
       "spring (season)",
       "Saturday night",
@@ -1726,11 +1726,11 @@
       "to end, be over"
      ],
      "ans": 3,
-     "exp": "להיגמר = to end, be over.",
+     "exp": "⁧להיגמר⁩ = to end, be over.",
      "why": [
-      "That's אביב.",
-      "That's מוצאי שבת.",
-      "That's מודיעין.",
+      "That's ⁧אביב⁩.",
+      "That's ⁧מוצאי שבת⁩.",
+      "That's ⁧מודיעין⁩.",
       ""
      ]
     },
@@ -1739,7 +1739,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לקום\" mean?",
+     "stem": "What does \"⁧לקום⁩\" mean?",
      "options": [
       "to get up",
       "way, road",
@@ -1747,12 +1747,12 @@
       "this week"
      ],
      "ans": 0,
-     "exp": "לקום = to get up.",
+     "exp": "⁧לקום⁩ = to get up.",
      "why": [
       "",
-      "That's דרך.",
-      "That's אחר הצהריים.",
-      "That's השבוע."
+      "That's ⁧דרך⁩.",
+      "That's ⁧אחר הצהריים⁩.",
+      "That's ⁧השבוע⁩."
      ]
     },
     {
@@ -1760,7 +1760,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לרוץ\" mean?",
+     "stem": "What does \"⁧לרוץ⁩\" mean?",
      "options": [
       "minute",
       "to run",
@@ -1768,12 +1768,12 @@
       "dinner"
      ],
      "ans": 1,
-     "exp": "לרוץ = to run.",
+     "exp": "⁧לרוץ⁩ = to run.",
      "why": [
-      "That's דקה.",
+      "That's ⁧דקה⁩.",
       "",
-      "That's כרטיס.",
-      "That's ארוחת ערב."
+      "That's ⁧כרטיס⁩.",
+      "That's ⁧ארוחת ערב⁩."
      ]
     },
     {
@@ -1781,7 +1781,7 @@
      "type": "mcq",
      "skill": "Vocabulary",
      "topic": "Meaning",
-     "stem": "What does \"לשתות\" mean?",
+     "stem": "What does \"⁧לשתות⁩\" mean?",
      "options": [
       "so, thus",
       "a little",
@@ -1789,12 +1789,12 @@
       "to build"
      ],
      "ans": 2,
-     "exp": "לשתות = to drink.",
+     "exp": "⁧לשתות⁩ = to drink.",
      "why": [
-      "That's כה.",
-      "That's קצת.",
+      "That's ⁧כה⁩.",
+      "That's ⁧קצת⁩.",
       "",
-      "That's לבנות."
+      "That's ⁧לבנות⁩."
      ]
     }
    ],
@@ -1818,7 +1818,7 @@
        "prompt": "I (a boy) usually get up at seven.",
        "skill": "Writing in Hebrew",
        "model": "בדרך כלל אני קם בשבע.",
-       "earns": "בדרך כלל and the present tense קם.",
+       "earns": "⁧בדרך כלל⁩ and the present tense ⁧קם⁩.",
        "check": [
         [
          "בדרך כלל"
@@ -1828,8 +1828,8 @@
         ]
        ],
        "checkLabels": [
-        "Usually: בדרך כלל",
-        "Get up (m): קם"
+        "Usually: ⁧בדרך כלל⁩",
+        "Get up (m): ⁧קם⁩"
        ]
       },
       {
@@ -1837,14 +1837,14 @@
        "prompt": "The show ends at ten.",
        "skill": "Writing in Hebrew",
        "model": "ההופעה נגמרת בעשר.",
-       "earns": "הופעה is feminine, so נגמרת.",
+       "earns": "⁧הופעה⁩ is feminine, so ⁧נגמרת⁩.",
        "check": [
         [
          "נגמרת"
         ]
        ],
        "checkLabels": [
-        "Ends (f): נגמרת"
+        "Ends (f): ⁧נגמרת⁩"
        ]
       },
       {
@@ -1852,7 +1852,7 @@
        "prompt": "She wants to drink juice.",
        "skill": "Writing in Hebrew",
        "model": "היא רוצה לשתות מיץ.",
-       "earns": "רוצה + the infinitive לשתות.",
+       "earns": "⁧רוצה⁩ + the infinitive ⁧לשתות⁩.",
        "check": [
         [
          "רוצה"
@@ -1866,8 +1866,8 @@
        ],
        "checkLabels": [
         "רוצה",
-        "Infinitive: לשתות",
-        "Juice: מיץ"
+        "Infinitive: ⁧לשתות⁩",
+        "Juice: ⁧מיץ⁩"
        ]
       },
       {
@@ -1875,7 +1875,7 @@
        "prompt": "It's a quarter to four.",
        "skill": "Writing in Hebrew",
        "model": "השעה רבע לארבע.",
-       "earns": "רבע ל + the feminine number.",
+       "earns": "⁧רבע ל⁩ + the feminine number.",
        "check": [
         [
          "רבע"
@@ -1885,8 +1885,8 @@
         ]
        ],
        "checkLabels": [
-        "Quarter: רבע",
-        "To four: לארבע"
+        "Quarter: ⁧רבע⁩",
+        "To four: ⁧לארבע⁩"
        ]
       },
       {
@@ -1894,14 +1894,14 @@
        "prompt": "We (boys) are tired.",
        "skill": "Writing in Hebrew",
        "model": "אנחנו עייפים.",
-       "earns": "Masculine plural: עייפים.",
+       "earns": "Masculine plural: ⁧עייפים⁩.",
        "check": [
         [
          "עייפים"
         ]
        ],
        "checkLabels": [
-        "Masculine plural: עייפים"
+        "Masculine plural: ⁧עייפים⁩"
        ]
       }
      ]

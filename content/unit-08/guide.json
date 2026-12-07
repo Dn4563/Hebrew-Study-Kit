@@ -5,10 +5,10 @@
    "title": "Telling time",
    "deck": 4,
    "steps": [
-    "Say the hour with the feminine number (שלוש, not שלושה)",
-    "Past the hour: ו + רבע / חצי (שלוש ורבע, שלוש וחצי)",
-    "Quarter to: רבע ל + the next hour (רבע לארבע)",
-    "Two o'clock = שתיים; two hours = שעתיים"
+    "Say the hour with the feminine number (⁧שלוש⁩, not ⁧שלושה⁩)",
+    "Past the hour: ⁧ו⁩ + ⁧רבע / חצי⁩ (⁧שלוש ורבע, שלוש וחצי⁩)",
+    "Quarter to: ⁧רבע ל⁩ + the next hour (⁧רבע לארבע⁩)",
+    "Two o'clock = ⁧שתיים⁩; two hours = ⁧שעתיים⁩"
    ]
   }
  ],
@@ -37,12 +37,16 @@
      "רבע לארבע"
     ],
     [
+     "3:20",
+     "שלוש ועשרים דקות"
+    ],
+    [
      "2:00",
      "שתיים"
     ],
     [
      "8:00",
-     "שְׁמוֹנֶה (feminine, shmone)"
+     "⁧שְׁמוֹנֶה⁩ (feminine, shmone)"
     ],
     [
      "two hours",
@@ -248,12 +252,16 @@
      "רבע לארבע"
     ],
     [
+     "3:20",
+     "שלוש ועשרים דקות"
+    ],
+    [
      "2:00",
      "שתיים"
     ],
     [
      "8:00",
-     "שְׁמוֹנֶה (feminine, shmone)"
+     "⁧שְׁמוֹנֶה⁩ (feminine, shmone)"
     ],
     [
      "two hours",
@@ -274,24 +282,24 @@
    "title": "Describing words",
    "kind": "list",
    "items": [
-    "ארוך long · מאוחר late · סגור closed · פתוח open · עייף tired · מוקדם early",
-    "יָשֵׁן = sleeps · יָשָׁן = old"
+    "⁧ארוך⁩ long · ⁧מאוחר⁩ late · ⁧סגור⁩ closed · ⁧פתוח⁩ open · ⁧עייף⁩ tired · ⁧מוקדם⁩ early",
+    "⁧יָשֵׁן⁩ = sleeps · ⁧יָשָׁן⁩ = old"
    ]
   },
   {
    "title": "Useful words",
    "kind": "list",
    "items": [
-    "בדרך כלל usually · בקשר ל־ regarding · השבוע this week · כה so",
-    "מאין? from where · מהר quickly · קצת a little"
+    "⁧בדרך כלל⁩ usually · ⁧בקשר ל־⁩ regarding · ⁧השבוע⁩ this week · ⁧כה⁩ so",
+    "⁧מאין⁩? from where · ⁧מהר⁩ quickly · ⁧קצת⁩ a little"
    ]
   },
   {
    "title": "Times and places",
    "kind": "list",
    "items": [
-    "צהריים noon · אחר הצהריים afternoon · כניסת שבת start of Shabbat · מוצאי שבת Saturday night",
-    "תחנה מרכזית central station · מודיעין information desk · אביב spring"
+    "⁧צהריים⁩ noon · ⁧אחר הצהריים⁩ afternoon · ⁧כניסת שבת⁩ start of Shabbat · ⁧מוצאי שבת⁩ Saturday night",
+    "⁧תחנה מרכזית⁩ central station · ⁧מודיעין⁩ information desk · ⁧אביב⁩ spring"
    ]
   }
  ]

@@ -1,0 +1,1220 @@
+{
+ "ארוחה": [
+  {
+   "q": "How do you say \"three meals\"?",
+   "right": "שלוש ארוחות",
+   "wrong": [
+    [
+     "שלושה ארוחות",
+     "שלושה is the masculine form; ארוחה is feminine."
+    ],
+    [
+     "שלוש ארוחה",
+     "After a number from 2 up, the noun is plural: ארוחות."
+    ],
+    [
+     "ארוחות שלוש",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun ארוחה takes the feminine number: שלוש ארוחות."
+  }
+ ],
+ "ארץ": [
+  {
+   "q": "How do you say \"two countries\"?",
+   "right": "שתי ארצות",
+   "wrong": [
+    [
+     "שני ארצות",
+     "שני is the masculine form; ארץ is feminine."
+    ],
+    [
+     "שתי ארץ",
+     "After a number from 2 up, the noun is plural: ארצות."
+    ],
+    [
+     "שתיים ארצות",
+     "שתיים is two on its own (counting, the hour). Before a noun use שתי."
+    ]
+   ],
+   "exp": "The feminine noun ארץ takes the feminine number: שתי ארצות."
+  }
+ ],
+ "דקה": [
+  {
+   "q": "How do you say \"ten minutes\"?",
+   "right": "עשר דקות",
+   "wrong": [
+    [
+     "עשרה דקות",
+     "עשרה is the masculine form; דקה is feminine."
+    ],
+    [
+     "עשר דקה",
+     "After a number from 2 up, the noun is plural: דקות."
+    ],
+    [
+     "דקות עשר",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun דקה takes the feminine number: עשר דקות."
+  }
+ ],
+ "הופעה": [
+  {
+   "q": "How do you say \"two shows\"?",
+   "right": "שתי הופעות",
+   "wrong": [
+    [
+     "שני הופעות",
+     "שני is the masculine form; הופעה is feminine."
+    ],
+    [
+     "שתי הופעה",
+     "After a number from 2 up, the noun is plural: הופעות."
+    ],
+    [
+     "שתיים הופעות",
+     "שתיים is two on its own (counting, the hour). Before a noun use שתי."
+    ]
+   ],
+   "exp": "The feminine noun הופעה takes the feminine number: שתי הופעות."
+  }
+ ],
+ "להקה": [
+  {
+   "q": "How do you say \"four bands\"?",
+   "right": "ארבע להקות",
+   "wrong": [
+    [
+     "ארבעה להקות",
+     "ארבעה is the masculine form; להקה is feminine."
+    ],
+    [
+     "ארבע להקה",
+     "After a number from 2 up, the noun is plural: להקות."
+    ],
+    [
+     "להקות ארבע",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun להקה takes the feminine number: ארבע להקות."
+  }
+ ],
+ "כרטיס": [
+  {
+   "q": "How do you say \"two tickets\"?",
+   "right": "שני כרטיסים",
+   "wrong": [
+    [
+     "שתי כרטיסים",
+     "שתי is the feminine form; כרטיס is masculine."
+    ],
+    [
+     "שני כרטיס",
+     "After a number from 2 up, the noun is plural: כרטיסים."
+    ],
+    [
+     "כרטיסים שני",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun כרטיס takes the masculine number: שני כרטיסים."
+  }
+ ],
+ "לוח": [
+  {
+   "q": "How do you say \"three boards\"?",
+   "right": "שלושה לוחות",
+   "wrong": [
+    [
+     "שלוש לוחות",
+     "שלוש is the feminine form; לוח is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "שלושה לוח",
+     "After a number from 2 up, the noun is plural: לוחות."
+    ],
+    [
+     "לוחות שלושה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun לוח takes the masculine number: שלושה לוחות."
+  }
+ ],
+ "מבוגר": [
+  {
+   "q": "How do you say \"five adults\"?",
+   "right": "חמישה מבוגרים",
+   "wrong": [
+    [
+     "חמש מבוגרים",
+     "חמש is the feminine form; מבוגר is masculine."
+    ],
+    [
+     "חמישה מבוגר",
+     "After a number from 2 up, the noun is plural: מבוגרים."
+    ],
+    [
+     "מבוגרים חמישה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun מבוגר takes the masculine number: חמישה מבוגרים."
+  }
+ ],
+ "מיץ": [
+  {
+   "q": "How do you say \"one juice\"?",
+   "right": "מיץ אחד",
+   "wrong": [
+    [
+     "מיץ אחת",
+     "אחת is the feminine form; מיץ is masculine."
+    ],
+    [
+     "אחד מיץ",
+     "One is the only number that comes after the noun."
+    ],
+    [
+     "מיצים אחד",
+     "With one, the noun stays singular: מיץ."
+    ]
+   ],
+   "exp": "The masculine noun מיץ takes the number after it: מיץ אחד."
+  }
+ ],
+ "עלה": [
+  {
+   "q": "How do you say \"eight leaves\"?",
+   "right": "שְׁמוֹנָה עלים",
+   "wrong": [
+    [
+     "שְׁמוֹנֶה עלים",
+     "Same letters, different vowels: שְׁמוֹנָה (shmona) goes with masculine nouns, שְׁמוֹנֶה (shmone) with feminine. עלה is masculine."
+    ],
+    [
+     "שְׁמוֹנָה עלה",
+     "After a number from 2 up, the noun is plural: עלים."
+    ],
+    [
+     "עלים שְׁמוֹנָה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun עלה takes the masculine number: שְׁמוֹנָה עלים."
+  }
+ ],
+ "עץ": [
+  {
+   "q": "How do you say \"six trees\"?",
+   "right": "שישה עצים",
+   "wrong": [
+    [
+     "שש עצים",
+     "שש is the feminine form; עץ is masculine."
+    ],
+    [
+     "שישה עץ",
+     "After a number from 2 up, the noun is plural: עצים."
+    ],
+    [
+     "עצים שישה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun עץ takes the masculine number: שישה עצים."
+  }
+ ],
+ "ראש": [
+  {
+   "q": "How do you say \"one head\"?",
+   "right": "ראש אחד",
+   "wrong": [
+    [
+     "ראש אחת",
+     "אחת is the feminine form; ראש is masculine."
+    ],
+    [
+     "אחד ראש",
+     "One is the only number that comes after the noun."
+    ],
+    [
+     "ראשים אחד",
+     "With one, the noun stays singular: ראש."
+    ]
+   ],
+   "exp": "The masculine noun ראש takes the number after it: ראש אחד."
+  }
+ ],
+ "אביב": [
+  {
+   "q": "What does \"אביב\" mean here? \"באביב יש הרבה פרחים.\"",
+   "right": "spring (season)",
+   "wrong": [
+    [
+     "to end, be over",
+     "That's להיגמר."
+    ],
+    [
+     "Saturday night",
+     "That's מוצאי שבת."
+    ],
+    [
+     "information desk",
+     "That's מודיעין."
+    ]
+   ],
+   "exp": "אביב = spring (season)."
+  }
+ ],
+ "ארוחת ערב": [
+  {
+   "q": "What does \"ארוחת ערב\" mean here? \"אמא מכינה ארוחת ערב.\"",
+   "right": "dinner",
+   "wrong": [
+    [
+     "minute",
+     "That's דקה."
+    ],
+    [
+     "ticket",
+     "That's כרטיס."
+    ],
+    [
+     "to run",
+     "That's לרוץ."
+    ]
+   ],
+   "exp": "ארוחת ערב = dinner."
+  }
+ ],
+ "דרך": [
+  {
+   "q": "What does \"דרך\" mean here? \"אני בדרך הביתה.\"",
+   "right": "way, road",
+   "wrong": [
+    [
+     "afternoon",
+     "That's אחר הצהריים."
+    ],
+    [
+     "to go out",
+     "That's לצאת."
+    ],
+    [
+     "to arrive",
+     "That's להגיע."
+    ]
+   ],
+   "exp": "דרך = way, road."
+  }
+ ],
+ "התעמלות": [
+  {
+   "q": "What does \"התעמלות\" mean here? \"יש לי התעמלות אחר הצהריים.\"",
+   "right": "exercise, gym (class)",
+   "wrong": [
+    [
+     "to work out, exercise",
+     "That's להתעמל."
+    ],
+    [
+     "the start of Shabbat",
+     "That's כניסת שבת."
+    ],
+    [
+     "central bus station",
+     "That's תחנה מרכזית."
+    ]
+   ],
+   "exp": "התעמלות = exercise, gym (class)."
+  }
+ ],
+ "כניסת שבת": [
+  {
+   "q": "What does \"כניסת שבת\" mean here? \"כניסת שבת היום בארבע וחצי.\"",
+   "right": "the start of Shabbat",
+   "wrong": [
+    [
+     "exercise, gym (class)",
+     "That's התעמלות."
+    ],
+    [
+     "central bus station",
+     "That's תחנה מרכזית."
+    ],
+    [
+     "to work out, exercise",
+     "That's להתעמל."
+    ]
+   ],
+   "exp": "כניסת שבת = the start of Shabbat."
+  }
+ ],
+ "מוצאי שבת": [
+  {
+   "q": "What does \"מוצאי שבת\" mean here? \"במוצאי שבת אנחנו יוצאים להופעה.\"",
+   "right": "Saturday night",
+   "wrong": [
+    [
+     "spring (season)",
+     "That's אביב."
+    ],
+    [
+     "country, land",
+     "That's ארץ."
+    ],
+    [
+     "to end, be over",
+     "That's להיגמר."
+    ]
+   ],
+   "exp": "מוצאי שבת = Saturday night."
+  }
+ ],
+ "מודיעין": [
+  {
+   "q": "What does \"מודיעין\" mean here? \"המודיעין בתחנה המרכזית סגור.\"",
+   "right": "information desk",
+   "wrong": [
+    [
+     "to prepare, make",
+     "That's להכין."
+    ],
+    [
+     "show, performance",
+     "That's הופעה."
+    ],
+    [
+     "spring (season)",
+     "That's אביב."
+    ]
+   ],
+   "exp": "מודיעין = information desk."
+  }
+ ],
+ "פתיחה": [
+  {
+   "q": "What does \"פתיחה\" mean here? \"הפתיחה של ההופעה בשמונה.\"",
+   "right": "opening",
+   "wrong": [
+    [
+     "to build",
+     "That's לבנות."
+    ],
+    [
+     "minute",
+     "That's דקה."
+    ],
+    [
+     "ticket",
+     "That's כרטיס."
+    ]
+   ],
+   "exp": "פתיחה = opening."
+  }
+ ],
+ "צהריים": [
+  {
+   "q": "What does \"צהריים\" mean here? \"אני אוכל בצהריים.\"",
+   "right": "noon, midday",
+   "wrong": [
+    [
+     "country, land",
+     "That's ארץ."
+    ],
+    [
+     "to be sorry",
+     "That's להצטער."
+    ],
+    [
+     "Saturday night",
+     "That's מוצאי שבת."
+    ]
+   ],
+   "exp": "צהריים = noon, midday."
+  }
+ ],
+ "אחר הצהריים": [
+  {
+   "q": "What does \"אחר הצהריים\" mean here? \"אחר הצהריים הוא מתעמל.\"",
+   "right": "afternoon",
+   "wrong": [
+    [
+     "way, road",
+     "That's דרך."
+    ],
+    [
+     "to go out",
+     "That's לצאת."
+    ],
+    [
+     "to arrive",
+     "That's להגיע."
+    ]
+   ],
+   "exp": "אחר הצהריים = afternoon."
+  }
+ ],
+ "רוסית": [
+  {
+   "q": "What does \"רוסית\" mean here? \"סבתא שלי מדברת רוסית.\"",
+   "right": "Russian (language)",
+   "wrong": [
+    [
+     "central bus station",
+     "That's תחנה מרכזית."
+    ],
+    [
+     "show, performance",
+     "That's הופעה."
+    ],
+    [
+     "the start of Shabbat",
+     "That's כניסת שבת."
+    ]
+   ],
+   "exp": "רוסית = Russian (language)."
+  }
+ ],
+ "תחנה מרכזית": [
+  {
+   "q": "What does \"תחנה מרכזית\" mean here? \"אני מגיעה לתחנה מרכזית בשבע.\"",
+   "right": "central bus station",
+   "wrong": [
+    [
+     "the start of Shabbat",
+     "That's כניסת שבת."
+    ],
+    [
+     "Russian (language)",
+     "That's רוסית."
+    ],
+    [
+     "show, performance",
+     "That's הופעה."
+    ]
+   ],
+   "exp": "תחנה מרכזית = central bus station."
+  }
+ ],
+ "ארוך": [
+  {
+   "q": "Fill in the right form: \"ההופעה ___\" (ארוך, long)",
+   "right": "ארוכה",
+   "wrong": [
+    [
+     "ארוכים",
+     "ארוכים is masculine plural; ההופעה is feminine singular."
+    ],
+    [
+     "ארוכות",
+     "ארוכות is feminine plural; ההופעה is feminine singular."
+    ],
+    [
+     "ארוך",
+     "ארוך is masculine singular; ההופעה is feminine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the show is feminine singular, so ההופעה ארוכה."
+  }
+ ],
+ "מאוחר": [
+  {
+   "q": "Fill in the right form: \"הארוחה ___\" (מאוחר, late)",
+   "right": "מאוחרת",
+   "wrong": [
+    [
+     "מאוחרים",
+     "מאוחרים is masculine plural; הארוחה is feminine singular."
+    ],
+    [
+     "מאוחרות",
+     "מאוחרות is feminine plural; הארוחה is feminine singular."
+    ],
+    [
+     "מאוחר",
+     "מאוחר is masculine singular; הארוחה is feminine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the meal is feminine singular, so הארוחה מאוחרת."
+  }
+ ],
+ "סגור": [
+  {
+   "q": "Fill in the right form: \"המודיעין ___\" (סגור, closed)",
+   "right": "סגור",
+   "wrong": [
+    [
+     "סגורים",
+     "סגורים is masculine plural; המודיעין is masculine singular."
+    ],
+    [
+     "סגורות",
+     "סגורות is feminine plural; המודיעין is masculine singular."
+    ],
+    [
+     "סגורה",
+     "סגורה is feminine singular; המודיעין is masculine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the information desk is masculine singular, so המודיעין סגור."
+  }
+ ],
+ "פתוח": [
+  {
+   "q": "Fill in the right form: \"החלונות ___\" (פתוח, open)",
+   "right": "פתוחים",
+   "wrong": [
+    [
+     "פתוחות",
+     "פתוחות is feminine plural; החלונות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "פתוחה",
+     "פתוחה is feminine singular; החלונות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "פתוח",
+     "פתוח is masculine singular; החלונות is masculine plural (it ends in ות, but it's masculine)."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the windows is masculine plural, so החלונות פתוחים."
+  }
+ ],
+ "עייף": [
+  {
+   "q": "Fill in the right form: \"ההורים ___\" (עייף, tired)",
+   "right": "עייפים",
+   "wrong": [
+    [
+     "עייפות",
+     "עייפות is feminine plural; ההורים is masculine plural."
+    ],
+    [
+     "עייפה",
+     "עייפה is feminine singular; ההורים is masculine plural."
+    ],
+    [
+     "עייף",
+     "עייף is masculine singular; ההורים is masculine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the parents is masculine plural, so ההורים עייפים."
+  }
+ ],
+ "מוקדם": [
+  {
+   "q": "Fill in the right form: \"ההופעות ___\" (מוקדם, early)",
+   "right": "מוקדמות",
+   "wrong": [
+    [
+     "מוקדמים",
+     "מוקדמים is masculine plural; ההופעות is feminine plural."
+    ],
+    [
+     "מוקדמת",
+     "מוקדמת is feminine singular; ההופעות is feminine plural."
+    ],
+    [
+     "מוקדם",
+     "מוקדם is masculine singular; ההופעות is feminine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the shows is feminine plural, so ההופעות מוקדמות."
+  }
+ ],
+ "לבנות": [
+  {
+   "q": "Fill in the verb (לבנות): \"הם ___ בית חדש.\"",
+   "right": "בונים",
+   "wrong": [
+    [
+     "לבנות",
+     "That's the infinitive (to build). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ],
+    [
+     "בונות",
+     "בונות is feminine plural; הם is masculine plural."
+    ],
+    [
+     "בונה",
+     "בונה is masculine singular; הם is masculine plural."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: בונים."
+  }
+ ],
+ "לצאת": [
+  {
+   "q": "Fill in the verb (לצאת): \"במוצאי שבת אנחנו ___ להופעה.\"",
+   "right": "יוצאים",
+   "wrong": [
+    [
+     "יוצאות",
+     "יוצאות is feminine plural; אנחנו here is a mixed group (masculine plural)."
+    ],
+    [
+     "יוצאת",
+     "יוצאת is feminine singular; אנחנו here is a mixed group (masculine plural)."
+    ],
+    [
+     "לצאת",
+     "That's the infinitive (to go out). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: יוצאים."
+  }
+ ],
+ "לִישׁוֹן": [
+  {
+   "q": "Fill in the verb (לִישׁוֹן): \"סבא ___ בסלון.\"",
+   "right": "יָשֵׁן",
+   "wrong": [
+    [
+     "יְשֵׁנִים",
+     "יְשֵׁנִים is masculine plural; סבא is one man."
+    ],
+    [
+     "יְשֵׁנוֹת",
+     "יְשֵׁנוֹת is feminine plural; סבא is one man."
+    ],
+    [
+     "לִישׁוֹן",
+     "That's the infinitive (to sleep). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: יָשֵׁן."
+  }
+ ],
+ "להגיע": [
+  {
+   "q": "Fill in the verb (להגיע): \"דנה ___ לתחנה המרכזית.\"",
+   "right": "מגיעה",
+   "wrong": [
+    [
+     "מגיעים",
+     "מגיעים is masculine plural; דנה is one girl."
+    ],
+    [
+     "מגיעות",
+     "מגיעות is feminine plural; דנה is one girl."
+    ],
+    [
+     "להגיע",
+     "That's the infinitive (to arrive). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מגיעה."
+  }
+ ],
+ "להכין": [
+  {
+   "q": "Fill in the verb (להכין): \"אמא ___ ארוחת ערב.\"",
+   "right": "מכינה",
+   "wrong": [
+    [
+     "מכינים",
+     "מכינים is masculine plural; אמא is one woman."
+    ],
+    [
+     "מכינות",
+     "מכינות is feminine plural; אמא is one woman."
+    ],
+    [
+     "להכין",
+     "That's the infinitive (to prepare). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מכינה."
+  }
+ ],
+ "להסביר": [
+  {
+   "q": "Fill in the verb (להסביר): \"המורה רוצה ___ את השיעור.\"",
+   "right": "להסביר",
+   "wrong": [
+    [
+     "מסבירים",
+     "מסבירים is the present tense. After רוצה the next verb is the infinitive."
+    ],
+    [
+     "מסבירות",
+     "מסבירות is the present tense. After רוצה the next verb is the infinitive."
+    ],
+    [
+     "מסבירה",
+     "מסבירה is the present tense. After רוצה the next verb is the infinitive."
+    ]
+   ],
+   "exp": "After רוצה comes the infinitive: להסביר."
+  }
+ ],
+ "להצטער": [
+  {
+   "q": "Fill in the verb (להצטער): \"דני ___, הוא לא יכול לבוא.\"",
+   "right": "מצטער",
+   "wrong": [
+    [
+     "מצטערים",
+     "מצטערים is masculine plural; דני is one boy."
+    ],
+    [
+     "מצטערות",
+     "מצטערות is feminine plural; דני is one boy."
+    ],
+    [
+     "להצטער",
+     "That's the infinitive (to be sorry). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מצטער."
+  }
+ ],
+ "להצליח": [
+  {
+   "q": "Fill in the verb (להצליח): \"הן רוצות ___ במבחן.\"",
+   "right": "להצליח",
+   "wrong": [
+    [
+     "מצליחים",
+     "מצליחים is the present tense. After רוצות the next verb is the infinitive."
+    ],
+    [
+     "מצליחות",
+     "מצליחות is the present tense. After רוצות the next verb is the infinitive."
+    ],
+    [
+     "מצליחה",
+     "מצליחה is the present tense. After רוצות the next verb is the infinitive."
+    ]
+   ],
+   "exp": "After רוצות comes the infinitive: להצליח."
+  }
+ ],
+ "להתעמל": [
+  {
+   "q": "Fill in the verb (להתעמל): \"אחר הצהריים הוא ___.\"",
+   "right": "מתעמל",
+   "wrong": [
+    [
+     "מתעמלים",
+     "מתעמלים is masculine plural; הוא is one boy."
+    ],
+    [
+     "מתעמלות",
+     "מתעמלות is feminine plural; הוא is one boy."
+    ],
+    [
+     "להתעמל",
+     "That's the infinitive (to work out). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מתעמל."
+  }
+ ],
+ "להיגמר": [
+  {
+   "q": "Fill in the verb (להיגמר): \"ההופעה ___ בעשר.\"",
+   "right": "נגמרת",
+   "wrong": [
+    [
+     "להיגמר",
+     "That's the infinitive (to end). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ],
+    [
+     "נגמרים",
+     "נגמרים is masculine plural; הופעה is feminine singular."
+    ],
+    [
+     "נגמרות",
+     "נגמרות is feminine plural; הופעה is feminine singular."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: נגמרת."
+  }
+ ],
+ "לקום": [
+  {
+   "q": "Fill in the verb (לקום): \"בדרך כלל היא ___ בשבע.\"",
+   "right": "קמה",
+   "wrong": [
+    [
+     "לקום",
+     "That's the infinitive (to get up). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ],
+    [
+     "קמים",
+     "קמים is masculine plural; היא is one girl."
+    ],
+    [
+     "קמות",
+     "קמות is feminine plural; היא is one girl."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: קמה."
+  }
+ ],
+ "לרוץ": [
+  {
+   "q": "Fill in the verb (לרוץ): \"הם ___ מהר.\"",
+   "right": "רצים",
+   "wrong": [
+    [
+     "לרוץ",
+     "That's the infinitive (to run). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ],
+    [
+     "רצות",
+     "רצות is feminine plural; הם is masculine plural."
+    ],
+    [
+     "רצה",
+     "רצה is feminine singular; הם is masculine plural."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: רצים."
+  }
+ ],
+ "לשתות": [
+  {
+   "q": "Fill in the verb (לשתות): \"אני רוצה ___ מיץ.\"",
+   "right": "לשתות",
+   "wrong": [
+    [
+     "שותים",
+     "שותים is the present tense. After רוצה the next verb is the infinitive."
+    ],
+    [
+     "שותות",
+     "שותות is the present tense. After רוצה the next verb is the infinitive."
+    ],
+    [
+     "שותה",
+     "שותה is the present tense. After רוצה the next verb is the infinitive."
+    ]
+   ],
+   "exp": "After רוצה comes the infinitive: לשתות."
+  }
+ ],
+ "Telling time": [
+  {
+   "q": "It's 5:00. Which completes \"השעה ___\"?",
+   "right": "חמש",
+   "wrong": [
+    [
+     "חמישה",
+     "That's the masculine form. Time uses the feminine numbers."
+    ],
+    [
+     "חמש שעות",
+     "That means five hours, a length of time."
+    ],
+    [
+     "חמישה שעות",
+     "Masculine number, and it means hours, not five o'clock."
+    ]
+   ],
+   "exp": "Time uses feminine numbers: השעה חמש."
+  }
+ ],
+ "רבע": [
+  {
+   "q": "Which time is \"שבע ורבע\"?",
+   "right": "7:15",
+   "wrong": [
+    [
+     "7:45",
+     "That's רבע לשמונה."
+    ],
+    [
+     "7:30",
+     "That's שבע וחצי."
+    ],
+    [
+     "6:45",
+     "That's רבע לשבע."
+    ]
+   ],
+   "exp": "ו + רבע = a quarter past: 7:15."
+  }
+ ],
+ "חצי": [
+  {
+   "q": "Which time is \"תשע וחצי\"?",
+   "right": "9:30",
+   "wrong": [
+    [
+     "9:15",
+     "That's תשע ורבע."
+    ],
+    [
+     "8:30",
+     "That's שמונה וחצי."
+    ],
+    [
+     "9:45",
+     "That's רבע לעשר."
+    ]
+   ],
+   "exp": "ו + חצי = half past: 9:30."
+  }
+ ],
+ "שלוש ורבע": [
+  {
+   "q": "How do you say 4:15?",
+   "right": "ארבע ורבע",
+   "wrong": [
+    [
+     "רבע לארבע",
+     "That's 3:45."
+    ],
+    [
+     "ארבעה ורבע",
+     "Time uses the feminine number: ארבע."
+    ],
+    [
+     "ארבע וחצי",
+     "That's 4:30."
+    ]
+   ],
+   "exp": "4:15 = ארבע ורבע."
+  }
+ ],
+ "שלוש וחצי": [
+  {
+   "q": "How do you say 10:30?",
+   "right": "עשר וחצי",
+   "wrong": [
+    [
+     "עשרה וחצי",
+     "Time uses the feminine number: עשר."
+    ],
+    [
+     "חצי לעשר",
+     "Hebrew doesn't say \"half to\"; 10:30 is עשר וחצי."
+    ],
+    [
+     "עשר ורבע",
+     "That's 10:15."
+    ]
+   ],
+   "exp": "10:30 = עשר וחצי."
+  }
+ ],
+ "רבע לארבע": [
+  {
+   "q": "How do you say 6:45?",
+   "right": "רבע לשבע",
+   "wrong": [
+    [
+     "רבע לשש",
+     "That's 5:45."
+    ],
+    [
+     "שש ורבע",
+     "That's 6:15."
+    ],
+    [
+     "רבע לשבעה",
+     "Time uses the feminine number: שבע."
+    ]
+   ],
+   "exp": "A quarter to seven: רבע לשבע."
+  }
+ ],
+ "שעתיים": [
+  {
+   "q": "\"The show is two hours long.\" Which fits: \"ההופעה ארוכה ___\"?",
+   "right": "שעתיים",
+   "wrong": [
+    [
+     "שתיים",
+     "שתיים is two o'clock, a time, not a length of time."
+    ],
+    [
+     "שתי שעות",
+     "Hebrew uses one word for two hours: שעתיים."
+    ],
+    [
+     "שעה שתיים",
+     "That's two o'clock."
+    ]
+   ],
+   "exp": "Two hours = שעתיים."
+  }
+ ],
+ "יָשֵׁן": [
+  {
+   "q": "Which word means \"is sleeping\" in \"הילד ___ בחדר שלו\"?",
+   "right": "יָשֵׁן",
+   "wrong": [
+    [
+     "יָשָׁן",
+     "With these vowels it means old."
+    ],
+    [
+     "יְשֵׁנָה",
+     "Sleeping, but feminine; הילד is a boy."
+    ],
+    [
+     "יְשָׁנָה",
+     "Old, feminine."
+    ]
+   ],
+   "exp": "Sleeps (m) = יָשֵׁן (yashen); old (m) = יָשָׁן (yashan)."
+  }
+ ],
+ "בדרך כלל": [
+  {
+   "q": "What does \"בדרך כלל\" mean here? \"בדרך כלל אני קם בשבע.\"",
+   "right": "usually",
+   "wrong": [
+    [
+     "opening",
+     "That's פתיחה."
+    ],
+    [
+     "so, thus",
+     "That's כה."
+    ],
+    [
+     "a little",
+     "That's קצת."
+    ]
+   ],
+   "exp": "בדרך כלל = usually."
+  }
+ ],
+ "בקשר ל־": [
+  {
+   "q": "What does \"בקשר ל־\" mean here? \"יש לי שאלה בקשר למבחן.\"",
+   "right": "regarding, about",
+   "wrong": [
+    [
+     "information desk",
+     "That's מודיעין."
+    ],
+    [
+     "to prepare, make",
+     "That's להכין."
+    ],
+    [
+     "show, performance",
+     "That's הופעה."
+    ]
+   ],
+   "exp": "בקשר ל־ = regarding, about."
+  }
+ ],
+ "השבוע": [
+  {
+   "q": "What does \"השבוע\" mean here? \"השבוע יש לי מבחן.\"",
+   "right": "this week",
+   "wrong": [
+    [
+     "way, road",
+     "That's דרך."
+    ],
+    [
+     "afternoon",
+     "That's אחר הצהריים."
+    ],
+    [
+     "to go out",
+     "That's לצאת."
+    ]
+   ],
+   "exp": "השבוע = this week."
+  }
+ ],
+ "כה": [
+  {
+   "q": "What does \"כה\" mean here? \"למה אתה כה עייף?\"",
+   "right": "so, thus",
+   "wrong": [
+    [
+     "a little",
+     "That's קצת."
+    ],
+    [
+     "to build",
+     "That's לבנות."
+    ],
+    [
+     "to sleep",
+     "That's לִישׁוֹן."
+    ]
+   ],
+   "exp": "כה = so, thus."
+  }
+ ],
+ "מאין?": [
+  {
+   "q": "What does \"מאין?\" mean here? \"מאין אתה?\"",
+   "right": "from where?",
+   "wrong": [
+    [
+     "to be sorry",
+     "That's להצטער."
+    ],
+    [
+     "noon, midday",
+     "That's צהריים."
+    ],
+    [
+     "to explain",
+     "That's להסביר."
+    ]
+   ],
+   "exp": "מאין? = from where?."
+  }
+ ],
+ "מהר": [
+  {
+   "q": "What does \"מהר\" mean here? \"הוא רץ מהר.\"",
+   "right": "quickly, fast",
+   "wrong": [
+    [
+     "country, land",
+     "That's ארץ."
+    ],
+    [
+     "Saturday night",
+     "That's מוצאי שבת."
+    ],
+    [
+     "noon, midday",
+     "That's צהריים."
+    ]
+   ],
+   "exp": "מהר = quickly, fast."
+  }
+ ],
+ "קצת": [
+  {
+   "q": "What does \"קצת\" mean here? \"אני קצת עייפה.\"",
+   "right": "a little",
+   "wrong": [
+    [
+     "so, thus",
+     "That's כה."
+    ],
+    [
+     "to build",
+     "That's לבנות."
+    ],
+    [
+     "to sleep",
+     "That's לִישׁוֹן."
+    ]
+   ],
+   "exp": "קצת = a little."
+  }
+ ]
+}

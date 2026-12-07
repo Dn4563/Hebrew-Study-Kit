@@ -1,0 +1,2287 @@
+{
+ "ארון": [
+  {
+   "q": "How do you say \"four closets\"?",
+   "right": "ארבעה ארונות",
+   "wrong": [
+    [
+     "ארבע ארונות",
+     "ארבע is the feminine form; ארון is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "ארבעה ארון",
+     "After a number from 2 up, the noun is plural: ארונות."
+    ],
+    [
+     "ארונות ארבעה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun ארון takes the masculine number: ארבעה ארונות."
+  }
+ ],
+ "חלון": [
+  {
+   "q": "How do you say \"three windows\"?",
+   "right": "שלושה חלונות",
+   "wrong": [
+    [
+     "שלוש חלונות",
+     "שלוש is the feminine form; חלון is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "שלושה חלון",
+     "After a number from 2 up, the noun is plural: חלונות."
+    ],
+    [
+     "חלונות שלושה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun חלון takes the masculine number: שלושה חלונות."
+  }
+ ],
+ "כיסא": [
+  {
+   "q": "How do you say \"six chairs\"?",
+   "right": "שישה כיסאות",
+   "wrong": [
+    [
+     "שש כיסאות",
+     "שש is the feminine form; כיסא is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "שישה כיסא",
+     "After a number from 2 up, the noun is plural: כיסאות."
+    ],
+    [
+     "כיסאות שישה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun כיסא takes the masculine number: שישה כיסאות."
+  }
+ ],
+ "קיר": [
+  {
+   "q": "How do you say \"four walls\"?",
+   "right": "ארבעה קירות",
+   "wrong": [
+    [
+     "ארבע קירות",
+     "ארבע is the feminine form; קיר is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "ארבעה קיר",
+     "After a number from 2 up, the noun is plural: קירות."
+    ],
+    [
+     "קירות ארבעה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun קיר takes the masculine number: ארבעה קירות."
+  }
+ ],
+ "מדף": [
+  {
+   "q": "How do you say \"two shelves\"?",
+   "right": "שני מדפים",
+   "wrong": [
+    [
+     "שתי מדפים",
+     "שתי is the feminine form; מדף is masculine."
+    ],
+    [
+     "שני מדף",
+     "After a number from 2 up, the noun is plural: מדפים."
+    ],
+    [
+     "מדפים שני",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun מדף takes the masculine number: שני מדפים."
+  }
+ ],
+ "מטבח": [
+  {
+   "q": "How do you say \"one kitchen\"?",
+   "right": "מטבח אחד",
+   "wrong": [
+    [
+     "מטבח אחת",
+     "אחת is the feminine form; מטבח is masculine."
+    ],
+    [
+     "אחד מטבח",
+     "One is the only number that comes after the noun."
+    ],
+    [
+     "מטבחים אחד",
+     "With one, the noun stays singular: מטבח."
+    ]
+   ],
+   "exp": "The masculine noun מטבח takes the number after it: מטבח אחד."
+  }
+ ],
+ "שטיח": [
+  {
+   "q": "How do you say \"five rugs\"?",
+   "right": "חמישה שטיחים",
+   "wrong": [
+    [
+     "חמש שטיחים",
+     "חמש is the feminine form; שטיח is masculine."
+    ],
+    [
+     "חמישה שטיח",
+     "After a number from 2 up, the noun is plural: שטיחים."
+    ],
+    [
+     "שטיחים חמישה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun שטיח takes the masculine number: חמישה שטיחים."
+  }
+ ],
+ "אור": [
+  {
+   "q": "How do you say \"eight lights\"?",
+   "right": "שְׁמוֹנָה אורות",
+   "wrong": [
+    [
+     "שְׁמוֹנֶה אורות",
+     "Same letters, different vowels: שְׁמוֹנָה (shmona) goes with masculine nouns, שְׁמוֹנֶה (shmone) with feminine. אור is masculine."
+    ],
+    [
+     "שְׁמוֹנָה אור",
+     "After a number from 2 up, the noun is plural: אורות."
+    ],
+    [
+     "אורות שְׁמוֹנָה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun אור takes the masculine number: שְׁמוֹנָה אורות."
+  }
+ ],
+ "דירה": [
+  {
+   "q": "How do you say \"two apartments\"?",
+   "right": "שתי דירות",
+   "wrong": [
+    [
+     "שני דירות",
+     "שני is the masculine form; דירה is feminine."
+    ],
+    [
+     "שתי דירה",
+     "After a number from 2 up, the noun is plural: דירות."
+    ],
+    [
+     "שתיים דירות",
+     "שתיים is two on its own (counting, the hour). Before a noun use שתי."
+    ]
+   ],
+   "exp": "The feminine noun דירה takes the feminine number: שתי דירות."
+  }
+ ],
+ "מיטה": [
+  {
+   "q": "How do you say \"three beds\"?",
+   "right": "שלוש מיטות",
+   "wrong": [
+    [
+     "שלושה מיטות",
+     "שלושה is the masculine form; מיטה is feminine."
+    ],
+    [
+     "שלוש מיטה",
+     "After a number from 2 up, the noun is plural: מיטות."
+    ],
+    [
+     "מיטות שלוש",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun מיטה takes the feminine number: שלוש מיטות."
+  }
+ ],
+ "ספה": [
+  {
+   "q": "How do you say \"eight sofas\"?",
+   "right": "שְׁמוֹנֶה ספות",
+   "wrong": [
+    [
+     "שְׁמוֹנָה ספות",
+     "Same letters, different vowels: שְׁמוֹנָה (shmona) goes with masculine nouns, שְׁמוֹנֶה (shmone) with feminine. ספה is feminine."
+    ],
+    [
+     "שְׁמוֹנֶה ספה",
+     "After a number from 2 up, the noun is plural: ספות."
+    ],
+    [
+     "ספות שְׁמוֹנֶה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun ספה takes the feminine number: שְׁמוֹנֶה ספות."
+  }
+ ],
+ "מקלחת": [
+  {
+   "q": "How do you say \"one shower\"?",
+   "right": "מקלחת אחת",
+   "wrong": [
+    [
+     "מקלחת אחד",
+     "אחד is the masculine form; מקלחת is feminine."
+    ],
+    [
+     "אחת מקלחת",
+     "One is the only number that comes after the noun."
+    ],
+    [
+     "מקלחות אחת",
+     "With one, the noun stays singular: מקלחת."
+    ]
+   ],
+   "exp": "The feminine noun מקלחת takes the number after it: מקלחת אחת."
+  }
+ ],
+ "אמבטיה": [
+  {
+   "q": "How do you say \"five bathtubs\"?",
+   "right": "חמש אמבטיות",
+   "wrong": [
+    [
+     "חמישה אמבטיות",
+     "חמישה is the masculine form; אמבטיה is feminine."
+    ],
+    [
+     "חמש אמבטיה",
+     "After a number from 2 up, the noun is plural: אמבטיות."
+    ],
+    [
+     "אמבטיות חמש",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun אמבטיה takes the feminine number: חמש אמבטיות."
+  }
+ ],
+ "סלון": [
+  {
+   "q": "What does \"סלון\" mean here? \"בסלון שלנו יש שלוש ספות.\"",
+   "right": "living room",
+   "wrong": [
+    [
+     "dining room",
+     "That's חדר אוכל."
+    ],
+    [
+     "apartment",
+     "That's דירה."
+    ],
+    [
+     "daughter",
+     "That's בת."
+    ]
+   ],
+   "exp": "סלון = living room."
+  }
+ ],
+ "חדר אוכל": [
+  {
+   "q": "What does \"חדר אוכל\" mean here? \"בחדר האוכל יש שולחן ושישה כיסאות.\"",
+   "right": "dining room",
+   "wrong": [
+    [
+     "living room",
+     "That's סלון."
+    ],
+    [
+     "apartment",
+     "That's דירה."
+    ],
+    [
+     "daughter",
+     "That's בת."
+    ]
+   ],
+   "exp": "חדר אוכל = dining room."
+  }
+ ],
+ "שירותים": [
+  {
+   "q": "What does \"שירותים\" mean here? \"סליחה, איפה השירותים?\"",
+   "right": "bathroom (toilet)",
+   "wrong": [
+    [
+     "grade (on a test)",
+     "That's ציון."
+    ],
+    [
+     "drawing, painting",
+     "That's ציור."
+    ],
+    [
+     "ad (advertisement)",
+     "That's פרסומת."
+    ]
+   ],
+   "exp": "שירותים = bathroom (toilet)."
+  }
+ ],
+ "אח": [
+  {
+   "q": "How do you say \"two brothers\"?",
+   "right": "שני אחים",
+   "wrong": [
+    [
+     "שתי אחים",
+     "שתי is the feminine form; אח is masculine."
+    ],
+    [
+     "שני אח",
+     "After a number from 2 up, the noun is plural: אחים."
+    ],
+    [
+     "אחים שני",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun אח takes the masculine number: שני אחים."
+  }
+ ],
+ "אחות": [
+  {
+   "q": "How do you say \"two sisters\"?",
+   "right": "שתי אחיות",
+   "wrong": [
+    [
+     "שני אחיות",
+     "שני is the masculine form; אחות is feminine."
+    ],
+    [
+     "שתי אחות",
+     "After a number from 2 up, the noun is plural: אחיות."
+    ],
+    [
+     "שתיים אחיות",
+     "שתיים is two on its own (counting, the hour). Before a noun use שתי."
+    ]
+   ],
+   "exp": "The feminine noun אחות takes the feminine number: שתי אחיות."
+  }
+ ],
+ "בן": [
+  {
+   "q": "How do you say \"three sons\"?",
+   "right": "שלושה בנים",
+   "wrong": [
+    [
+     "שלוש בנים",
+     "שלוש is the feminine form; בן is masculine."
+    ],
+    [
+     "שלושה בן",
+     "After a number from 2 up, the noun is plural: בנים."
+    ],
+    [
+     "בנים שלושה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun בן takes the masculine number: שלושה בנים."
+  }
+ ],
+ "בת": [
+  {
+   "q": "How do you say \"four daughters\"?",
+   "right": "ארבע בנות",
+   "wrong": [
+    [
+     "ארבעה בנות",
+     "ארבעה is the masculine form; בת is feminine."
+    ],
+    [
+     "ארבע בת",
+     "After a number from 2 up, the noun is plural: בנות."
+    ],
+    [
+     "בנות ארבע",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun בת takes the feminine number: ארבע בנות."
+  }
+ ],
+ "הורה": [
+  {
+   "q": "How do you say \"two parents\"?",
+   "right": "שני הורים",
+   "wrong": [
+    [
+     "שתי הורים",
+     "שתי is the feminine form; הורה is masculine."
+    ],
+    [
+     "שני הורה",
+     "After a number from 2 up, the noun is plural: הורים."
+    ],
+    [
+     "הורים שני",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun הורה takes the masculine number: שני הורים."
+  }
+ ],
+ "חודש": [
+  {
+   "q": "How do you say \"nine months\"?",
+   "right": "תשעה חודשים",
+   "wrong": [
+    [
+     "תשע חודשים",
+     "תשע is the feminine form; חודש is masculine."
+    ],
+    [
+     "תשעה חודש",
+     "After a number from 2 up, the noun is plural: חודשים."
+    ],
+    [
+     "חודשים תשעה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun חודש takes the masculine number: תשעה חודשים."
+  }
+ ],
+ "דבר": [
+  {
+   "q": "How do you say \"seven things\"?",
+   "right": "שבעה דברים",
+   "wrong": [
+    [
+     "שבע דברים",
+     "שבע is the feminine form; דבר is masculine."
+    ],
+    [
+     "שבעה דבר",
+     "After a number from 2 up, the noun is plural: דברים."
+    ],
+    [
+     "דברים שבעה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun דבר takes the masculine number: שבעה דברים."
+  }
+ ],
+ "צבע": [
+  {
+   "q": "How do you say \"ten colors\"?",
+   "right": "עשרה צבעים",
+   "wrong": [
+    [
+     "עשר צבעים",
+     "עשר is the feminine form; צבע is masculine."
+    ],
+    [
+     "עשרה צבע",
+     "After a number from 2 up, the noun is plural: צבעים."
+    ],
+    [
+     "צבעים עשרה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun צבע takes the masculine number: עשרה צבעים."
+  }
+ ],
+ "ציון": [
+  {
+   "q": "How do you say \"six grades\"?",
+   "right": "שישה ציונים",
+   "wrong": [
+    [
+     "שש ציונים",
+     "שש is the feminine form; ציון is masculine."
+    ],
+    [
+     "שישה ציון",
+     "After a number from 2 up, the noun is plural: ציונים."
+    ],
+    [
+     "ציונים שישה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun ציון takes the masculine number: שישה ציונים."
+  }
+ ],
+ "ציור": [
+  {
+   "q": "How do you say \"seven drawings\"?",
+   "right": "שבעה ציורים",
+   "wrong": [
+    [
+     "שבע ציורים",
+     "שבע is the feminine form; ציור is masculine."
+    ],
+    [
+     "שבעה ציור",
+     "After a number from 2 up, the noun is plural: ציורים."
+    ],
+    [
+     "ציורים שבעה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun ציור takes the masculine number: שבעה ציורים."
+  }
+ ],
+ "פרסומת": [
+  {
+   "q": "How do you say \"nine ads\"?",
+   "right": "תשע פרסומות",
+   "wrong": [
+    [
+     "תשעה פרסומות",
+     "תשעה is the masculine form; פרסומת is feminine."
+    ],
+    [
+     "תשע פרסומת",
+     "After a number from 2 up, the noun is plural: פרסומות."
+    ],
+    [
+     "פרסומות תשע",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun פרסומת takes the feminine number: תשע פרסומות."
+  }
+ ],
+ "עץ": [
+  {
+   "q": "How do you say \"eight trees\"?",
+   "right": "שְׁמוֹנָה עצים",
+   "wrong": [
+    [
+     "שְׁמוֹנֶה עצים",
+     "Same letters, different vowels: שְׁמוֹנָה (shmona) goes with masculine nouns, שְׁמוֹנֶה (shmone) with feminine. עץ is masculine."
+    ],
+    [
+     "שְׁמוֹנָה עץ",
+     "After a number from 2 up, the noun is plural: עצים."
+    ],
+    [
+     "עצים שְׁמוֹנָה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun עץ takes the masculine number: שְׁמוֹנָה עצים."
+  }
+ ],
+ "פרח": [
+  {
+   "q": "How do you say \"ten flowers\"?",
+   "right": "עשרה פרחים",
+   "wrong": [
+    [
+     "עשר פרחים",
+     "עשר is the feminine form; פרח is masculine."
+    ],
+    [
+     "עשרה פרח",
+     "After a number from 2 up, the noun is plural: פרחים."
+    ],
+    [
+     "פרחים עשרה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun פרח takes the masculine number: עשרה פרחים."
+  }
+ ],
+ "אמת": [
+  {
+   "q": "What does \"אמת\" mean here? \"זאת האמת!\"",
+   "right": "truth",
+   "wrong": [
+    [
+     "chair",
+     "That's כיסא."
+    ],
+    [
+     "shelf",
+     "That's מדף."
+    ],
+    [
+     "light",
+     "That's אור."
+    ]
+   ],
+   "exp": "אמת = truth."
+  }
+ ],
+ "בלגן": [
+  {
+   "q": "What does \"בלגן\" mean here? \"אני שונא בלגן בחדר שלי.\"",
+   "right": "mess",
+   "wrong": [
+    [
+     "wall",
+     "That's קיר."
+    ],
+    [
+     "sofa",
+     "That's ספה."
+    ],
+    [
+     "tree",
+     "That's עץ."
+    ]
+   ],
+   "exp": "בלגן = mess."
+  }
+ ],
+ "כסף": [
+  {
+   "q": "What does \"כסף\" mean here? \"היא צריכה לשלם כסף.\"",
+   "right": "money",
+   "wrong": [
+    [
+     "chair",
+     "That's כיסא."
+    ],
+    [
+     "shelf",
+     "That's מדף."
+    ],
+    [
+     "light",
+     "That's אור."
+    ]
+   ],
+   "exp": "כסף = money."
+  }
+ ],
+ "סדר": [
+  {
+   "q": "What does \"סדר\" mean here? \"אנחנו שומרים על הסדר.\"",
+   "right": "order (tidiness)",
+   "wrong": [
+    [
+     "bathroom (toilet)",
+     "That's שירותים."
+    ],
+    [
+     "grade (on a test)",
+     "That's ציון."
+    ],
+    [
+     "drawing, painting",
+     "That's ציור."
+    ]
+   ],
+   "exp": "סדר = order (tidiness)."
+  }
+ ],
+ "זמן": [
+  {
+   "q": "What does \"זמן\" mean here? \"אין לי זמן היום.\"",
+   "right": "time",
+   "wrong": [
+    [
+     "wall",
+     "That's קיר."
+    ],
+    [
+     "sofa",
+     "That's ספה."
+    ],
+    [
+     "tree",
+     "That's עץ."
+    ]
+   ],
+   "exp": "זמן = time."
+  }
+ ],
+ "אדום": [
+  {
+   "q": "Fill in the right form: \"הספה ___\" (אדום, red)",
+   "right": "אדומה",
+   "wrong": [
+    [
+     "אדומים",
+     "אדומים is masculine plural; הספה is feminine singular."
+    ],
+    [
+     "אדומות",
+     "אדומות is feminine plural; הספה is feminine singular."
+    ],
+    [
+     "אדום",
+     "אדום is masculine singular; הספה is feminine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the sofa is feminine singular, so הספה אדומה."
+  }
+ ],
+ "ורוד": [
+  {
+   "q": "Fill in the right form: \"המדפים ___\" (ורוד, pink)",
+   "right": "ורודים",
+   "wrong": [
+    [
+     "ורודות",
+     "ורודות is feminine plural; המדפים is masculine plural."
+    ],
+    [
+     "ורודה",
+     "ורודה is feminine singular; המדפים is masculine plural."
+    ],
+    [
+     "ורוד",
+     "ורוד is masculine singular; המדפים is masculine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the shelves is masculine plural, so המדפים ורודים."
+  }
+ ],
+ "ירוק": [
+  {
+   "q": "Fill in the right form: \"הקירות ___\" (ירוק, green)",
+   "right": "ירוקים",
+   "wrong": [
+    [
+     "ירוקות",
+     "ירוקות is feminine plural; הקירות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "ירוקה",
+     "ירוקה is feminine singular; הקירות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "ירוק",
+     "ירוק is masculine singular; הקירות is masculine plural (it ends in ות, but it's masculine)."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the walls is masculine plural, so הקירות ירוקים."
+  }
+ ],
+ "כחול": [
+  {
+   "q": "Fill in the right form: \"המיטות ___\" (כחול, blue)",
+   "right": "כחולות",
+   "wrong": [
+    [
+     "כחולים",
+     "כחולים is masculine plural; המיטות is feminine plural."
+    ],
+    [
+     "כחולה",
+     "כחולה is feminine singular; המיטות is feminine plural."
+    ],
+    [
+     "כחול",
+     "כחול is masculine singular; המיטות is feminine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the beds is feminine plural, so המיטות כחולות."
+  }
+ ],
+ "לבן": [
+  {
+   "q": "Fill in the right form: \"הארונות ___\" (לבן, white)",
+   "right": "לבנים",
+   "wrong": [
+    [
+     "לבנות",
+     "לבנות is feminine plural; הארונות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "לבנה",
+     "לבנה is feminine singular; הארונות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "לבן",
+     "לבן is masculine singular; הארונות is masculine plural (it ends in ות, but it's masculine)."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the closets is masculine plural, so הארונות לבנים."
+  }
+ ],
+ "סגול": [
+  {
+   "q": "Fill in the right form: \"השטיח ___\" (סגול, purple)",
+   "right": "סגול",
+   "wrong": [
+    [
+     "סגולים",
+     "סגולים is masculine plural; השטיח is masculine singular."
+    ],
+    [
+     "סגולות",
+     "סגולות is feminine plural; השטיח is masculine singular."
+    ],
+    [
+     "סגולה",
+     "סגולה is feminine singular; השטיח is masculine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the rug is masculine singular, so השטיח סגול."
+  }
+ ],
+ "צהוב": [
+  {
+   "q": "Fill in the right form: \"הפרחים ___\" (צהוב, yellow)",
+   "right": "צהובים",
+   "wrong": [
+    [
+     "צהובות",
+     "צהובות is feminine plural; הפרחים is masculine plural."
+    ],
+    [
+     "צהובה",
+     "צהובה is feminine singular; הפרחים is masculine plural."
+    ],
+    [
+     "צהוב",
+     "צהוב is masculine singular; הפרחים is masculine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the flowers is masculine plural, so הפרחים צהובים."
+  }
+ ],
+ "שחור": [
+  {
+   "q": "Fill in the right form: \"החלונות ___\" (שחור, black)",
+   "right": "שחורים",
+   "wrong": [
+    [
+     "שחורות",
+     "שחורות is feminine plural; החלונות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "שחורה",
+     "שחורה is feminine singular; החלונות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "שחור",
+     "שחור is masculine singular; החלונות is masculine plural (it ends in ות, but it's masculine)."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the windows is masculine plural, so החלונות שחורים."
+  }
+ ],
+ "חום": [
+  {
+   "q": "Fill in the right form: \"האמבטיה ___\" (חום, brown)",
+   "right": "חומה",
+   "wrong": [
+    [
+     "חומים",
+     "חומים is masculine plural; האמבטיה is feminine singular."
+    ],
+    [
+     "חומות",
+     "חומות is feminine plural; האמבטיה is feminine singular."
+    ],
+    [
+     "חום",
+     "חום is masculine singular; האמבטיה is feminine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the bathtub is feminine singular, so האמבטיה חומה."
+  }
+ ],
+ "כתום": [
+  {
+   "q": "Fill in the right form: \"הספות ___\" (כתום, orange)",
+   "right": "כתומות",
+   "wrong": [
+    [
+     "כתומים",
+     "כתומים is masculine plural; הספות is feminine plural."
+    ],
+    [
+     "כתומה",
+     "כתומה is feminine singular; הספות is feminine plural."
+    ],
+    [
+     "כתום",
+     "כתום is masculine singular; הספות is feminine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the sofas is feminine plural, so הספות כתומות."
+  }
+ ],
+ "חשוב": [
+  {
+   "q": "Fill in the right form: \"הציונים ___\" (חשוב, important)",
+   "right": "חשובים",
+   "wrong": [
+    [
+     "חשובות",
+     "חשובות is feminine plural; הציונים is masculine plural."
+    ],
+    [
+     "חשובה",
+     "חשובה is feminine singular; הציונים is masculine plural."
+    ],
+    [
+     "חשוב",
+     "חשוב is masculine singular; הציונים is masculine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the grades is masculine plural, so הציונים חשובים."
+  }
+ ],
+ "הפוך": [
+  {
+   "q": "Fill in the right form: \"המיטה ___\" (הפוך, upside down)",
+   "right": "הפוכה",
+   "wrong": [
+    [
+     "הפוכים",
+     "הפוכים is masculine plural; המיטה is feminine singular."
+    ],
+    [
+     "הפוכות",
+     "הפוכות is feminine plural; המיטה is feminine singular."
+    ],
+    [
+     "הפוך",
+     "הפוך is masculine singular; המיטה is feminine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the bed is feminine singular, so המיטה הפוכה."
+  }
+ ],
+ "יָשָׁן": [
+  {
+   "q": "Fill in the right form: \"האמבטיה ___\" (יָשָׁן, old (not new))",
+   "right": "יְשָׁנָה",
+   "wrong": [
+    [
+     "יְשָׁנִים",
+     "יְשָׁנִים is masculine plural; האמבטיה is feminine singular."
+    ],
+    [
+     "יְשָׁנוֹת",
+     "יְשָׁנוֹת is feminine plural; האמבטיה is feminine singular."
+    ],
+    [
+     "יָשָׁן",
+     "יָשָׁן is masculine singular; האמבטיה is feminine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the bathtub is feminine singular, so האמבטיה יְשָׁנָה."
+  }
+ ],
+ "מודרני": [
+  {
+   "q": "Fill in the right form: \"הדירה ___\" (מודרני, modern)",
+   "right": "מודרנית",
+   "wrong": [
+    [
+     "מודרניים",
+     "מודרניים is masculine plural; הדירה is feminine singular."
+    ],
+    [
+     "מודרניות",
+     "מודרניות is feminine plural; הדירה is feminine singular."
+    ],
+    [
+     "מודרני",
+     "מודרני is masculine singular; הדירה is feminine singular."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the apartment is feminine singular, so הדירה מודרנית."
+  }
+ ],
+ "משוגע": [
+  {
+   "q": "Fill in the right form: \"הצבעים ___\" (משוגע, crazy)",
+   "right": "משוגעים",
+   "wrong": [
+    [
+     "משוגעות",
+     "משוגעות is feminine plural; הצבעים is masculine plural."
+    ],
+    [
+     "משוגעת",
+     "משוגעת is feminine singular; הצבעים is masculine plural."
+    ],
+    [
+     "משוגע",
+     "משוגע is masculine singular; הצבעים is masculine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the colors is masculine plural, so הצבעים משוגעים."
+  }
+ ],
+ "נוח": [
+  {
+   "q": "Fill in the right form: \"הכיסאות ___\" (נוח, comfortable)",
+   "right": "נוחים",
+   "wrong": [
+    [
+     "נוחות",
+     "נוחות is feminine plural; הכיסאות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "נוחה",
+     "נוחה is feminine singular; הכיסאות is masculine plural (it ends in ות, but it's masculine)."
+    ],
+    [
+     "נוח",
+     "נוח is masculine singular; הכיסאות is masculine plural (it ends in ות, but it's masculine)."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the chairs is masculine plural, so הכיסאות נוחים."
+  }
+ ],
+ "נחמד": [
+  {
+   "q": "Fill in the right form: \"ההורים ___\" (נחמד, nice)",
+   "right": "נחמדים",
+   "wrong": [
+    [
+     "נחמדות",
+     "נחמדות is feminine plural; ההורים is masculine plural."
+    ],
+    [
+     "נחמדה",
+     "נחמדה is feminine singular; ההורים is masculine plural."
+    ],
+    [
+     "נחמד",
+     "נחמד is masculine singular; ההורים is masculine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the parents is masculine plural, so ההורים נחמדים."
+  }
+ ],
+ "קשה": [
+  {
+   "q": "Fill in the right form: \"החודשים ___\" (קשה, difficult, hard)",
+   "right": "קשים",
+   "wrong": [
+    [
+     "קשות",
+     "קשות is feminine plural; החודשים is masculine plural."
+    ],
+    [
+     "קשה",
+     "קשה is masculine singular; החודשים is masculine plural."
+    ]
+   ],
+   "exp": "The describing word matches the noun: the months is masculine plural, so החודשים קשים."
+  }
+ ],
+ "לשלם": [
+  {
+   "q": "Fill in the verb (לשלם): \"דנה ___ עבור הספרים.\"",
+   "right": "משלמת",
+   "wrong": [
+    [
+     "משלמים",
+     "משלמים is masculine plural; דנה is one girl."
+    ],
+    [
+     "משלמות",
+     "משלמות is feminine plural; דנה is one girl."
+    ],
+    [
+     "לשלם",
+     "That's the infinitive (to pay). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: משלמת."
+  }
+ ],
+ "לעבור": [
+  {
+   "q": "Fill in the verb (לעבור): \"אנחנו רוצים ___ לדירה חדשה.\"",
+   "right": "לעבור",
+   "wrong": [
+    [
+     "עוברים",
+     "עוברים is the present tense. After רוצים the next verb is the infinitive."
+    ],
+    [
+     "עוברות",
+     "עוברות is the present tense. After רוצים the next verb is the infinitive."
+    ],
+    [
+     "עוברת",
+     "עוברת is the present tense. After רוצים the next verb is the infinitive."
+    ]
+   ],
+   "exp": "After רוצים comes the infinitive: לעבור."
+  }
+ ],
+ "לספר": [
+  {
+   "q": "Fill in the verb (לספר): \"הוא ___ לחברים שלו על המשפחה.\"",
+   "right": "מספר",
+   "wrong": [
+    [
+     "מספרים",
+     "מספרים is masculine plural; הוא is one boy."
+    ],
+    [
+     "מספרות",
+     "מספרות is feminine plural; הוא is one boy."
+    ],
+    [
+     "מספרת",
+     "מספרת is feminine singular; הוא is one boy."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מספר."
+  }
+ ],
+ "לצייר": [
+  {
+   "q": "Fill in the verb (לצייר): \"את אוהבת ___ פרחים?\"",
+   "right": "לצייר",
+   "wrong": [
+    [
+     "מציירים",
+     "מציירים is the present tense. After אוהבת the next verb is the infinitive."
+    ],
+    [
+     "מציירות",
+     "מציירות is the present tense. After אוהבת the next verb is the infinitive."
+    ],
+    [
+     "מציירת",
+     "מציירת is the present tense. After אוהבת the next verb is the infinitive."
+    ]
+   ],
+   "exp": "After אוהבת comes the infinitive: לצייר."
+  }
+ ],
+ "לשנוא": [
+  {
+   "q": "Fill in the verb (לשנוא): \"יוסי ___ בלגן בחדר שלו.\"",
+   "right": "שונא",
+   "wrong": [
+    [
+     "שונאים",
+     "שונאים is masculine plural; יוסי is one boy."
+    ],
+    [
+     "שונאות",
+     "שונאות is feminine plural; יוסי is one boy."
+    ],
+    [
+     "לשנוא",
+     "That's the infinitive (to hate). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: שונא."
+  }
+ ],
+ "למצוא": [
+  {
+   "q": "Fill in the verb (למצוא): \"היא רוצה ___ דירה מודרנית.\"",
+   "right": "למצוא",
+   "wrong": [
+    [
+     "מוצאים",
+     "מוצאים is the present tense. After רוצה the next verb is the infinitive."
+    ],
+    [
+     "מוצאות",
+     "מוצאות is the present tense. After רוצה the next verb is the infinitive."
+    ],
+    [
+     "מוצאת",
+     "מוצאת is the present tense. After רוצה the next verb is the infinitive."
+    ]
+   ],
+   "exp": "After רוצה comes the infinitive: למצוא."
+  }
+ ],
+ "לזרוק": [
+  {
+   "q": "Fill in the verb (לזרוק): \"הם ___ דברים ישנים.\"",
+   "right": "זורקים",
+   "wrong": [
+    [
+     "זורקות",
+     "זורקות is feminine plural; הם is masculine plural."
+    ],
+    [
+     "לזרוק",
+     "That's the infinitive (to throw). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ],
+    [
+     "זורקת",
+     "זורקת is feminine singular; הם is masculine plural."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: זורקים."
+  }
+ ],
+ "לשמור": [
+  {
+   "q": "Fill in the verb (לשמור): \"את ___ על הסדר בחדר?\"",
+   "right": "שומרת",
+   "wrong": [
+    [
+     "שומרים",
+     "שומרים is masculine plural; את is you (one girl)."
+    ],
+    [
+     "שומרות",
+     "שומרות is feminine plural; את is you (one girl)."
+    ],
+    [
+     "לשמור",
+     "That's the infinitive (to keep). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: שומרת."
+  }
+ ],
+ "להזמין": [
+  {
+   "q": "Fill in the verb (להזמין): \"אמא ___ ספה חדשה.\"",
+   "right": "מזמינה",
+   "wrong": [
+    [
+     "מזמינים",
+     "מזמינים is masculine plural; אמא is one woman."
+    ],
+    [
+     "מזמינות",
+     "מזמינות is feminine plural; אמא is one woman."
+    ],
+    [
+     "להזמין",
+     "That's the infinitive (to invite). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מזמינה."
+  }
+ ],
+ "לסדר": [
+  {
+   "q": "Fill in the verb (לסדר): \"הוא צריך ___ את הארון.\"",
+   "right": "לסדר",
+   "wrong": [
+    [
+     "מסדרים",
+     "מסדרים is the present tense. After צריך the next verb is the infinitive."
+    ],
+    [
+     "מסדרות",
+     "מסדרות is the present tense. After צריך the next verb is the infinitive."
+    ],
+    [
+     "מסדרת",
+     "מסדרת is the present tense. After צריך the next verb is the infinitive."
+    ]
+   ],
+   "exp": "After צריך comes the infinitive: לסדר."
+  }
+ ],
+ "לבקש": [
+  {
+   "q": "Fill in the verb (לבקש): \"הבנות ___ כסף מאבא.\"",
+   "right": "מבקשות",
+   "wrong": [
+    [
+     "מבקשים",
+     "מבקשים is masculine plural; הבנות is feminine plural."
+    ],
+    [
+     "מבקשת",
+     "מבקשת is feminine singular; הבנות is feminine plural."
+    ],
+    [
+     "לבקש",
+     "That's the infinitive (to ask for). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מבקשות."
+  }
+ ],
+ "למכור": [
+  {
+   "q": "Fill in the verb (למכור): \"אבא ___ את הספה.\"",
+   "right": "מוכר",
+   "wrong": [
+    [
+     "מוכרים",
+     "מוכרים is masculine plural; אבא is one man."
+    ],
+    [
+     "מוכרות",
+     "מוכרות is feminine plural; אבא is one man."
+    ],
+    [
+     "למכור",
+     "That's the infinitive (to sell). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מוכר."
+  }
+ ],
+ "לצבוע": [
+  {
+   "q": "Fill in the verb (לצבוע): \"אנחנו ___ את החדר מחדש.\"",
+   "right": "צובעים",
+   "wrong": [
+    [
+     "צובעות",
+     "צובעות is feminine plural; אנחנו here is a mixed group (masculine plural)."
+    ],
+    [
+     "לצבוע",
+     "That's the infinitive (to paint). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ],
+    [
+     "צובעת",
+     "צובעת is feminine singular; אנחנו here is a mixed group (masculine plural)."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: צובעים."
+  }
+ ],
+ "לשים": [
+  {
+   "q": "Fill in the verb (לשים): \"היא ___ את הספרים על המדף.\"",
+   "right": "שמה",
+   "wrong": [
+    [
+     "לשים",
+     "That's the infinitive (to put). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ],
+    [
+     "שמים",
+     "שמים is masculine plural; היא is one girl."
+    ],
+    [
+     "שמות",
+     "שמות is feminine plural; היא is one girl."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: שמה."
+  }
+ ],
+ "להסתכל": [
+  {
+   "q": "Fill in the verb (להסתכל): \"הם אוהבים ___ על הציורים.\"",
+   "right": "להסתכל",
+   "wrong": [
+    [
+     "מסתכלים",
+     "מסתכלים is the present tense. After אוהבים the next verb is the infinitive."
+    ],
+    [
+     "מסתכלות",
+     "מסתכלות is the present tense. After אוהבים the next verb is the infinitive."
+    ],
+    [
+     "מסתכלת",
+     "מסתכלת is the present tense. After אוהבים the next verb is the infinitive."
+    ]
+   ],
+   "exp": "After אוהבים comes the infinitive: להסתכל."
+  }
+ ],
+ "אחד": [
+  {
+   "q": "Fill in: \"במטבח יש ___.\" (one table)",
+   "right": "שולחן אחד",
+   "wrong": [
+    [
+     "שולחן אחת",
+     "אחת is the feminine form; שולחן is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "אחד שולחן",
+     "One is the only number that comes after the noun."
+    ],
+    [
+     "שולחנות אחד",
+     "With one, the noun stays singular: שולחן."
+    ]
+   ],
+   "exp": "The masculine noun שולחן takes the number after it: שולחן אחד."
+  }
+ ],
+ "אחת": [
+  {
+   "q": "Fill in: \"בדירה החדשה יש ___.\" (one balcony)",
+   "right": "מרפסת אחת",
+   "wrong": [
+    [
+     "מרפסת אחד",
+     "אחד is the masculine form; מרפסת is feminine."
+    ],
+    [
+     "אחת מרפסת",
+     "One is the only number that comes after the noun."
+    ],
+    [
+     "מרפסות אחת",
+     "With one, the noun stays singular: מרפסת."
+    ]
+   ],
+   "exp": "The feminine noun מרפסת takes the number after it: מרפסת אחת."
+  }
+ ],
+ "שני": [
+  {
+   "q": "Fill in: \"בסלון יש ___.\" (two rugs)",
+   "right": "שני שטיחים",
+   "wrong": [
+    [
+     "שתי שטיחים",
+     "שתי is the feminine form; שטיח is masculine."
+    ],
+    [
+     "שני שטיח",
+     "After a number from 2 up, the noun is plural: שטיחים."
+    ],
+    [
+     "שטיחים שני",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun שטיח takes the masculine number: שני שטיחים."
+  }
+ ],
+ "שתי": [
+  {
+   "q": "Fill in: \"בבית שלנו יש ___.\" (two showers)",
+   "right": "שתי מקלחות",
+   "wrong": [
+    [
+     "שני מקלחות",
+     "שני is the masculine form; מקלחת is feminine."
+    ],
+    [
+     "שתי מקלחת",
+     "After a number from 2 up, the noun is plural: מקלחות."
+    ],
+    [
+     "שתיים מקלחות",
+     "שתיים is two on its own (counting, the hour). Before a noun use שתי."
+    ]
+   ],
+   "exp": "The feminine noun מקלחת takes the feminine number: שתי מקלחות."
+  }
+ ],
+ "שלושה": [
+  {
+   "q": "Fill in: \"בחדר שלי יש ___.\" (three closets)",
+   "right": "שלושה ארונות",
+   "wrong": [
+    [
+     "שלוש ארונות",
+     "שלוש is the feminine form; ארון is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "שלושה ארון",
+     "After a number from 2 up, the noun is plural: ארונות."
+    ],
+    [
+     "ארונות שלושה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun ארון takes the masculine number: שלושה ארונות."
+  }
+ ],
+ "שלוש": [
+  {
+   "q": "Fill in: \"בסלון שלנו יש ___.\" (three sofas)",
+   "right": "שלוש ספות",
+   "wrong": [
+    [
+     "שלושה ספות",
+     "שלושה is the masculine form; ספה is feminine."
+    ],
+    [
+     "שלוש ספה",
+     "After a number from 2 up, the noun is plural: ספות."
+    ],
+    [
+     "ספות שלוש",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun ספה takes the feminine number: שלוש ספות."
+  }
+ ],
+ "ארבעה": [
+  {
+   "q": "Fill in: \"בדירה החדשה יש ___ גדולים.\" (four windows)",
+   "right": "ארבעה חלונות",
+   "wrong": [
+    [
+     "ארבע חלונות",
+     "ארבע is the feminine form; חלון is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "ארבעה חלון",
+     "After a number from 2 up, the noun is plural: חלונות."
+    ],
+    [
+     "חלונות ארבעה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun חלון takes the masculine number: ארבעה חלונות."
+  }
+ ],
+ "ארבע": [
+  {
+   "q": "Fill in: \"במשפחה שלי יש ___.\" (four daughters)",
+   "right": "ארבע בנות",
+   "wrong": [
+    [
+     "ארבעה בנות",
+     "ארבעה is the masculine form; בת is feminine."
+    ],
+    [
+     "ארבע בת",
+     "After a number from 2 up, the noun is plural: בנות."
+    ],
+    [
+     "בנות ארבע",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun בת takes the feminine number: ארבע בנות."
+  }
+ ],
+ "חמישה": [
+  {
+   "q": "Fill in: \"במטבח יש ___.\" (five chairs)",
+   "right": "חמישה כיסאות",
+   "wrong": [
+    [
+     "חמש כיסאות",
+     "חמש is the feminine form; כיסא is masculine (its plural ends in ות, but it stays masculine)."
+    ],
+    [
+     "חמישה כיסא",
+     "After a number from 2 up, the noun is plural: כיסאות."
+    ],
+    [
+     "כיסאות חמישה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun כיסא takes the masculine number: חמישה כיסאות."
+  }
+ ],
+ "חמש": [
+  {
+   "q": "Fill in: \"בעיתון יש ___.\" (five ads)",
+   "right": "חמש פרסומות",
+   "wrong": [
+    [
+     "חמישה פרסומות",
+     "חמישה is the masculine form; פרסומת is feminine."
+    ],
+    [
+     "חמש פרסומת",
+     "After a number from 2 up, the noun is plural: פרסומות."
+    ],
+    [
+     "פרסומות חמש",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun פרסומת takes the feminine number: חמש פרסומות."
+  }
+ ],
+ "שישה": [
+  {
+   "q": "Fill in: \"בבית שלנו יש ___.\" (six rooms)",
+   "right": "שישה חדרים",
+   "wrong": [
+    [
+     "שש חדרים",
+     "שש is the feminine form; חדר is masculine."
+    ],
+    [
+     "שישה חדר",
+     "After a number from 2 up, the noun is plural: חדרים."
+    ],
+    [
+     "חדרים שישה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun חדר takes the masculine number: שישה חדרים."
+  }
+ ],
+ "שש": [
+  {
+   "q": "Fill in: \"בבניין יש ___.\" (six apartments)",
+   "right": "שש דירות",
+   "wrong": [
+    [
+     "שישה דירות",
+     "שישה is the masculine form; דירה is feminine."
+    ],
+    [
+     "שש דירה",
+     "After a number from 2 up, the noun is plural: דירות."
+    ],
+    [
+     "דירות שש",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun דירה takes the feminine number: שש דירות."
+  }
+ ],
+ "שבעה": [
+  {
+   "q": "Fill in: \"על המדף יש ___.\" (seven drawings)",
+   "right": "שבעה ציורים",
+   "wrong": [
+    [
+     "שבע ציורים",
+     "שבע is the feminine form; ציור is masculine."
+    ],
+    [
+     "שבעה ציור",
+     "After a number from 2 up, the noun is plural: ציורים."
+    ],
+    [
+     "ציורים שבעה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun ציור takes the masculine number: שבעה ציורים."
+  }
+ ],
+ "שבע": [
+  {
+   "q": "Fill in: \"בחנות יש ___.\" (seven beds)",
+   "right": "שבע מיטות",
+   "wrong": [
+    [
+     "שבעה מיטות",
+     "שבעה is the masculine form; מיטה is feminine."
+    ],
+    [
+     "שבע מיטה",
+     "After a number from 2 up, the noun is plural: מיטות."
+    ],
+    [
+     "מיטות שבע",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun מיטה takes the feminine number: שבע מיטות."
+  }
+ ],
+ "שְׁמוֹנָה": [
+  {
+   "q": "Fill in: \"על המדף יש ___.\" (eight flowers)",
+   "right": "שְׁמוֹנָה פרחים",
+   "wrong": [
+    [
+     "שְׁמוֹנֶה פרחים",
+     "Same letters, different vowels: שְׁמוֹנָה (shmona) goes with masculine nouns, שְׁמוֹנֶה (shmone) with feminine. פרח is masculine."
+    ],
+    [
+     "שְׁמוֹנָה פרח",
+     "After a number from 2 up, the noun is plural: פרחים."
+    ],
+    [
+     "פרחים שְׁמוֹנָה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun פרח takes the masculine number: שְׁמוֹנָה פרחים."
+  }
+ ],
+ "שְׁמוֹנֶה": [
+  {
+   "q": "Fill in: \"במלון יש ___.\" (eight bathtubs)",
+   "right": "שְׁמוֹנֶה אמבטיות",
+   "wrong": [
+    [
+     "שְׁמוֹנָה אמבטיות",
+     "Same letters, different vowels: שְׁמוֹנָה (shmona) goes with masculine nouns, שְׁמוֹנֶה (shmone) with feminine. אמבטיה is feminine."
+    ],
+    [
+     "שְׁמוֹנֶה אמבטיה",
+     "After a number from 2 up, the noun is plural: אמבטיות."
+    ],
+    [
+     "אמבטיות שְׁמוֹנֶה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun אמבטיה takes the feminine number: שְׁמוֹנֶה אמבטיות."
+  }
+ ],
+ "תשעה": [
+  {
+   "q": "Fill in: \"בכיתה יש ___.\" (nine students (boys))",
+   "right": "תשעה תלמידים",
+   "wrong": [
+    [
+     "תשע תלמידים",
+     "תשע is the feminine form; תלמיד is masculine."
+    ],
+    [
+     "תשעה תלמיד",
+     "After a number from 2 up, the noun is plural: תלמידים."
+    ],
+    [
+     "תלמידים תשעה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun תלמיד takes the masculine number: תשעה תלמידים."
+  }
+ ],
+ "תשע": [
+  {
+   "q": "Fill in: \"בבית הספר יש ___.\" (nine showers)",
+   "right": "תשע מקלחות",
+   "wrong": [
+    [
+     "תשעה מקלחות",
+     "תשעה is the masculine form; מקלחת is feminine."
+    ],
+    [
+     "תשע מקלחת",
+     "After a number from 2 up, the noun is plural: מקלחות."
+    ],
+    [
+     "מקלחות תשע",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun מקלחת takes the feminine number: תשע מקלחות."
+  }
+ ],
+ "עשרה": [
+  {
+   "q": "Fill in: \"בגינה יש ___.\" (ten trees)",
+   "right": "עשרה עצים",
+   "wrong": [
+    [
+     "עשר עצים",
+     "עשר is the feminine form; עץ is masculine."
+    ],
+    [
+     "עשרה עץ",
+     "After a number from 2 up, the noun is plural: עצים."
+    ],
+    [
+     "עצים עשרה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun עץ takes the masculine number: עשרה עצים."
+  }
+ ],
+ "עשר": [
+  {
+   "q": "Fill in: \"בכיתה יש ___.\" (ten students (girls))",
+   "right": "עשר תלמידות",
+   "wrong": [
+    [
+     "עשרה תלמידות",
+     "עשרה is the masculine form; תלמידה is feminine."
+    ],
+    [
+     "עשר תלמידה",
+     "After a number from 2 up, the noun is plural: תלמידות."
+    ],
+    [
+     "תלמידות עשר",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The feminine noun תלמידה takes the feminine number: עשר תלמידות."
+  }
+ ],
+ "שתיים": [
+  {
+   "q": "It's 2:00. Which completes \"השעה ___\"?",
+   "right": "שתיים",
+   "wrong": [
+    [
+     "שתי",
+     "שתי goes right before a feminine noun (שתי מיטות), never on its own."
+    ],
+    [
+     "שני",
+     "שני goes right before a masculine noun (שני חדרים)."
+    ],
+    [
+     "שתי שעות",
+     "That's not how you say two o'clock (and two hours is שעתיים)."
+    ]
+   ],
+   "exp": "For the hour, or counting, two on its own is שתיים."
+  }
+ ],
+ "The ה ending on a number": [
+  {
+   "q": "Fill in: \"בבית שלנו יש (6) ___ ו־(2) מקלחות.\" (rooms)",
+   "right": "שישה חדרים",
+   "wrong": [
+    [
+     "שש חדרים",
+     "שש is the feminine form; חדר is masculine."
+    ],
+    [
+     "שישה חדר",
+     "After a number from 2 up, the noun is plural: חדרים."
+    ],
+    [
+     "חדרים שישה",
+     "Only one (אחד/אחת) comes after the noun. Every other number comes before it."
+    ]
+   ],
+   "exp": "The masculine noun חדר takes the masculine number: שישה חדרים."
+  }
+ ],
+ "Where one goes": [
+  {
+   "q": "Fill in: \"בדירה החדשה יש (4) חלונות גדולים ו___.\" (one balcony; מרפסת is feminine)",
+   "right": "מרפסת אחת",
+   "wrong": [
+    [
+     "מרפסת אחד",
+     "אחד is the masculine form; מרפסת is feminine."
+    ],
+    [
+     "אחת מרפסת",
+     "One is the only number that comes after the noun."
+    ],
+    [
+     "מרפסות אחת",
+     "With one, the noun stays singular: מרפסת."
+    ]
+   ],
+   "exp": "The feminine noun מרפסת takes the number after it: מרפסת אחת."
+  }
+ ],
+ "חלונות, ארונות, כיסאות, קירות": [
+  {
+   "q": "Which is right for \"four big windows\"?",
+   "right": "ארבעה חלונות גדולים",
+   "wrong": [
+    [
+     "ארבע חלונות גדולות",
+     "חלון is masculine: the ות plural doesn't make it feminine."
+    ],
+    [
+     "ארבעה חלונות גדולות",
+     "The number is right, but the describing word must be masculine too: גדולים."
+    ],
+    [
+     "ארבע חלונות גדולים",
+     "The describing word is right, but the number must be masculine: ארבעה."
+    ]
+   ],
+   "exp": "חלון is masculine, so both the number and the describing word are masculine."
+  }
+ ],
+ "Describing word after the noun": [
+  {
+   "q": "Which means \"a comfortable sofa\"?",
+   "right": "ספה נוחה",
+   "wrong": [
+    [
+     "ספה נוח",
+     "ספה is feminine, so the describing word takes ה: נוחה."
+    ],
+    [
+     "נוחה ספה",
+     "In Hebrew the describing word comes after the noun."
+    ],
+    [
+     "נוח ספה",
+     "Wrong order and wrong gender."
+    ]
+   ],
+   "exp": "Noun first, then the describing word in the same gender: ספה נוחה."
+  }
+ ],
+ "ה on both words": [
+  {
+   "q": "Which means \"the white sofa\"?",
+   "right": "הספה הלבנה",
+   "wrong": [
+    [
+     "הספה לבנה",
+     "Without the second ה this is a sentence: the sofa is white."
+    ],
+    [
+     "ספה הלבנה",
+     "The noun needs ה too."
+    ],
+    [
+     "הספה הלבנות",
+     "לבנות is plural; there is one sofa: הלבנה."
+    ]
+   ],
+   "exp": "Both the noun and the describing word take ה: הספה הלבנה."
+  }
+ ],
+ "רוצה, צריך, אוהב, יכול + infinitive": [
+  {
+   "q": "Which completes \"היא צריכה ___ כסף.\" (to pay)?",
+   "right": "לשלם",
+   "wrong": [
+    [
+     "משלמת",
+     "That's present tense. After צריכה the next verb is the infinitive."
+    ],
+    [
+     "משלמים",
+     "Present tense and plural; after צריכה use the infinitive."
+    ],
+    [
+     "משלם",
+     "Present tense, masculine; after צריכה use the infinitive."
+    ]
+   ],
+   "exp": "After צריכה comes the infinitive: היא צריכה לשלם כסף."
+  }
+ ],
+ "Present tense": [
+  {
+   "q": "Fill in the verb (לסדר): \"דנה ומיכל ___ את החדר.\"",
+   "right": "מסדרות",
+   "wrong": [
+    [
+     "מסדרים",
+     "מסדרים is masculine plural; דנה ומיכל are two girls (feminine plural)."
+    ],
+    [
+     "מסדרת",
+     "מסדרת is feminine singular; דנה ומיכל are two girls (feminine plural)."
+    ],
+    [
+     "לסדר",
+     "That's the infinitive (to tidy). Use it only after a word like רוצה, צריך, אוהב or יכול."
+    ]
+   ],
+   "exp": "No רוצה/צריך/אוהב/יכול before it, so use the present tense that matches the subject: מסדרות."
+  }
+ ],
+ "שלי": [
+  {
+   "q": "Fill in: \"זה החדר ___.\"",
+   "right": "שלי",
+   "wrong": [
+    [
+     "שלנו",
+     "שלנו belongs to we/us."
+    ],
+    [
+     "שלך",
+     "שלך belongs to you (one person)."
+    ],
+    [
+     "שלו",
+     "שלו belongs to he/him."
+    ]
+   ],
+   "exp": "שלי = my, mine."
+  }
+ ],
+ "שלך": [
+  {
+   "q": "Fill in: \"זאת הספה ___?\"",
+   "right": "שלך",
+   "wrong": [
+    [
+     "שלנו",
+     "שלנו belongs to we/us."
+    ],
+    [
+     "שלי",
+     "שלי belongs to I/me."
+    ],
+    [
+     "שלו",
+     "שלו belongs to he/him."
+    ]
+   ],
+   "exp": "שלך = your, yours."
+  }
+ ],
+ "שלו": [
+  {
+   "q": "Fill in: \"זה החדר ___ (Yossi's).\"",
+   "right": "שלו",
+   "wrong": [
+    [
+     "שלנו",
+     "שלנו belongs to we/us."
+    ],
+    [
+     "שלי",
+     "שלי belongs to I/me."
+    ],
+    [
+     "שלך",
+     "שלך belongs to you (one person)."
+    ]
+   ],
+   "exp": "שלו = his."
+  }
+ ],
+ "שלה": [
+  {
+   "q": "Fill in: \"הארון ___ (Dana's).\"",
+   "right": "שלה",
+   "wrong": [
+    [
+     "שלנו",
+     "שלנו belongs to we/us."
+    ],
+    [
+     "שלי",
+     "שלי belongs to I/me."
+    ],
+    [
+     "שלך",
+     "שלך belongs to you (one person)."
+    ]
+   ],
+   "exp": "שלה = her, hers."
+  }
+ ],
+ "שלנו": [
+  {
+   "q": "Fill in: \"בסלון ___ יש שלוש ספות.\"",
+   "right": "שלנו",
+   "wrong": [
+    [
+     "שלכם",
+     "שלכם belongs to you (more than one)."
+    ],
+    [
+     "שלהם",
+     "שלהם belongs to they/them."
+    ],
+    [
+     "שלי",
+     "שלי belongs to I/me."
+    ]
+   ],
+   "exp": "שלנו = our, ours."
+  }
+ ],
+ "שלכם / שלכן": [
+  {
+   "q": "Fill in: \"זאת הדירה ___? (asking a family)\"",
+   "right": "שלכם",
+   "wrong": [
+    [
+     "שלנו",
+     "שלנו belongs to we/us."
+    ],
+    [
+     "שלהם",
+     "שלהם belongs to they/them."
+    ],
+    [
+     "שלי",
+     "שלי belongs to I/me."
+    ]
+   ],
+   "exp": "שלכם = your, yours."
+  }
+ ],
+ "שלהם / שלהן": [
+  {
+   "q": "Fill in: \"הדירה ___ (the parents').\"",
+   "right": "שלהם",
+   "wrong": [
+    [
+     "שלנו",
+     "שלנו belongs to we/us."
+    ],
+    [
+     "שלכם",
+     "שלכם belongs to you (more than one)."
+    ],
+    [
+     "שלי",
+     "שלי belongs to I/me."
+    ]
+   ],
+   "exp": "שלהם = their, theirs."
+  }
+ ],
+ "אף פעם (לא)": [
+  {
+   "q": "What does \"אף פעם\" mean here? \"אני אף פעם לא זורק דברים.\"",
+   "right": "never",
+   "wrong": [
+    [
+     "alone",
+     "That's לבד."
+    ],
+    [
+     "chair",
+     "That's כיסא."
+    ],
+    [
+     "shelf",
+     "That's מדף."
+    ]
+   ],
+   "exp": "אף פעם = never."
+  }
+ ],
+ "בדיוק": [
+  {
+   "q": "What does \"בדיוק\" mean here? \"השעה בדיוק שלוש.\"",
+   "right": "exactly",
+   "wrong": [
+    [
+     "kitchen",
+     "That's מטבח."
+    ],
+    [
+     "bathtub",
+     "That's אמבטיה."
+    ],
+    [
+     "brother",
+     "That's אח."
+    ]
+   ],
+   "exp": "בדיוק = exactly."
+  }
+ ],
+ "כזה / כזאת": [
+  {
+   "q": "What does \"כזאת\" mean here? \"אני רוצה ספה כזאת!\"",
+   "right": "like this, such a",
+   "wrong": [
+    [
+     "bathroom (toilet)",
+     "That's שירותים."
+    ],
+    [
+     "grade (on a test)",
+     "That's ציון."
+    ],
+    [
+     "drawing, painting",
+     "That's ציור."
+    ]
+   ],
+   "exp": "כזאת = like this, such a."
+  }
+ ],
+ "כמה עולה?": [
+  {
+   "q": "What does \"כמה עולה?\" mean here? \"כמה עולה הספה הזאת?\"",
+   "right": "how much is it?",
+   "wrong": [
+    [
+     "anew, over again",
+     "That's מחדש."
+    ],
+    [
+     "order (tidiness)",
+     "That's סדר."
+    ],
+    [
+     "like this, such a",
+     "That's כזה / כזאת."
+    ]
+   ],
+   "exp": "כמה עולה? = how much is it?."
+  }
+ ],
+ "לבד": [
+  {
+   "q": "What does \"לבד\" mean here? \"הוא גר לבד בדירה.\"",
+   "right": "alone",
+   "wrong": [
+    [
+     "never",
+     "That's אף פעם (לא)."
+    ],
+    [
+     "chair",
+     "That's כיסא."
+    ],
+    [
+     "shelf",
+     "That's מדף."
+    ]
+   ],
+   "exp": "לבד = alone."
+  }
+ ],
+ "מחדש": [
+  {
+   "q": "What does \"מחדש\" mean here? \"אנחנו צובעים את החדר מחדש.\"",
+   "right": "anew, over again",
+   "wrong": [
+    [
+     "order (tidiness)",
+     "That's סדר."
+    ],
+    [
+     "like this, such a",
+     "That's כזה / כזאת."
+    ],
+    [
+     "how much is it?",
+     "That's כמה עולה?."
+    ]
+   ],
+   "exp": "מחדש = anew, over again."
+  }
+ ],
+ "למשל": [
+  {
+   "q": "What does \"למשל\" mean here? \"אני אוהבת צבעים, למשל כחול וירוק.\"",
+   "right": "for example",
+   "wrong": [
+    [
+     "living room",
+     "That's סלון."
+    ],
+    [
+     "dining room",
+     "That's חדר אוכל."
+    ],
+    [
+     "apartment",
+     "That's דירה."
+    ]
+   ],
+   "exp": "למשל = for example."
+  }
+ ]
+}

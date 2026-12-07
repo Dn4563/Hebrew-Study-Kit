@@ -1,2 +1,5 @@
-# Hebrew-Study-Kit
-Hebrew 10 Advanced midterm study kit (vocab, numbers verbs, adjective agreement)
+# Hebrew 10 Advanced study kit
+
+Live: https://dn4563.github.io/Hebrew-Study-Kit/
+
+Built on the shared engine in Study-Hub-by-David (`npm run sync-core`). Content: `python3 scripts/content-src/make.py`, then `npm test`.

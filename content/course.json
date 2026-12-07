@@ -1,0 +1,39 @@
+{
+  "id": "hebrew",
+  "name": "Hebrew 10 Advanced",
+  "tagline": "One kit per unit. Pick a unit to study; progress in each one is saved in this browser.",
+  "hub": "https://dn4563.github.io/Study-Hub-by-David/",
+  "lang": "he",
+  "accent": "#1F5FA8",
+  "accentDark": "#8DB8EE",
+  "examTab": "Mock test",
+  "units": [
+    {
+      "id": "u7",
+      "dir": "unit-07",
+      "label": "Unit 7",
+      "title": "בשביל העברית 1, יחידה 7",
+      "blurb": "The home: rooms and furniture, colors and describing words, numbers 1 to 10 with masculine and feminine nouns, verbs (present vs. infinitive) and של.",
+      "learnMix": true
+    },
+    {
+      "id": "u8",
+      "dir": "unit-08",
+      "label": "Unit 8",
+      "title": "Midterm list: בשעה טובה, שעון של אמת",
+      "blurb": "Telling time, the Unit 8 nouns, describing words and verbs, and useful words from the midterm list.",
+      "learnMix": true,
+      "recall": true
+    }
+  ],
+  "midterm": {
+    "date": "2026-12-07",
+    "units": ["u7", "u8"],
+    "mc": 40,
+    "frq": { "n": 2, "units": ["u7", "u8"] },
+    "saq": 1,
+    "format": "40 multiple choice, 2 typed fill-in sets and 1 set of sentences to write, on Unit 7 and the midterm list",
+    "note": "The real test asks for numbers with nouns, word meanings, present vs. infinitive, singular/plural and masculine/feminine fill-ins, and full sentences.",
+    "verify": "Date and content from David (Dec 7). The teacher's exact format isn't on file; this mock is practice built from those parts."
+  }
+}

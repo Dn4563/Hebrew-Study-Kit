@@ -660,6 +660,11 @@ def build_u7():
                    {"title": "The four forms of a describing word", "rows": four}, {"title": "Unit 7 verbs", "rows": verb_table},
                    {"title": "Unit 7 describing words", "rows": adj_table}, {"title": "Whose? (של)", "rows": shel_table}],
         "cheat": [
+            {"title": "Big ideas", "kind": "list", "items": [
+                "Every noun has a gender, and the number, describing word and verb around it all match that gender.",
+                "Numbers 3–10 look backwards: the form with ה goes with masculine nouns.",
+                "A describing word comes after its noun and copies its gender, number and ה.",
+                "After רוצה / צריך / אוהב / יכול the next verb is the infinitive (ל…); otherwise it's present tense matched to the subject."]},
             {"title": "What the test asks (your teacher's guide)", "kind": "list", "items": [
                 "Numbers 1–10 in masculine and feminine, matched to the noun.",
                 "The English meaning of every noun, describing word, verb and useful word.",
@@ -674,14 +679,6 @@ def build_u7():
                 "One goes after the noun: חדר אחד, מיטה אחת. 2–10 go before it.",
                 "Two: שני (m) / שתי (f) before a noun; שתיים alone (השעה שתיים).",
                 "Masculine with ות plural: חלונות, ארונות, כיסאות, קירות, אורות."]},
-            {"title": "Watch out", "kind": "list", "items": [
-                "3–10 look backwards: the form with ה (שלושה, ארבעה) goes with MASCULINE nouns; the short form (שלוש, ארבע) with FEMININE nouns.",
-                "8 is spelled the same both ways; only the vowels differ: " + EIGHT_M + " (shmona) masculine, " + EIGHT_F + " (shmone) feminine.",
-                "Old vs. sleeps: יָשָׁן (yashan) = old, a describing word; יָשֵׁן (yashen) = sleeps, a verb.",
-                "Masculine nouns with an ות plural stay masculine: שלושה חלונות גדולים (not שלוש, not גדולות).",
-                "One (אחד/אחת) comes after the noun; 2–10 before. With a noun, 2 is שני/שתי; alone or for the hour, שתיים.",
-                "The original test also used מסתכל / מסתכלת · להסתכל (look at), even though it isn't on the review sheets.",
-                "How much: כמה עולה? is written the same for both genders but said עוֹלֶה (m) / עוֹלָה (f)."]},
             {"title": "Present tense vs. infinitive", "kind": "table", "rows": pres_inf},
             {"title": "Present tense endings", "kind": "list", "items": ["he: no ending (מסדר) · she: ת or ה (מסדרת, מזמינה) · they m: ים (מסדרים) · they f: ות (מסדרות)"]},
             {"title": "Describing word agrees with the noun", "kind": "table", "rows": agree},
@@ -701,6 +698,20 @@ def build_u7():
                 "צובע לצבוע · שומר לשמור · שונא לשנוא · שם לשים · מסתכל להסתכל"]},
             {"title": "Whose? (של)", "kind": "list", "items": ["שלי my · שלך your · שלו his · שלה her", "שלנו our · שלכם/שלכן your (pl) · שלהם/שלהן their"]},
             {"title": "Useful words", "kind": "list", "items": ["אף פעם לא = never · בדיוק = exactly · כזה/כזאת = like this", "כמה עולה? = how much? · לבד = alone · מחדש = anew · למשל = for example"]},
+            {"title": "Comparisons", "kind": "table", "rows": [["Pair", "Difference"],
+                ["שלושה vs. שלוש", "Masculine noun (שלושה חלונות) vs. feminine noun (שלוש מיטות)"],
+                ["מסדר vs. לסדר", "Present, matches the subject vs. infinitive, after רוצה / צריך / אוהב / יכול"],
+                ["הספה הלבנה vs. הספה לבנה", "The white sofa (ה on both) vs. the sofa is white"],
+                ["יָשָׁן vs. יָשֵׁן", "Old (describing word) vs. sleeps (verb)"],
+                ["שני / שתי vs. שתיים", "Two before a noun vs. two alone or for the hour"]]},
+            {"title": "Common traps", "kind": "list", "items": [
+                "3–10 look backwards: the form with ה (שלושה, ארבעה) goes with MASCULINE nouns; the short form (שלוש, ארבע) with FEMININE nouns.",
+                "8 is spelled the same both ways; only the vowels differ: " + EIGHT_M + " (shmona) masculine, " + EIGHT_F + " (shmone) feminine.",
+                "Old vs. sleeps: יָשָׁן (yashan) = old, a describing word; יָשֵׁן (yashen) = sleeps, a verb.",
+                "Masculine nouns with an ות plural stay masculine: שלושה חלונות גדולים (not שלוש, not גדולות).",
+                "One (אחד/אחת) comes after the noun; 2–10 before. With a noun, 2 is שני/שתי; alone or for the hour, שתיים.",
+                "The original test also used מסתכל / מסתכלת · להסתכל (look at), even though it isn't on the review sheets.",
+                "How much: כמה עולה? is written the same for both genders but said עוֹלֶה (m) / עוֹלָה (f)."]},
         ]}
     write("unit-07", "guide.json", guide)
     # practice
@@ -844,6 +855,10 @@ def build_u8():
     guide = {"flows": [{"id": "F1", "title": "Telling time", "deck": 4, "steps": ["Say the hour with the feminine number (שלוש, not שלושה)", "Past the hour: ו + רבע / חצי (שלוש ורבע, שלוש וחצי)", "Quarter to: רבע ל + the next hour (רבע לארבע)", "Two o'clock = שתיים; two hours = שעתיים"]}],
              "tables": [{"title": "The clock", "rows": time_table}, {"title": "Unit 8 verbs", "rows": verb_table}, {"title": "Unit 8 describing words", "rows": adj_table}],
              "cheat": [
+                 {"title": "Big ideas", "kind": "list", "items": [
+                     "Hours use the feminine numbers: השעה שלוש, not שלושה.",
+                     "Past the hour adds ו (שלוש ורבע, שלוש וחצי); quarter to names the NEXT hour (רבע לארבע).",
+                     "Verbs work as in Unit 7: present tense matched to the subject, infinitive (ל…) after רוצה / צריך / אוהב / יכול."]},
                  {"title": "The clock", "kind": "table", "rows": time_table},
                  {"title": "Verbs", "kind": "list", "items": [
                      "בונה לבנות · יוצא לצאת · יָשֵׁן לישון · מגיע להגיע · מכין להכין",
@@ -851,6 +866,11 @@ def build_u8():
                      "נגמר להיגמר · קם לקום · רץ לרוץ · שותה לשתות"]},
                  {"title": "Describing words", "kind": "list", "items": ["ארוך long · מאוחר late · סגור closed · פתוח open · עייף tired · מוקדם early", "יָשֵׁן = sleeps · יָשָׁן = old"]},
                  {"title": "Useful words", "kind": "list", "items": ["בדרך כלל usually · בקשר ל־ regarding · השבוע this week · כה so", "מאין? from where · מהר quickly · קצת a little"]},
+                 {"title": "Common traps", "kind": "list", "items": [
+                     "Two o'clock is שתיים; two hours is שעתיים.",
+                     "Time never uses the form with ה: " + EIGHT_F + " וחצי, not " + EIGHT_M + " וחצי.",
+                     "Hebrew doesn't say half to: 8:30 is " + EIGHT_F + " וחצי.",
+                     "יָשֵׁן = sleeps (verb, Unit 8) · יָשָׁן = old (describing word, Unit 7)."]},
                  {"title": "Times and places", "kind": "list", "items": ["צהריים noon · אחר הצהריים afternoon · כניסת שבת start of Shabbat · מוצאי שבת Saturday night", "תחנה מרכזית central station · מודיעין information desk · אביב spring"]},
              ]}
     write("unit-08", "guide.json", guide)

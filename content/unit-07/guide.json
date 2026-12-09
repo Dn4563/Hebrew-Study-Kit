@@ -523,6 +523,16 @@
  ],
  "cheat": [
   {
+   "title": "Big ideas",
+   "kind": "list",
+   "items": [
+    "Every noun has a gender, and the number, describing word and verb around it all match that gender.",
+    "Numbers 3–10 look backwards: the form with ⁧ה⁩ goes with masculine nouns.",
+    "A describing word comes after its noun and copies its gender, number and ⁧ה⁩.",
+    "After ⁧רוצה / צריך / אוהב / יכול⁩ the next verb is the infinitive (⁧ל⁩…); otherwise it's present tense matched to the subject."
+   ]
+  },
+  {
    "title": "What the test asks (your teacher's guide)",
    "kind": "list",
    "items": [
@@ -610,19 +620,6 @@
     "One goes after the noun: ⁧חדר אחד, מיטה אחת⁩. 2–10 go before it.",
     "Two: ⁧שני⁩ (m) / ⁧שתי⁩ (f) before a noun; ⁧שתיים⁩ alone (⁧השעה שתיים⁩).",
     "Masculine with ⁧ות⁩ plural: ⁧חלונות, ארונות, כיסאות, קירות, אורות⁩."
-   ]
-  },
-  {
-   "title": "Watch out",
-   "kind": "list",
-   "items": [
-    "3–10 look backwards: the form with ⁧ה⁩ (⁧שלושה, ארבעה⁩) goes with MASCULINE nouns; the short form (⁧שלוש, ארבע⁩) with FEMININE nouns.",
-    "8 is spelled the same both ways; only the vowels differ: ⁧שְׁמוֹנָה⁩ (shmona) masculine, ⁧שְׁמוֹנֶה⁩ (shmone) feminine.",
-    "Old vs. sleeps: ⁧יָשָׁן⁩ (yashan) = old, a describing word; ⁧יָשֵׁן⁩ (yashen) = sleeps, a verb.",
-    "Masculine nouns with an ⁧ות⁩ plural stay masculine: ⁧שלושה חלונות גדולים⁩ (not ⁧שלוש⁩, not ⁧גדולות⁩).",
-    "One (⁧אחד/אחת⁩) comes after the noun; 2–10 before. With a noun, 2 is ⁧שני/שתי⁩; alone or for the hour, ⁧שתיים⁩.",
-    "The original test also used ⁧מסתכל / מסתכלת · להסתכל⁩ (look at), even though it isn't on the review sheets.",
-    "How much: ⁧כמה עולה⁩? is written the same for both genders but said ⁧עוֹלֶה⁩ (m) / ⁧עוֹלָה⁩ (f)."
    ]
   },
   {
@@ -793,6 +790,49 @@
    "items": [
     "⁧אף פעם לא⁩ = never · ⁧בדיוק⁩ = exactly · ⁧כזה/כזאת⁩ = like this",
     "⁧כמה עולה⁩? = how much? · ⁧לבד⁩ = alone · ⁧מחדש⁩ = anew · ⁧למשל⁩ = for example"
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "Pair",
+     "Difference"
+    ],
+    [
+     "⁧שלושה⁩ vs. ⁧שלוש⁩",
+     "Masculine noun (⁧שלושה חלונות⁩) vs. feminine noun (⁧שלוש מיטות⁩)"
+    ],
+    [
+     "⁧מסדר⁩ vs. ⁧לסדר⁩",
+     "Present, matches the subject vs. infinitive, after ⁧רוצה / צריך / אוהב / יכול⁩"
+    ],
+    [
+     "⁧הספה הלבנה⁩ vs. ⁧הספה לבנה⁩",
+     "The white sofa (⁧ה⁩ on both) vs. the sofa is white"
+    ],
+    [
+     "⁧יָשָׁן⁩ vs. ⁧יָשֵׁן⁩",
+     "Old (describing word) vs. sleeps (verb)"
+    ],
+    [
+     "⁧שני / שתי⁩ vs. ⁧שתיים⁩",
+     "Two before a noun vs. two alone or for the hour"
+    ]
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "3–10 look backwards: the form with ⁧ה⁩ (⁧שלושה, ארבעה⁩) goes with MASCULINE nouns; the short form (⁧שלוש, ארבע⁩) with FEMININE nouns.",
+    "8 is spelled the same both ways; only the vowels differ: ⁧שְׁמוֹנָה⁩ (shmona) masculine, ⁧שְׁמוֹנֶה⁩ (shmone) feminine.",
+    "Old vs. sleeps: ⁧יָשָׁן⁩ (yashan) = old, a describing word; ⁧יָשֵׁן⁩ (yashen) = sleeps, a verb.",
+    "Masculine nouns with an ⁧ות⁩ plural stay masculine: ⁧שלושה חלונות גדולים⁩ (not ⁧שלוש⁩, not ⁧גדולות⁩).",
+    "One (⁧אחד/אחת⁩) comes after the noun; 2–10 before. With a noun, 2 is ⁧שני/שתי⁩; alone or for the hour, ⁧שתיים⁩.",
+    "The original test also used ⁧מסתכל / מסתכלת · להסתכל⁩ (look at), even though it isn't on the review sheets.",
+    "How much: ⁧כמה עולה⁩? is written the same for both genders but said ⁧עוֹלֶה⁩ (m) / ⁧עוֹלָה⁩ (f)."
    ]
   }
  ]

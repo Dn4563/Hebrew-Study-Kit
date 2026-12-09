@@ -28,12 +28,22 @@
   ],
   "midterm": {
     "date": "2026-12-07",
-    "units": ["u7", "u8"],
+    "units": [
+      "u7",
+      "u8"
+    ],
     "mc": 40,
-    "frq": { "n": 2, "units": ["u7", "u8"] },
+    "frq": {
+      "n": 2,
+      "units": [
+        "u7",
+        "u8"
+      ]
+    },
     "saq": 1,
     "format": "40 multiple choice, 2 typed fill-in sets and 1 set of sentences to write, on Unit 7 and the midterm list",
     "note": "The real test asks for numbers with nouns, word meanings, present vs. infinitive, singular/plural and masculine/feminine fill-ins, and full sentences.",
-    "verify": "Date and content from David (Dec 7). The teacher's exact format isn't on file; this mock is practice built from those parts."
+    "verify": "Date and content from David (Dec 7). The teacher's exact format isn't on file; this mock is practice built from those parts.",
+    "scope": "Unit 7 and the midterm word list (Unit 8 words and telling time)."
   }
 }

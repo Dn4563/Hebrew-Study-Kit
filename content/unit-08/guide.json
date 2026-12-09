@@ -228,6 +228,15 @@
  ],
  "cheat": [
   {
+   "title": "Big ideas",
+   "kind": "list",
+   "items": [
+    "Hours use the feminine numbers: ⁧השעה שלוש⁩, not ⁧שלושה⁩.",
+    "Past the hour adds ⁧ו⁩ (⁧שלוש ורבע, שלוש וחצי⁩); quarter to names the NEXT hour (⁧רבע לארבע⁩).",
+    "Verbs work as in Unit 7: present tense matched to the subject, infinitive (⁧ל⁩…) after ⁧רוצה / צריך / אוהב / יכול⁩."
+   ]
+  },
+  {
    "title": "The clock",
    "kind": "table",
    "rows": [
@@ -292,6 +301,16 @@
    "items": [
     "⁧בדרך כלל⁩ usually · ⁧בקשר ל־⁩ regarding · ⁧השבוע⁩ this week · ⁧כה⁩ so",
     "⁧מאין⁩? from where · ⁧מהר⁩ quickly · ⁧קצת⁩ a little"
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Two o'clock is ⁧שתיים⁩; two hours is ⁧שעתיים⁩.",
+    "Time never uses the form with ⁧ה⁩: ⁧שְׁמוֹנֶה וחצי⁩, not ⁧שְׁמוֹנָה וחצי⁩.",
+    "Hebrew doesn't say half to: 8:30 is ⁧שְׁמוֹנֶה וחצי⁩.",
+    "⁧יָשֵׁן⁩ = sleeps (verb, Unit 8) · ⁧יָשָׁן⁩ = old (describing word, Unit 7)."
    ]
   },
   {
